@@ -1,0 +1,29 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "dell-pro-max-gb300",
+  "kind": "system",
+  "tier": "T2",
+  "name": "Dell Pro Max with GB300 (DGX Station class)",
+  "version": "2026-12-03",
+  "spec": {
+    "link_only": true,
+    "linked_record": {
+      "file": "https://github.com/Pick-Your-AI/pick-your-ai-website/blob/contrib/docs/voice-builder-concept/demo/voice-builder/offers/onprem.json",
+      "id": "dell-pro-max-gb300",
+      "relation": "authoritative record lives in onprem.json (checked 2026-12-02); not duplicated here",
+      "pull_request": "https://github.com/Pick-Your-AI/pick-your-ai-website/pull/365"
+    },
+    "summary": "Dell Pro Max with GB300 (DGX Station class) $160,182",
+    "cpu_ref": null
+  },
+  "provenance": [
+    {
+      "source_uri": "https://github.com/Pick-Your-AI/pick-your-ai-website/blob/contrib/docs/voice-builder-concept/demo/voice-builder/offers/onprem.json",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Link-only record (2026-12-03): the sourced facts and price live in the linked onprem.json record (website PR #365, not merged yet); this file only points to it."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "nvidia-rtx-3090-fe",
+  "kind": "gpu",
+  "tier": "T2",
+  "name": "NVIDIA GeForce RTX 3090 Founders Edition",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "NVIDIA",
+    "model": "GeForce RTX 3090 Founders Edition",
+    "vram_gb": {
+      "value": 24,
+      "unit": "GB",
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/",
+      "locator": "specs table 'Standard Memory Config'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "24 GB GDDR6X, 384-bit"
+    },
+    "memory_bandwidth_gbs": {
+      "value": null,
+      "unit": "GB/s",
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not in the spec table"
+    },
+    "pcie": {
+      "value": {
+        "gen": 4,
+        "lanes": 16
+      },
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/",
+      "locator": "specs table 'PCI Express Gen 4: Yes'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "x16 edge [inferred]"
+    },
+    "board_power_w": {
+      "value": 350,
+      "unit": "W",
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/",
+      "locator": "specs table 'Graphics Card Power (W)'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "required_system_power_w": {
+      "value": 750,
+      "unit": "W",
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/",
+      "locator": "specs table 'Required System Power (W)', footnote 4",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "single-card system with Core i9-10900K"
+    },
+    "power_options": {
+      "value": [
+        {
+          "pcie8_cables": 2
+        }
+      ],
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/",
+      "locator": "'Two dedicated PCIe 8-pin power cables coming separately from the power supply'; adapter to 1x 12-pin included",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "a PSU-native 12-pin/12V-2x6 cable is not listed by NVIDIA for this card"
+    },
+    "length_mm": {
+      "value": 313,
+      "unit": "mm",
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/",
+      "locator": "specs table 'Founders Edition Card Dimensions'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "height_mm": {
+      "value": 138,
+      "unit": "mm",
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "thickness_slots": {
+      "value": 3,
+      "unit": "slots",
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/",
+      "locator": "specs table 'Slot: 3-Slot'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "clearance_slots": {
+      "value": 3,
+      "unit": "slots",
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/",
+      "locator": "'Three unused expansion slots'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "thermal": {
+      "value": "active",
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "Founders Edition dual-fan cooler"
+    },
+    "price": {
+      "value": null,
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "discontinued; no current first-party or retailer offer collected (used-market prices are out of scope)"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 12 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

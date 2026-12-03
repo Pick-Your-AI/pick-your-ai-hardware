@@ -1,0 +1,91 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "dell-creator-edition-desktop-dm1273",
+  "kind": "system",
+  "tier": "T2",
+  "name": "Dell Creator Edition Desktop (DM1273), default config",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Dell",
+    "model": "Creator Edition Desktop (DM1273), default config",
+    "revision": null,
+    "class": "small-ai-pc",
+    "configuration": {
+      "cpu": {
+        "value": "NVIDIA RTX Spark N1X, 20 cores",
+        "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellcreatoreditiondesktopdm1273",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "default ('Selected') options from page"
+      },
+      "cpu_ref": null,
+      "gpu_count": {
+        "value": 1,
+        "unit": "count",
+        "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellcreatoreditiondesktopdm1273",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "default ('Selected') options from page"
+      },
+      "gpu_model": {
+        "value": "NVIDIA Blackwell RTX 6144-core GPU (integrated)",
+        "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellcreatoreditiondesktopdm1273",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "default ('Selected') options from page"
+      },
+      "memory": {
+        "value": "128GB LPDDR5X",
+        "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellcreatoreditiondesktopdm1273",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "default ('Selected') options from page"
+      },
+      "storage": {
+        "value": "2TB M.2 2230 SSD Gen4x4 QLC",
+        "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellcreatoreditiondesktopdm1273",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "default ('Selected') options from page"
+      },
+      "psu": {
+        "value": "280W USB-C AC Adapter",
+        "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellcreatoreditiondesktopdm1273",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "default ('Selected') options from page"
+      }
+    },
+    "price": {
+      "value": {
+        "amount": 7590.0,
+        "currency": "USD",
+        "date": "2026-12-03",
+        "promo": false,
+        "promo_detail": null,
+        "compare_at": null
+      },
+      "unit": "USD",
+      "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellcreatoreditiondesktopdm1273",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "included": {
+      "value": "Windows 11 Pro (Copilot+ PC); WiFi 7; Basic Hardware Service with Mail-In",
+      "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellcreatoreditiondesktopdm1273",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "notes": "listed as 'Starting at $7,590.00'; Dell marketing: up to 200B parameters on-device, 1 petaflop FP4"
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellcreatoreditiondesktopdm1273",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 8 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

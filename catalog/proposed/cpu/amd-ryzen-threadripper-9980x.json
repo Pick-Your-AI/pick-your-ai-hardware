@@ -1,0 +1,237 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "amd-ryzen-threadripper-9980x",
+  "kind": "cpu",
+  "tier": "T2",
+  "name": "AMD Ryzen Threadripper 9980X",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "AMD",
+    "model": "Ryzen Threadripper 9980X",
+    "revision": "Shimada Peak",
+    "part_class": "cpu",
+    "family": "Ryzen Threadripper 9000 Series",
+    "launch_date": {
+      "value": null,
+      "unit": "date",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "unknown"
+    },
+    "socket": {
+      "value": "sTR5",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cores_total": {
+      "value": 64,
+      "unit": "cores",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cores_p": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AMD lists a single core type for this SKU; no P/E split published"
+    },
+    "cores_e": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "no E-cores listed"
+    },
+    "threads": {
+      "value": 128,
+      "unit": "threads",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "base_clock": {
+      "value": 3.2,
+      "unit": "GHz",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "boost_clock": {
+      "value": 5.4,
+      "unit": "GHz",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor 'Up to' max single-core boost"
+    },
+    "all_core_boost": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not listed on product page"
+    },
+    "l3_cache": {
+      "value": 256.0,
+      "unit": "MB",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "tdp": {
+      "value": 350.0,
+      "unit": "W",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "ctdp_range": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "cTDP not listed"
+    },
+    "ppt": {
+      "value": null,
+      "unit": "W",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AMD product page lists TDP only; PPT not published there"
+    },
+    "pcie_version": {
+      "value": "PCIe® 5.0",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_type": {
+      "value": "DDR5",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_subtype": {
+      "value": "RDIMM",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_channels": {
+      "value": 4,
+      "unit": "channels",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_max_capacity": {
+      "value": null,
+      "unit": "GB",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "max memory not listed on this AMD product page (EPYC/Threadripper pages omit it)"
+    },
+    "ecc": {
+      "value": "Yes (Default Enabled)",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "avx512": {
+      "value": true,
+      "unit": "bool",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "locator": "spec section 'General Specifications: Supported Extensions'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "amx": {
+      "value": false,
+      "unit": "bool",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "locator": "spec section 'General Specifications: Supported Extensions'",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "AMX not in AMD's Supported Extensions list; AMX is an Intel ISA extension"
+    },
+    "avx_vnni": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AMD page's Supported Extensions list does not break out AVX-512 VNNI / AVX-VNNI"
+    },
+    "launch_price": {
+      "value": null,
+      "unit": "USD",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AMD product page publishes no launch/1kU price for this SKU"
+    },
+    "pcie_lanes_cpu_total": {
+      "value": 92,
+      "unit": "lanes",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "locator": "spec section 'Connectivity: Native PCIe Lanes'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "pcie_lanes_cpu_usable": {
+      "value": 88,
+      "unit": "lanes",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "locator": "spec section 'Connectivity: Native PCIe Lanes'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "usable = total minus lanes reserved for chipset link"
+    },
+    "pcie_lanes_cpu_gen5": {
+      "value": 88,
+      "unit": "lanes",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "page gives version 'PCIe 5.0' with no per-gen split; assumes all usable lanes are Gen5"
+    },
+    "memory_speed_by_population": {
+      "value": [
+        {
+          "dimms_per_channel": null,
+          "ranks": null,
+          "speed_mts": 6400
+        }
+      ],
+      "unit": "MT/s",
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor states only 'Up to 6400 MT/s'; no per-DPC/rank breakdown on page"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9980x.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 22 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

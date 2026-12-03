@@ -1,0 +1,127 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "nvidia-rtx-pro-6000-blackwell-server",
+  "kind": "gpu",
+  "tier": "T2",
+  "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "NVIDIA",
+    "model": "RTX PRO 6000 Blackwell Server Edition",
+    "vram_gb": {
+      "value": 96,
+      "unit": "GB",
+      "source_uri": "https://www.nvidia.com/en-us/data-center/rtx-pro-6000-blackwell-server-edition/",
+      "locator": "specs table 'GPU Memory'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "96 GB GDDR7 with ECC"
+    },
+    "memory_bandwidth_gbs": {
+      "value": 1597,
+      "unit": "GB/s",
+      "source_uri": "https://www.nvidia.com/en-us/data-center/rtx-pro-6000-blackwell-server-edition/",
+      "locator": "specs table 'Memory Bandwidth'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "lower than the Workstation/Max-Q 1792 GB/s"
+    },
+    "pcie": {
+      "value": {
+        "gen": 5,
+        "lanes": 16
+      },
+      "source_uri": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-6000-family/",
+      "locator": "series table 'Graphics Bus'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "board_power_w": {
+      "value": 600,
+      "unit": "W",
+      "source_uri": "https://www.nvidia.com/en-us/data-center/rtx-pro-6000-blackwell-server-edition/",
+      "locator": "'Max Power Consumption Up to 600W (configurable)'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "family table: 400-600 W; maximum used"
+    },
+    "required_system_power_w": {
+      "value": null,
+      "unit": "W",
+      "source_uri": "https://www.nvidia.com/en-us/data-center/rtx-pro-6000-blackwell-server-edition/",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "system-qualified part"
+    },
+    "power_options": {
+      "value": null,
+      "source_uri": "https://www.nvidia.com/en-us/data-center/rtx-pro-6000-blackwell-server-edition/",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "connector not on the page; only sold inside qualified servers here"
+    },
+    "length_mm": {
+      "value": 266.7,
+      "unit": "mm",
+      "source_uri": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-6000-family/",
+      "locator": "'4.4\" (H) x 10.5\" (L) dual slot'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "air version FHFL"
+    },
+    "height_mm": {
+      "value": 111.8,
+      "unit": "mm",
+      "source_uri": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-6000-family/",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "thickness_slots": {
+      "value": 2,
+      "unit": "slots",
+      "source_uri": "https://www.nvidia.com/en-us/data-center/rtx-pro-6000-blackwell-server-edition/",
+      "locator": "'Air: Dual-Slot, FHFL'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "liquid version single-slot FHXL"
+    },
+    "clearance_slots": {
+      "value": 2,
+      "unit": "slots",
+      "source_uri": "https://www.nvidia.com/en-us/data-center/rtx-pro-6000-blackwell-server-edition/",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "thermal": {
+      "value": "passive",
+      "source_uri": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-6000-family/",
+      "locator": "series table 'Thermal: Passive'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "needs qualified system airflow; BUILD_MODEL.md section 2 forbids substituting it into an unqualified chassis"
+    },
+    "price": {
+      "value": null,
+      "source_uri": "https://www.nvidia.com/en-us/data-center/rtx-pro-6000-blackwell-server-edition/",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not sold separately in this data set; priced only as part of a prebuilt server"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.nvidia.com/en-us/data-center/rtx-pro-6000-blackwell-server-edition/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 8 fact(s)."
+    },
+    {
+      "source_uri": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-6000-family/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 4 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

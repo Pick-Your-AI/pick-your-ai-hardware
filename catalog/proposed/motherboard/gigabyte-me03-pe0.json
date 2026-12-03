@@ -1,0 +1,460 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "gigabyte-me03-pe0",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "Gigabyte ME03-PE0",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Gigabyte",
+    "model": "ME03-PE0",
+    "revision": null,
+    "segment": "server",
+    "platform": {
+      "value": "AMD EPYC SP6 single-socket",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "SP6 (LGA4844)",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "System on Chip",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "AMD EPYC 8004"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_tdp_max": {
+      "value": 225,
+      "unit": "W",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "cTDP up to 225W"
+    },
+    "form_factor": {
+      "value": "ATX",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 304.8,
+        "d": 243.8
+      },
+      "unit": "mm",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 RDIMM",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 6,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 6,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 1,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "6 slots / 6 channels."
+      },
+      "max_capacity": {
+        "value": null,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not stated."
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "EPYC 8004",
+            "dpc": 1,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 4800,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "mrdimm": {
+        "value": null,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not listed."
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "RDIMM-only."
+      },
+      "population_rules": {
+        "value": null,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not transcribed."
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not described."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "Slot_7",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 7,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "SoC platform, no PCH → CPU [inferred]; position = slot number [inferred]."
+      },
+      {
+        "value": {
+          "id": "Slot_6",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 6,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "SoC platform, no PCH → CPU [inferred]; position = slot number [inferred]."
+      },
+      {
+        "value": {
+          "id": "Slot_5",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 5,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "SoC platform, no PCH → CPU [inferred]; position = slot number [inferred]."
+      },
+      {
+        "value": {
+          "id": "Slot_4",
+          "mechanical": "x16",
+          "electrical_lanes": 8,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": "Slot_3",
+          "atx_position": 4,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "SoC platform, no PCH → CPU [inferred]; position = slot number [inferred]."
+      },
+      {
+        "value": {
+          "id": "Slot_3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": "Slot_4",
+          "atx_position": 3,
+          "conditional": [
+            {
+              "when": "Slot_4 empty",
+              "width": 16
+            },
+            {
+              "when": "Slot_4 populated",
+              "width": 8
+            }
+          ],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "SoC platform, no PCH → CPU [inferred]; position = slot number [inferred]."
+      },
+      {
+        "value": {
+          "id": "Slot_2",
+          "mechanical": "x16",
+          "electrical_lanes": 8,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": "Slot_1",
+          "atx_position": 2,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "SoC platform, no PCH → CPU [inferred]; position = slot number [inferred]."
+      },
+      {
+        "value": {
+          "id": "Slot_1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": "Slot_2",
+          "atx_position": 1,
+          "conditional": [
+            {
+              "when": "Slot_2 empty",
+              "width": 16
+            },
+            {
+              "when": "Slot_2 populated",
+              "width": 8
+            }
+          ],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "SoC platform, no PCH → CPU [inferred]; position = slot number [inferred]."
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2",
+          "electrical_lanes": 4,
+          "gen": 3,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "PCIe Gen3 x4; root inferred (SoC)."
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "MCIO 8i",
+          "connector": "MCIO 8i",
+          "count": 2,
+          "lanes_each": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": [
+            "SATA (default)"
+          ],
+          "notes": "4x Gen5 NVMe or 16x SATA total"
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Root inferred (SoC)."
+      }
+    ],
+    "lane_sharing": {
+      "value": {
+        "Slot_3/Slot_4": "x16/0 or x8/x8 (Gen4)",
+        "Slot_1/Slot_2": "x16/0 or x8/x8 (Gen4)"
+      },
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not transcribed."
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated. Gen5 x16 at Slot_7/6/5 (adjacent) → 2 Gen5 double-width + Gen4 slots below [inference]."
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "gpu_slot_gap_positions": {
+          "Slot_7->Slot_5": 2,
+          "Slot_5->Slot_3": 2,
+          "Slot_3->Slot_1": 2
+        }
+      },
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "Assumes slot number = position."
+    },
+    "networking": {
+      "value": [
+        "2x 1GbE Broadcom BCM5720 (NCSI)",
+        "1x 1GbE management LAN"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "ASPEED AST2600 (AMI MegaRAC SP-X)",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+      "locator": "PDF p.11",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": [
+        "1x 24-pin ATX",
+        "2x 8-pin ATX 12V"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+      "locator": "PDF p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+      "https://www.gigabyte.com/Enterprise/Server-Motherboard/ME03-PE0"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_me03pe0_e_v1.0.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 34 fact(s)."
+    },
+    {
+      "source_uri": "https://www.gigabyte.com/Enterprise/Server-Motherboard/ME03-PE0",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Listed as a record source on 2026-12-03; no single fact cites it."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

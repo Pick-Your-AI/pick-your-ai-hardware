@@ -1,0 +1,248 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "amd-epyc-9755",
+  "kind": "cpu",
+  "tier": "T2",
+  "name": "AMD EPYC 9755",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "AMD",
+    "model": "EPYC 9755",
+    "revision": "EPYC 9005 Series",
+    "part_class": "cpu",
+    "family": "EPYC 9005 Series",
+    "launch_date": {
+      "value": "10/10/2024",
+      "unit": "date",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "SP5",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cores_total": {
+      "value": 128,
+      "unit": "cores",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cores_p": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AMD lists a single core type for this SKU; no P/E split published"
+    },
+    "cores_e": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "no E-cores listed"
+    },
+    "threads": {
+      "value": 256,
+      "unit": "threads",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "base_clock": {
+      "value": 2.7,
+      "unit": "GHz",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "boost_clock": {
+      "value": 4.1,
+      "unit": "GHz",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor 'Up to' max single-core boost"
+    },
+    "all_core_boost": {
+      "value": 4.1,
+      "unit": "GHz",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "l3_cache": {
+      "value": 512.0,
+      "unit": "MB",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "tdp": {
+      "value": 500.0,
+      "unit": "W",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "ctdp_range": {
+      "value": "450-500W",
+      "unit": "W",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "ppt": {
+      "value": null,
+      "unit": "W",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AMD product page lists TDP only; PPT not published there"
+    },
+    "pcie_version": {
+      "value": "PCIe® 5.0 x128",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_type": {
+      "value": "DDR5",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_subtype": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "subtype (UDIMM/RDIMM) not listed on page"
+    },
+    "memory_channels": {
+      "value": 12,
+      "unit": "channels",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_max_capacity": {
+      "value": null,
+      "unit": "GB",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "max memory not listed on this AMD product page (EPYC/Threadripper pages omit it)"
+    },
+    "ecc": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "ECC field not listed on this product page"
+    },
+    "avx512": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Supported Extensions not listed on this page (EPYC pages omit ISA list)"
+    },
+    "amx": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "ISA list not on page"
+    },
+    "avx_vnni": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AMD page's Supported Extensions list does not break out AVX-512 VNNI / AVX-VNNI"
+    },
+    "launch_price": {
+      "value": 10931.0,
+      "unit": "USD",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "AMD 1kU (tray, 1,000-unit) price, not retail"
+    },
+    "pcie_lanes_cpu_total": {
+      "value": 128,
+      "unit": "lanes",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "locator": "spec section 'Connectivity: PCI Express Version'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "per-socket lane count from 'PCIe 5.0 xN'; 2P lane totals depend on xGMI link config and are not given on page"
+    },
+    "pcie_lanes_cpu_usable": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "page gives only total 'PCIe 5.0 xN'"
+    },
+    "pcie_lanes_cpu_gen5": {
+      "value": 128,
+      "unit": "lanes",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_speed_by_population": {
+      "value": [
+        {
+          "dimms_per_channel": null,
+          "ranks": null,
+          "speed_mts": 6400
+        }
+      ],
+      "unit": "MT/s",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor states only 'Up to 6400 MT/s'; no per-DPC/rank breakdown on page"
+    },
+    "memory_bandwidth_per_socket": {
+      "value": 614.0,
+      "unit": "GB/s",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "locator": "spec section 'Connectivity: Per Socket Mem BW'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "AMD theoretical peak"
+    },
+    "socket_count": {
+      "value": "1P / 2P",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9755.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 21 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

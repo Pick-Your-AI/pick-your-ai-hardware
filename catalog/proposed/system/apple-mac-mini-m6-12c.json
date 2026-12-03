@@ -1,0 +1,94 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "apple-mac-mini-m6-12c",
+  "kind": "system",
+  "tier": "T2",
+  "name": "Apple Mac mini (M6 12-core CPU, 12-core GPU)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Apple",
+    "model": "Mac mini (M6 12-core CPU, 12-core GPU)",
+    "revision": null,
+    "class": "small-ai-pc",
+    "configuration": {
+      "cpu": {
+        "value": "M6 (12-core CPU, 12-core GPU)",
+        "source_uri": "https://www.apple.com/shop/buy-mac/mac-mini",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "cpu_ref": "apple-m6-12c-12g",
+      "gpu_count": {
+        "value": 1,
+        "unit": "count",
+        "source_uri": "https://www.apple.com/shop/buy-mac/mac-mini",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "gpu_model": {
+        "value": "integrated Apple GPU (12-core CPU, 12-core GPU)",
+        "source_uri": "https://www.apple.com/shop/buy-mac/mac-mini",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "memory": {
+        "value": "16GB unified memory (lowest M6 config on specs page)",
+        "source_uri": "https://www.apple.com/mac-mini/specs/",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "base memory/SSD for this chip per tech-specs page; the buy page's variant data gives only chip + 'From' price"
+      },
+      "storage": {
+        "value": "256GB SSD (lowest M6 config on specs page)",
+        "source_uri": "https://www.apple.com/mac-mini/specs/",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "base memory/SSD for this chip per tech-specs page; the buy page's variant data gives only chip + 'From' price"
+      },
+      "psu": {
+        "value": "internal; max continuous power 155W",
+        "source_uri": "https://www.apple.com/shop/buy-mac/mac-mini",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "price": {
+      "value": {
+        "amount": 899.0,
+        "currency": "USD",
+        "date": "2026-12-03",
+        "promo": false,
+        "promo_detail": null,
+        "compare_at": null
+      },
+      "unit": "USD",
+      "source_uri": "https://www.apple.com/shop/buy-mac/mac-mini",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Apple buy page variant data: 'From $…' price for this chip variant (promoSavings null)"
+    },
+    "included": {
+      "value": "macOS; power cord",
+      "source_uri": "https://www.apple.com/shop/buy-mac/mac-mini",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "notes": "specs page lists three M6 models (16GB/256GB, 16GB/512GB, 24GB/512GB); which one carries the $899 'From' price is not stated in the buy-page data"
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.apple.com/shop/buy-mac/mac-mini",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 6 fact(s)."
+    },
+    {
+      "source_uri": "https://www.apple.com/mac-mini/specs/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 2 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

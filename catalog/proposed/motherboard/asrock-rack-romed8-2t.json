@@ -1,0 +1,489 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asrock-rack-romed8-2t",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "ASRock Rack ROMED8-2T",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASRock Rack",
+    "model": "ROMED8-2T",
+    "revision": "R1.03 (latch slot)",
+    "segment": "server",
+    "platform": {
+      "value": "AMD EPYC SP3 single-socket (DDR4, PCIe 4.0)",
+      "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "SP3 (LGA4094)",
+      "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "System on chip",
+      "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "AMD EPYC 7003",
+        "AMD EPYC 7002"
+      ],
+      "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Latest BIOS supports 7003/7002 only (7001 dropped)."
+    },
+    "cpu_tdp_max": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated in spec table."
+    },
+    "form_factor": {
+      "value": "ATX",
+      "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 244
+      },
+      "unit": "mm",
+      "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR4 RDIMM / LRDIMM / NVDIMM",
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 8,
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 8,
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "'Eight channel DDR4 memory technology (1DPC)'."
+      },
+      "dimms_per_channel": {
+        "value": 1,
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "max_capacity": {
+        "value": "RDIMM up to 64GB; LRDIMM up to 128GB (validation pending) per DIMM",
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "EPYC 7002/7003",
+            "dpc": 1,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 3200,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "EPYC 7002/7003",
+            "dpc": 1,
+            "module": "LRDIMM",
+            "ranks": "any",
+            "mt_s": 3200,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "LRDIMM 3200 'wait for the device to be validated'."
+      },
+      "mrdimm": {
+        "value": false,
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "DDR4 platform."
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "population_rules": {
+        "value": null,
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not transcribed."
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not described in spec chapter."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIE7",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 1,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "locator": "PDF p.32, 2.5 Expansion Slots table",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position from layout drawing word coordinates (PCIE7 nearest CPU)."
+      },
+      {
+        "value": {
+          "id": "PCIE6",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 2,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "locator": "PDF p.32, 2.5 Expansion Slots table",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position from layout drawing word coordinates (PCIE7 nearest CPU)."
+      },
+      {
+        "value": {
+          "id": "PCIE5",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 3,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "locator": "PDF p.32, 2.5 Expansion Slots table",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position from layout drawing word coordinates (PCIE7 nearest CPU)."
+      },
+      {
+        "value": {
+          "id": "PCIE4",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 4,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "locator": "PDF p.32, 2.5 Expansion Slots table",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position from layout drawing word coordinates (PCIE7 nearest CPU)."
+      },
+      {
+        "value": {
+          "id": "PCIE3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 5,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "locator": "PDF p.32, 2.5 Expansion Slots table",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position from layout drawing word coordinates (PCIE7 nearest CPU)."
+      },
+      {
+        "value": {
+          "id": "PCIE2",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": "M2_1, SATA_4_7, OCU1, OCU2",
+          "atx_position": 6,
+          "conditional": [
+            {
+              "when": "PE8_SEL/PE16_SEL default",
+              "width": 16
+            },
+            {
+              "when": "jumpers: M2_1 + SATA_4_7 enabled",
+              "width": 8
+            },
+            {
+              "when": "jumpers: OCU1/OCU2 enabled",
+              "width": 0
+            }
+          ],
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "locator": "PDF p.32, 2.5 Expansion Slots table",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position from layout drawing word coordinates (PCIE7 nearest CPU)."
+      },
+      {
+        "value": {
+          "id": "PCIE1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 7,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "locator": "PDF p.32, 2.5 Expansion Slots table",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position from layout drawing word coordinates (PCIE7 nearest CPU)."
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M2_1",
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2230/2242/2260/2280",
+          "shares_with": "PCIE2",
+          "notes": "SATA3 or PCIe 4.0 x4; enabled only when PCIE2 is x8/disabled via jumpers"
+        },
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_2",
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2230-22110",
+          "shares_with": null,
+          "notes": "SATA3 or PCIe 4.0 x4"
+        },
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "OCU1/OCU2",
+          "connector": "OCuLink",
+          "count": 2,
+          "lanes_each": 4,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": "Enabled only when PCIE2 disabled (jumpers); lanes per OCuLink port not stated on spec page"
+        },
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "locator": "PDF p.33, 2.6 Jumper Setup",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "Mini SAS HD",
+          "connector": "mini SAS HD (SATA)",
+          "count": 2,
+          "lanes_each": null,
+          "gen": null,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": "8 SATA3 total; SATA_4_7 shared with PCIE2 jumpers"
+        },
+        "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": "PCIE2 shares with M2_1 / SATA_4_7 / OCU1 / OCU2 via PE8_SEL/PE16_SEL: default PCIE2 x16 (M2_1, SATA_4_7, OCU disabled); x8 mode enables M2_1+SATA_4_7; PCIE2 disabled enables OCU1/OCU2 (or all).",
+      "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+      "locator": "PDF p.33, 2.6 Jumper Setup",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "BIOS bifurcation options not transcribed."
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated by ASRock Rack; 7 consecutive x16 slots → 4 double-width physically at PCIE7/5/3/1 [inference]."
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "gpu_slot_gap_positions": {
+          "PCIE7->PCIE5": 2,
+          "PCIE5->PCIE3": 2,
+          "PCIE3->PCIE1": 2
+        }
+      },
+      "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+      "locator": "PDF p.14, 1.4 layout",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "Slots equally spaced ~25 pt apart in drawing; ATX pitch assumed."
+    },
+    "networking": {
+      "value": [
+        "2x 10GBase-T Intel X550-AT2 (ROMED8-2T; /BCM variant: Broadcom BCM57416)",
+        "1x dedicated IPMI LAN (RTL8211E)"
+      ],
+      "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+      "locator": "PDF p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "ASPEED AST2500",
+      "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+      "locator": "PDF p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+      "locator": "PDF p.10",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not transcribed from spec table."
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+      "https://www.asrockrack.com/general/productdetail.asp?Model=ROMED8-2T"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 36 fact(s)."
+    },
+    {
+      "source_uri": "https://www.asrockrack.com/general/productdetail.asp?Model=ROMED8-2T",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Listed as a record source on 2026-12-03; no single fact cites it."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

@@ -1,0 +1,391 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "supermicro-h13sra-f",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "Supermicro H13SRA-F",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Supermicro",
+    "model": "H13SRA-F",
+    "revision": null,
+    "segment": "workstation",
+    "platform": {
+      "value": "AMD Threadripper sTR5 / TRX50",
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "sTR5 (LGA4844)",
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "AMD TRX50",
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "Ryzen Threadripper PRO 7000/9000 WX",
+        "Ryzen Threadripper 7000/9000"
+      ],
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_tdp_max": {
+      "value": 350,
+      "unit": "W",
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "ATX",
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+      "locator": "PDF p.15",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 243.8
+      },
+      "unit": "mm",
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+      "locator": "PDF p.15",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 ECC RDIMM / 3DS RDIMM",
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 4,
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 4,
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "TRX50 is 4-channel; 4 slots (A1,C1,E1,G1 per layout)."
+      },
+      "dimms_per_channel": {
+        "value": 1,
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "max_capacity": {
+        "value": "1TB",
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "Threadripper 7000/9000",
+            "dpc": 1,
+            "module": "RDIMM/3DS",
+            "ranks": "any",
+            "mt_s": 5200,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "'or higher with overclocking support' (not guaranteed)."
+      },
+      "mrdimm": {
+        "value": null,
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not listed."
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "population_rules": {
+        "value": null,
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not transcribed."
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not described."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "CPU SLOT6",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 2,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position from Supermicro bottom-up numbering on ATX [inferred]; SLOT1/4 are x8 slots (mechanical size from layout text 'PCIe 5.0 X8')."
+      },
+      {
+        "value": {
+          "id": "CPU SLOT4",
+          "mechanical": "x8",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 4,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position from Supermicro bottom-up numbering on ATX [inferred]; SLOT1/4 are x8 slots (mechanical size from layout text 'PCIe 5.0 X8')."
+      },
+      {
+        "value": {
+          "id": "CPU SLOT3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 5,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position from Supermicro bottom-up numbering on ATX [inferred]; SLOT1/4 are x8 slots (mechanical size from layout text 'PCIe 5.0 X8')."
+      },
+      {
+        "value": {
+          "id": "CPU SLOT1",
+          "mechanical": "x8",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 7,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position from Supermicro bottom-up numbering on ATX [inferred]; SLOT1/4 are x8 slots (mechanical size from layout text 'PCIe 5.0 X8')."
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2-C1",
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": null,
+          "cpu_socket": null,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Root (CPU vs TRX50) not stated."
+      },
+      {
+        "value": {
+          "id": "M.2-C2",
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": null,
+          "cpu_socket": null,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Root (CPU vs TRX50) not stated."
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "JMCIO-1/2",
+          "connector": "MCIO x8",
+          "count": 1,
+          "lanes_each": 8,
+          "gen": 4,
+          "root": "chipset",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": "two NVMe 2.5in SSDs, not hot-swappable, 'supported by TRX50'"
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+        "locator": "PDF p.12, connector table",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No sharing stated."
+    },
+    "bifurcation": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not transcribed."
+    },
+    "max_gpus_double_width": {
+      "value": 2,
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+      "locator": "PDF p.52, GPU cards and required power connectors",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Power-connector table lists configurations up to two single-, two double- and two triple-width GPUs; connect JPW1+JPW2+JPW3 for multiple GPUs."
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "gpu_slot_gap_positions": {
+          "SLOT6->SLOT3": 3
+        }
+      },
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "networking": {
+      "value": [
+        "2x 1GbE Broadcom BCM5720",
+        "1x dedicated BMC LAN"
+      ],
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "ASPEED AST2600",
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": [
+        "24-pin ATX (JPW1)",
+        "2x 8-pin 12V CPU (JPW2, JPW3)",
+        "2x 4-pin 12V pump power"
+      ],
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+      "locator": "PDF p.12, connector table",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+      "https://www.supermicro.com/en/products/motherboard/h13sra-f"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2640.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 32 fact(s)."
+    },
+    {
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13sra-f",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Listed as a record source on 2026-12-03; no single fact cites it."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

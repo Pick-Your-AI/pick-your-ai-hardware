@@ -1,0 +1,483 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "msi-meg-z890-godlike",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "MSI MEG Z890 GODLIKE",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "MSI",
+    "model": "MEG Z890 GODLIKE",
+    "revision": "unspecified",
+    "segment": "consumer-desktop",
+    "manual": {
+      "value": "MSI MEG Z890 GODLIKE User Guide (English, MEGZ890GODLIKE_English.pdf)",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor user manual used as primary source"
+    },
+    "socket": {
+      "value": "LGA1851",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+      "locator": "p.16",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "unit": "count",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+      "locator": "p.16",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "Intel Z890",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+      "locator": "p.16",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": "Intel Core Ultra processors (Series 2), LGA1851",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+      "locator": "p.16",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "E-ATX",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+      "locator": "p.20",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 277
+      },
+      "unit": "mm",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+      "locator": "p.20",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "12 in x 10.9 in (304.8 mm x 277 mm)"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 UDIMM / CUDIMM",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+        "locator": "p.16",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 4,
+        "unit": "count",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+        "locator": "p.16",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+        "locator": "p.16",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+        "locator": "p.16",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "DIMM slots / channels as stated in the manual"
+      },
+      "max_capacity": {
+        "value": 256,
+        "unit": "GB",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+        "locator": "p.16",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "dimms": 2,
+            "dpc": 1,
+            "ranks": 1,
+            "mt_s": 9200,
+            "oc": true,
+            "cpu": "Core Ultra (Series 2)"
+          },
+          {
+            "dimms": 2,
+            "dpc": 1,
+            "ranks": 2,
+            "mt_s": 7200,
+            "oc": true,
+            "cpu": "Core Ultra (Series 2)"
+          },
+          {
+            "dimms": 4,
+            "dpc": 2,
+            "ranks": 1,
+            "mt_s": 6400,
+            "oc": true,
+            "cpu": "Core Ultra (Series 2)"
+          },
+          {
+            "dimms": 4,
+            "dpc": 2,
+            "ranks": 2,
+            "mt_s": 5600,
+            "oc": true,
+            "cpu": "Core Ultra (Series 2)"
+          },
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 6400,
+            "oc": false,
+            "cpu": "Core Ultra (Series 2)",
+            "note": "JEDEC range 6400-4800 MT/s per MSI spec page"
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://www.msi.com/Motherboard/MEG-Z890-GODLIKE/Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "1DPC/2DPC rates are 'max. overclocking' values from the MSI specification page https://www.msi.com/Motherboard/MEG-Z890-GODLIKE/Specification (checked 2026-12-03); not guaranteed; dimms assumes 2 slots per channel populated symmetrically"
+      },
+      "ecc": {
+        "value": "non-ECC unbuffered only",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+        "locator": "p.16",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "manual/spec page: 'Supports Non-ECC, Un-buffered memory'"
+      },
+      "population_rules": {
+        "value": "1 DIMM: DIMMA2; 2 DIMMs: DIMMA2 + DIMMB2; 4 DIMMs: all ('Always insert memory modules in the DIMMA2 slot first')",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+        "locator": "p.35",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCI_E1",
+          "mechanical": 16,
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCI_E2",
+            "M2_6"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "PCI_E2 in use / x8 config",
+              "lanes": 8
+            }
+          ],
+          "atx_position": 2,
+          "layout_offset_from_bottom_edge_mm": null
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+        "locator": "p.16",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "positions read visually from the layout (callout labels); PCI_E2 slot body measured 43 mm from bottom edge atx_position measured from manual layout drawing (https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf p.30); inferred"
+      },
+      {
+        "value": {
+          "id": "PCI_E2",
+          "mechanical": 16,
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCI_E1",
+            "M2_6"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "PCIe 5.0 M.2 in M2_6",
+              "lanes": 4
+            }
+          ],
+          "atx_position": 6,
+          "layout_offset_from_bottom_edge_mm": null
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+        "locator": "p.16",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf p.30); inferred"
+      },
+      {
+        "value": {
+          "id": "PCI_E3",
+          "mechanical": 4,
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "chipset",
+          "root_port": null,
+          "shares_with": [
+            "M2_5"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "M.2 SSD in M2_5",
+              "lanes": 0,
+              "state": "unavailable"
+            }
+          ],
+          "atx_position": 7,
+          "layout_offset_from_bottom_edge_mm": null
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+        "locator": "p.16",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf p.30); inferred"
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M2_1",
+          "gen": 5,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2260/2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_2",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2260/2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_3",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2260/2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_4",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2260/2280/22110",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_5",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2260/2280/22110",
+          "shares_with": [
+            "PCI_E3"
+          ],
+          "notes": "PCIe 4.0 x4 or SATA"
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_6",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset (default) or CPU Gen5 x4",
+          "size": "2242/2280",
+          "shares_with": [
+            "PCI_E1",
+            "PCI_E2"
+          ],
+          "notes": "CPU Gen5 x4 mode makes PCI_E1 x8 + PCI_E2 x4"
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2 XPANDER-Z SLIDER GEN5 (2 slots)",
+          "gen": 5,
+          "electrical_lanes": 4,
+          "root": "CPU via host slot",
+          "size": "2280",
+          "shares_with": [],
+          "notes": "bundled card; data disks only"
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": [
+        "Auto: PCI_E1 x16, or x8 + PCI_E2 x8, or x8 + PCI_E2 x4/x4 (XPANDER card)",
+        "PCI_E1 x8 + PCI_E2 x4 + M2_6 Gen5 x4 (CPU)",
+        "M2_5 populated: PCI_E3 unavailable"
+      ],
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+      "locator": "p.38",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": "PCI_E1: x16, x8/x8, x8/x4/x4; PCI_E2: x8 or x4/x4 (CPU PCIe Lanes Configuration in BIOS)",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+      "locator": "p.38",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "positions": {
+          "PCI_E1": 2,
+          "PCI_E2": 6
+        },
+        "gpu_slot_gap_positions": {
+          "PCI_E1->PCI_E2": 4
+        },
+        "gap_mm": {
+          "PCI_E1->PCI_E2": 81.3
+        }
+      },
+      "unit": "mm",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+      "locator": "p.30",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "slot positions counted on the manual's to-scale layout drawing; ATX pitch 0.8 in = 20.32 mm; a card of N slots fits above the next slot if gap >= N"
+    },
+    "max_gpus_double_width": {
+      "value": 2,
+      "unit": "count",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+      "locator": "p.30",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "x16-mechanical slots with >=2-position spacing: PCI_E1@pos2(CPU x16 max), PCI_E2@pos6(CPU x8 max); 2 of them CPU-attached; a dual-slot card in position 7 needs an 8-slot case; electrical width per slot_conditional table"
+    },
+    "networking": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not transcribed"
+    },
+    "bmc": {
+      "value": null,
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+      "locator": "p.16",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "no BMC listed in the specifications summary"
+    },
+    "power_connectors": {
+      "value": {
+        "atx_24pin": 1,
+        "eps_8pin": 2,
+        "eps_4pin": 0,
+        "pcie_aux": 1
+      },
+      "unit": "count",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+      "locator": "p.18",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "2 x 8-pin +12V; 1 x 8-pin PCIe power; 1 x 8-pin PD power"
+    },
+    "price": {
+      "value": null,
+      "unit": "USD",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "MSI US store product price not identifiable on 2026-12-03"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ890GODLIKE_English.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 30 fact(s)."
+    },
+    {
+      "source_uri": "https://www.msi.com/Motherboard/MEG-Z890-GODLIKE/Specification",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

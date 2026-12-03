@@ -1,0 +1,486 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asrock-x570-taichi",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "ASRock X570 Taichi",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASRock",
+    "model": "X570 Taichi",
+    "revision": "unspecified",
+    "segment": "consumer-desktop (AM4 legacy)",
+    "manual": {
+      "value": "ASRock X570 Taichi User Manual (English)",
+      "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor user manual used as primary source"
+    },
+    "socket": {
+      "value": "AM4",
+      "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "unit": "count",
+      "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "AMD X570",
+      "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": "AMD Ryzen 2000/3000 series (manual edition); later CPUs via CPU support list",
+      "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "ATX",
+      "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 244
+      },
+      "unit": "mm",
+      "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "ATX form factor per manual; 305 x 244 mm is the ATX standard size, vendor dimension page not read"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR4 UDIMM",
+        "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 4,
+        "unit": "count",
+        "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "DIMM slots / channels as stated in the manual"
+      },
+      "max_capacity": {
+        "value": 128,
+        "unit": "GB",
+        "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "dimms": 1,
+            "dpc": 1,
+            "ranks": "SR/DR",
+            "mt_s": 3200,
+            "oc": false,
+            "cpu": "Ryzen 3000 (Matisse)",
+            "slots": "A2"
+          },
+          {
+            "dimms": 2,
+            "dpc": 1,
+            "ranks": "SR/DR",
+            "mt_s": 3200,
+            "oc": false,
+            "cpu": "Ryzen 3000 (Matisse)",
+            "slots": "A2+B2"
+          },
+          {
+            "dimms": 4,
+            "dpc": 2,
+            "ranks": "SR",
+            "mt_s": 2933,
+            "oc": false,
+            "cpu": "Ryzen 3000 (Matisse)"
+          },
+          {
+            "dimms": 4,
+            "dpc": 2,
+            "ranks": "SR/DR mixed",
+            "mt_s": 2667,
+            "oc": false,
+            "cpu": "Ryzen 3000 (Matisse)"
+          },
+          {
+            "dimms": 4,
+            "dpc": 2,
+            "ranks": "DR",
+            "mt_s": 2667,
+            "oc": false,
+            "cpu": "Ryzen 3000 (Matisse)"
+          },
+          {
+            "dimms": 2,
+            "dpc": 1,
+            "ranks": "SR/DR",
+            "mt_s": 2933,
+            "oc": false,
+            "cpu": "Ryzen 2000 (Pinnacle Ridge)"
+          },
+          {
+            "dimms": 4,
+            "dpc": 2,
+            "ranks": "SR",
+            "mt_s": 2933,
+            "oc": false,
+            "cpu": "Ryzen 2000 (Pinnacle Ridge)"
+          },
+          {
+            "dimms": 4,
+            "dpc": 2,
+            "ranks": "DR",
+            "mt_s": 2133,
+            "oc": false,
+            "cpu": "Ryzen 2000 (Pinnacle Ridge)",
+            "note": "2133-2400"
+          },
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 4666,
+            "oc": true,
+            "cpu": "Ryzen 3000 (Matisse)"
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "'AMD non-XMP Memory Frequency Support' table (manual p.26 printed) gives JEDEC rates by slot population and rank; OC value from spec list"
+      },
+      "ecc": {
+        "value": "ECC and non-ECC unbuffered (Matisse, Pinnacle Ridge); Picasso: ECC only with PRO CPUs",
+        "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "population_rules": {
+        "value": "2 DIMMs: install DDR4_A2 and DDR4_B2 first; dual channel needs identical pairs",
+        "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+        "locator": "p.34",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIE1",
+          "mechanical": 16,
+          "electrical_lanes": 16,
+          "gen": 4,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCIE3"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "dual cards",
+              "lanes": 8
+            },
+            {
+              "when": "Ryzen 2000 (Pinnacle Ridge)/Picasso",
+              "gen": 3
+            }
+          ],
+          "atx_position": 2,
+          "layout_offset_from_bottom_edge_mm": null
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+        "locator": "p.37",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "positions computed from label coordinates vs board outline on layout p.16 atx_position measured from manual layout drawing (https://download.asrock.com/Manual/X570%20Taichi.pdf p.16); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIE2",
+          "mechanical": 1,
+          "electrical_lanes": 1,
+          "gen": 4,
+          "root": "chipset",
+          "root_port": null,
+          "shares_with": [],
+          "notes": "root inferred (x1 slot, not stated)",
+          "conditional": [],
+          "atx_position": 4,
+          "layout_offset_from_bottom_edge_mm": null
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+        "locator": "p.37",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download.asrock.com/Manual/X570%20Taichi.pdf p.16); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIE3",
+          "mechanical": 16,
+          "electrical_lanes": 8,
+          "gen": 4,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCIE1"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "Picasso APU",
+              "lanes": 0,
+              "state": "N/A"
+            }
+          ],
+          "atx_position": 5,
+          "layout_offset_from_bottom_edge_mm": null
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+        "locator": "p.37",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download.asrock.com/Manual/X570%20Taichi.pdf p.16); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIE4",
+          "mechanical": 1,
+          "electrical_lanes": 1,
+          "gen": 4,
+          "root": "chipset",
+          "root_port": null,
+          "shares_with": [],
+          "notes": "root inferred (x1 slot, not stated)",
+          "conditional": [],
+          "atx_position": 6,
+          "layout_offset_from_bottom_edge_mm": null
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+        "locator": "p.37",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download.asrock.com/Manual/X570%20Taichi.pdf p.16); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIE5",
+          "mechanical": 16,
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "chipset",
+          "root_port": null,
+          "shares_with": [
+            "M2_3"
+          ],
+          "notes": "Gen4 x4 even with Gen3 CPUs, consistent with chipset attachment (root inferred)",
+          "conditional": [],
+          "atx_position": 7,
+          "layout_offset_from_bottom_edge_mm": null
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+        "locator": "p.37",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download.asrock.com/Manual/X570%20Taichi.pdf p.16); inferred"
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M2_1",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": null,
+          "size": "2242/2260/2280",
+          "shares_with": [],
+          "notes": "PCIe Gen4 x4 with Matisse, Gen3 x4 with Pinnacle/Picasso (CPU-dependent → CPU-attached, inferred); also SATA"
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+        "locator": "p.13",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_2",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": null,
+          "size": "2260/2280",
+          "shares_with": [],
+          "notes": "root not stated"
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+        "locator": "p.13",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_3",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": null,
+          "size": "2230-22110",
+          "shares_with": [
+            "PCIE5"
+          ],
+          "notes": "root not stated; disabled when PCIE5 occupied; also SATA"
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+        "locator": "p.13",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": [
+        "Matisse: PCIE1 x16 single; dual x8/x8 (PCIE1/PCIE3); triple x8/x8/x4 (PCIE5)",
+        "Pinnacle Ridge: Gen3 x8/x8 + Gen4 x4",
+        "PCIE5 occupied: M2_3 disabled"
+      ],
+      "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+      "locator": "p.37",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": "PCIE1/PCIE3: x16 or x8/x8",
+      "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+      "locator": "p.37",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "positions": {
+          "PCIE1": 2,
+          "PCIE3": 5,
+          "PCIE5": 7
+        },
+        "gpu_slot_gap_positions": {
+          "PCIE1->PCIE3": 3,
+          "PCIE3->PCIE5": 2
+        },
+        "gap_mm": {
+          "PCIE1->PCIE3": 61.0,
+          "PCIE3->PCIE5": 40.6
+        }
+      },
+      "unit": "mm",
+      "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+      "locator": "p.16",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "slot positions counted on the manual's to-scale layout drawing; ATX pitch 0.8 in = 20.32 mm; a card of N slots fits above the next slot if gap >= N"
+    },
+    "max_gpus_double_width": {
+      "value": 3,
+      "unit": "count",
+      "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+      "locator": "p.16",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "x16-mechanical slots with >=2-position spacing: PCIE1@pos2(CPU x16 max), PCIE3@pos5(CPU x8 max), PCIE5@pos7(chipset x4 max); 2 of them CPU-attached; a dual-slot card in position 7 needs an 8-slot case; electrical width per slot_conditional table"
+    },
+    "networking": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not transcribed"
+    },
+    "bmc": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "no BMC listed in the specifications summary"
+    },
+    "power_connectors": {
+      "value": {
+        "atx_24pin": 1,
+        "eps_8pin": 1,
+        "eps_4pin": 1,
+        "pcie_aux": 0
+      },
+      "unit": "count",
+      "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+      "locator": "p.14",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "1 x 8-pin + 1 x 4-pin 12V"
+    },
+    "price": {
+      "value": null,
+      "unit": "USD",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AM4 legacy; no MSRP found"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://download.asrock.com/Manual/X570%20Taichi.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 29 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

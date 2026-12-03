@@ -1,0 +1,86 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "hp-zgx-nano-g1n-128gb-2tb",
+  "kind": "system",
+  "tier": "T2",
+  "name": "HP ZGX Nano G1n AI Station (D10NPUT#ABA)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "HP",
+    "model": "ZGX Nano G1n AI Station (D10NPUT#ABA)",
+    "revision": null,
+    "class": "small-ai-pc",
+    "configuration": {
+      "cpu": {
+        "value": "NVIDIA GB10 Grace Blackwell Superchip (20-core Arm: 10x Cortex-X925 + 10x Cortex-A725)",
+        "source_uri": "https://www.hp.com/us-en/shop/slp/hp-workstations/zgx-nano",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "cpu_ref": null,
+      "gpu_count": {
+        "value": 1,
+        "unit": "count",
+        "source_uri": "https://www.hp.com/us-en/shop/slp/hp-workstations/zgx-nano",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "gpu_model": {
+        "value": "integrated Blackwell GPU in GB10",
+        "source_uri": "https://www.hp.com/us-en/shop/slp/hp-workstations/zgx-nano",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "memory": {
+        "value": "128 GB unified memory",
+        "source_uri": "https://www.hp.com/us-en/shop/slp/hp-workstations/zgx-nano",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "storage": {
+        "value": "2 TB SSD",
+        "source_uri": "https://www.hp.com/us-en/shop/slp/hp-workstations/zgx-nano",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "psu": {
+        "value": null,
+        "source_uri": "https://www.hp.com/us-en/shop/slp/hp-workstations/zgx-nano",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "not stated on the vendor page"
+      }
+    },
+    "price": {
+      "value": {
+        "amount": 5849.0,
+        "currency": "USD",
+        "date": "2026-12-03",
+        "promo": false,
+        "promo_detail": null,
+        "compare_at": null
+      },
+      "unit": "USD",
+      "source_uri": "https://www.hp.com/us-en/shop/slp/hp-workstations/zgx-nano",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "included": {
+      "value": "NVIDIA DGX OS",
+      "source_uri": "https://www.hp.com/us-en/shop/slp/hp-workstations/zgx-nano",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "notes": null
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.hp.com/us-en/shop/slp/hp-workstations/zgx-nano",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 8 fact(s). Record sampled in the 2026-12-03 spot check (SPOTCHECKS.md)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

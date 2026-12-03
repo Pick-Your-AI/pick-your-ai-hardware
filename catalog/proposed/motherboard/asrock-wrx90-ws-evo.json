@@ -1,0 +1,473 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asrock-wrx90-ws-evo",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "ASRock WRX90 WS EVO",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASRock",
+    "model": "WRX90 WS EVO",
+    "revision": null,
+    "segment": "workstation",
+    "platform": {
+      "value": "AMD Threadripper PRO sTR5 / WRX90",
+      "source_uri": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "sTR5",
+      "source_uri": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "AMD WRX90",
+      "source_uri": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "Ryzen Threadripper PRO 9000 WX",
+        "Ryzen Threadripper PRO 7000 WX"
+      ],
+      "source_uri": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_tdp_max": {
+      "value": null,
+      "source_uri": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated."
+    },
+    "form_factor": {
+      "value": "EEB",
+      "source_uri": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 330
+      },
+      "unit": "mm",
+      "source_uri": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "12.0 x 13.0 in."
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 ECC RDIMM / RDIMM-3DS",
+        "source_uri": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 8,
+        "source_uri": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 8,
+        "source_uri": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 1,
+        "source_uri": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "8 slots, 8 channels."
+      },
+      "max_capacity": {
+        "value": "2TB",
+        "source_uri": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "Threadripper PRO 7000/9000 WX",
+            "dpc": 1,
+            "module": "RDIMM (OC)",
+            "ranks": "any",
+            "mt_s": 7600,
+            "dimms": null,
+            "oc": true,
+            "board_rev": null
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "'up to 7600+(OC)' is overclocked, not guaranteed; native speed per CPU + Memory Support List. S3 sleep only with 1/2/4 DIMMs."
+      },
+      "mrdimm": {
+        "value": null,
+        "source_uri": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not listed."
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "population_rules": {
+        "value": null,
+        "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not transcribed."
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not described."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIE1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 1,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+        "locator": "PDF p.6, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position from layout label coordinates (consecutive)."
+      },
+      {
+        "value": {
+          "id": "PCIE2",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 2,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+        "locator": "PDF p.6, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position from layout label coordinates (consecutive)."
+      },
+      {
+        "value": {
+          "id": "PCIE3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 3,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+        "locator": "PDF p.6, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position from layout label coordinates (consecutive)."
+      },
+      {
+        "value": {
+          "id": "PCIE4",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 4,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+        "locator": "PDF p.6, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position from layout label coordinates (consecutive)."
+      },
+      {
+        "value": {
+          "id": "PCIE5",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 5,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+        "locator": "PDF p.6, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position from layout label coordinates (consecutive)."
+      },
+      {
+        "value": {
+          "id": "PCIE6",
+          "mechanical": "x16",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 6,
+          "conditional": [],
+          "notes": "x8"
+        },
+        "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+        "locator": "PDF p.6, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position from layout label coordinates (consecutive)."
+      },
+      {
+        "value": {
+          "id": "PCIE7",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 7,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+        "locator": "PDF p.6, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position from layout label coordinates (consecutive)."
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M2_1",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2260/2280/22110",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+        "locator": "PDF p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_2",
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "chipset",
+          "cpu_socket": null,
+          "size": "2260/2280",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+        "locator": "PDF p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "MCIO",
+          "connector": "MCIO x4",
+          "count": 2,
+          "lanes_each": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": [
+            "4x SATA each"
+          ],
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+        "locator": "PDF p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "SLIM1",
+          "connector": "SlimSAS SFF-8654 x4",
+          "count": 1,
+          "lanes_each": 4,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": [
+            "4x SATA"
+          ],
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+        "locator": "PDF p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "SLIM2",
+          "connector": "SlimSAS SFF-8654 x4",
+          "count": 1,
+          "lanes_each": 4,
+          "gen": 4,
+          "root": "chipset",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+        "locator": "PDF p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": "No sharing footnotes: PCIE1-5 and PCIE7 at x16, PCIE6 at x8, all CPU.",
+      "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+      "locator": "PDF p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated in chapters checked."
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated as a count; 7 consecutive slots → 4 double-width at PCIE1/3/5/7 physically [inference]."
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "gpu_slot_gap_positions": {
+          "PCIE1->PCIE3": 2,
+          "PCIE3->PCIE5": 2,
+          "PCIE5->PCIE7": 2
+        }
+      },
+      "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+      "locator": "PDF p.10, layout label coordinates",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "networking": {
+      "value": [
+        "2x 10GbE Intel X710-AT2",
+        "1x dedicated IPMI LAN (RTL8211F)"
+      ],
+      "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+      "locator": "PDF p.7",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "ASPEED AST2600",
+      "source_uri": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": [
+        "1x 24-pin ATX",
+        "1x 3-pin ATX",
+        "2x 8-pin ATX 12V",
+        "2x 6-pin PCIe 12V (board)",
+        "2x 6-pin graphics 12V (for PCIe cards)"
+      ],
+      "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+      "locator": "PDF p.8",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+      "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 18 fact(s)."
+    },
+    {
+      "source_uri": "https://download.asrock.com/Manual/WRX90%20WS%20EVO.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 19 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

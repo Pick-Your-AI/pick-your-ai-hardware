@@ -1,0 +1,34 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "offer.asus-pro-ws-trx50-sage-wifi-a",
+  "kind": "offer",
+  "tier": "T2",
+  "name": "Price observation: ASUS Pro WS TRX50-SAGE WIFI A",
+  "version": "2026-12-03",
+  "spec": {
+    "item_ref": "asus-pro-ws-trx50-sage-wifi-a",
+    "price": {
+      "value": {
+        "amount": 1049.99,
+        "currency": "USD",
+        "price_type": "offer",
+        "availability": "InStock"
+      },
+      "source_uri": "https://eshop.asus.com/us/90mb1le0-mvaay0-pro-ws-trx50-sage-wifi-a.html",
+      "locator": "schema.org Offer",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "ASUS eShop US; CDW page 9082306 showed no price"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://eshop.asus.com/us/90mb1le0-mvaay0-pro-ws-trx50-sage-wifi-a.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

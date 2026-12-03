@@ -1,0 +1,91 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "gmktec-evo-x2-128gb-1tb",
+  "kind": "system",
+  "tier": "T2",
+  "name": "GMKtec EVO-X2 (Ryzen AI Max+ 395)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "GMKtec",
+    "model": "EVO-X2 (Ryzen AI Max+ 395)",
+    "revision": null,
+    "class": "small-ai-pc",
+    "configuration": {
+      "cpu": {
+        "value": "AMD Ryzen AI Max+ 395",
+        "source_uri": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "GPU is the integrated Radeon 8060S named on product page; LPDDR5X-8000 per product page"
+      },
+      "cpu_ref": "amd-ryzen-ai-max-395",
+      "gpu_count": {
+        "value": 0,
+        "unit": "count",
+        "source_uri": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "GPU is the integrated Radeon 8060S named on product page; LPDDR5X-8000 per product page"
+      },
+      "gpu_model": {
+        "value": "integrated Radeon 8060S (iGPU, shares unified LPDDR5X)",
+        "source_uri": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "GPU is the integrated Radeon 8060S named on product page; LPDDR5X-8000 per product page"
+      },
+      "memory": {
+        "value": "128GB LPDDR5X-8000 (soldered, unified)",
+        "source_uri": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "GPU is the integrated Radeon 8060S named on product page; LPDDR5X-8000 per product page"
+      },
+      "storage": {
+        "value": "1TB M.2 NVMe",
+        "source_uri": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "GPU is the integrated Radeon 8060S named on product page; LPDDR5X-8000 per product page"
+      },
+      "psu": {
+        "value": null,
+        "source_uri": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "GPU is the integrated Radeon 8060S named on product page; LPDDR5X-8000 per product page"
+      }
+    },
+    "price": {
+      "value": {
+        "amount": 3499.99,
+        "currency": "USD",
+        "date": "2026-12-03",
+        "promo": true,
+        "promo_detail": "sale; compare-at $3,999.99",
+        "compare_at": 3999.99
+      },
+      "unit": "USD",
+      "source_uri": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "included": {
+      "value": "US power plug variant",
+      "source_uri": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "notes": "SKU EVO-X2-5-74S; available=True on 2026-12-03; prices from the store's Shopify variant data (product .js) and product page; US-plug variant"
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 8 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

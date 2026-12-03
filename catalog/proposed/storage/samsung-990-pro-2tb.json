@@ -1,0 +1,53 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "samsung-990-pro-2tb",
+  "kind": "storage",
+  "tier": "T2",
+  "name": "Samsung 990 PRO 2TB (MZ-V9P2T0B/AM)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Samsung",
+    "model": "990 PRO 2TB (MZ-V9P2T0B/AM)",
+    "interface": {
+      "value": {
+        "form": "M.2 2280",
+        "gen": 4,
+        "lanes": 4
+      },
+      "source_uri": "https://www.cdw.com/product/p/7194161",
+      "locator": "'SSD - 2 TB - PCIe 4.0 x4 (NVMe)'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "capacity_tb": {
+      "value": 2,
+      "unit": "TB",
+      "source_uri": "https://www.cdw.com/product/p/7194161",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": {
+        "amount": 839.99,
+        "currency": "USD",
+        "price_type": "offer",
+        "availability": null
+      },
+      "source_uri": "https://www.cdw.com/product/p/7194161",
+      "locator": "Mfg # MZ-V9P2T0B/AM",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "CDW advertised price; 'Sign in for your price'"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.cdw.com/product/p/7194161",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 3 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

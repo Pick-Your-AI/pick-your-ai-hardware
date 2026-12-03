@@ -1,0 +1,101 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "fractal-define-7-xl",
+  "kind": "chassis",
+  "tier": "T2",
+  "name": "Fractal Design Define 7 XL Solid (FD-C-DEF7X-01)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Fractal Design",
+    "model": "Define 7 XL Solid (FD-C-DEF7X-01)",
+    "max_board_mm": {
+      "value": {
+        "w": 304.8,
+        "d": 330.2
+      },
+      "unit": "mm",
+      "source_uri": "https://www.fractal-design.com/app/uploads/2020/10/Define-7-XL_Product-Sheet_EN.pdf",
+      "locator": "p.5 ('E-ATX / ATX / mATX / mITX / EE-ATX / SSI-CEB / SSI-EEB')",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "SSI-EEB standard size 12 x 13 in; the sheet lists form factors, not mm"
+    },
+    "expansion_slots": {
+      "value": 9,
+      "unit": "count",
+      "source_uri": "https://www.fractal-design.com/app/uploads/2020/10/Define-7-XL_Product-Sheet_EN.pdf",
+      "locator": "p.5 ('Expansion slots 9 + 3')",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "9 horizontal + 3 vertical"
+    },
+    "max_gpu_length_mm": {
+      "value": 524,
+      "unit": "mm",
+      "source_uri": "https://www.fractal-design.com/app/uploads/2020/10/Define-7-XL_Product-Sheet_EN.pdf",
+      "locator": "p.5 ('Open layout: 549 mm (524 mm w/ front fan)')",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "storage layout: 359 mm"
+    },
+    "max_cooler_height_mm": {
+      "value": 185,
+      "unit": "mm",
+      "source_uri": "https://www.fractal-design.com/app/uploads/2020/10/Define-7-XL_Product-Sheet_EN.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "max_psu_length_mm": {
+      "value": 250,
+      "unit": "mm",
+      "source_uri": "https://www.fractal-design.com/app/uploads/2020/10/Define-7-XL_Product-Sheet_EN.pdf",
+      "locator": "p.5 ('250 mm (both HDD cages installed)')",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "top_radiator_mm": {
+      "value": [
+        480,
+        420,
+        360,
+        280,
+        240
+      ],
+      "unit": "mm",
+      "source_uri": "https://www.fractal-design.com/app/uploads/2020/10/Define-7-XL_Product-Sheet_EN.pdf",
+      "locator": "p.5 ('Top radiator Up to 480/420 mm')",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "smaller sizes assumed to fit where 480/420 do"
+    },
+    "price": {
+      "value": {
+        "amount": 239.99,
+        "currency": "USD",
+        "price_type": "offer",
+        "availability": "special order"
+      },
+      "source_uri": "https://www.centralcomputer.com/fractal-design-fd-c-def7x-01-define-7-xl-solid-panel-black-e-atx-full-tower-case.html",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Central Computer US"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.fractal-design.com/app/uploads/2020/10/Define-7-XL_Product-Sheet_EN.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 6 fact(s)."
+    },
+    {
+      "source_uri": "https://www.centralcomputer.com/fractal-design-fd-c-def7x-01-define-7-xl-solid-panel-black-e-atx-full-tower-case.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

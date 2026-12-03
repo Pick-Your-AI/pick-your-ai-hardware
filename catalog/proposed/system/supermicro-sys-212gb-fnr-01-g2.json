@@ -1,0 +1,29 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "supermicro-sys-212gb-fnr-01-g2",
+  "kind": "system",
+  "tier": "T2",
+  "name": "Supermicro SYS-212GB-FNR-01-G2 (2x RTX PRO 6000 Server)",
+  "version": "2026-12-03",
+  "spec": {
+    "link_only": true,
+    "linked_record": {
+      "file": "https://github.com/Pick-Your-AI/pick-your-ai-website/blob/contrib/docs/voice-builder-concept/demo/voice-builder/offers/onprem.json",
+      "id": "supermicro-sys-212gb-fnr-01-g2",
+      "relation": "authoritative record lives in onprem.json (checked 2026-12-02); not duplicated here",
+      "pull_request": "https://github.com/Pick-Your-AI/pick-your-ai-website/pull/365"
+    },
+    "summary": "Supermicro SYS-212GB-FNR-01-G2 (2x RTX PRO 6000 Server) $71,328.75",
+    "cpu_ref": null
+  },
+  "provenance": [
+    {
+      "source_uri": "https://github.com/Pick-Your-AI/pick-your-ai-website/blob/contrib/docs/voice-builder-concept/demo/voice-builder/offers/onprem.json",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Link-only record (2026-12-03): the sourced facts and price live in the linked onprem.json record (website PR #365, not merged yet); this file only points to it."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

@@ -1,0 +1,415 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "gigabyte-x570-aorus-master",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "GIGABYTE X570 AORUS MASTER",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "GIGABYTE",
+    "model": "X570 AORUS MASTER",
+    "revision": "unspecified",
+    "segment": "consumer-desktop (AM4 legacy)",
+    "manual": {
+      "value": "GIGABYTE X570 AORUS MASTER User's Manual (1002)",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor user manual used as primary source"
+    },
+    "socket": {
+      "value": "AM4",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "unit": "count",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "AMD X570",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": "AMD Ryzen 3rd/2nd Gen and Ryzen with Radeon Vega (AM4) per manual rev 1002",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "ATX",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+      "locator": "p.13",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 244
+      },
+      "unit": "mm",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+      "locator": "p.13",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "30.5 cm x 24.4 cm"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR4 UDIMM",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 4,
+        "unit": "count",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "DIMM slots / channels as stated in the manual"
+      },
+      "max_capacity": {
+        "value": 128,
+        "unit": "GB",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 3200,
+            "oc": false,
+            "cpu": "Ryzen 3rd Gen"
+          },
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 2933,
+            "oc": false,
+            "cpu": "Ryzen 3rd Gen"
+          },
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 2933,
+            "oc": false,
+            "cpu": "Ryzen 2nd Gen / with Vega"
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Gigabyte lists non-OC rates only (3rd Gen: 3200/2933/2667/2400/2133); no DIMM-count table"
+      },
+      "ecc": {
+        "value": "ECC UDIMM 1Rx8/2Rx8 and non-ECC listed",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "end-to-end ECC depends on CPU (not verified)"
+      },
+      "population_rules": {
+        "value": null,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "no population order found in the manual pages read"
+      }
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIEX16",
+          "mechanical": 16,
+          "electrical_lanes": 16,
+          "gen": 4,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCIEX8"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "PCIEX8 used",
+              "lanes": 8
+            },
+            {
+              "when": "Ryzen 2nd Gen",
+              "gen": 3
+            },
+            {
+              "when": "Ryzen with Vega",
+              "lanes": 8,
+              "gen": 3
+            }
+          ],
+          "atx_position": 2,
+          "layout_offset_from_bottom_edge_mm": null
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "positions from label spacing on layout p.7 (X16->X8 3 pitches, X8->X1->X4 1 pitch each; bottom slot position 7) atx_position measured from manual layout drawing (https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf p.7); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIEX8",
+          "mechanical": 16,
+          "electrical_lanes": 8,
+          "gen": 4,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCIEX16"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "Ryzen with Vega",
+              "lanes": 0,
+              "state": "not listed"
+            }
+          ],
+          "atx_position": 5,
+          "layout_offset_from_bottom_edge_mm": null
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf p.7); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIEX1",
+          "mechanical": 1,
+          "electrical_lanes": 1,
+          "gen": 4,
+          "root": "chipset",
+          "root_port": null,
+          "shares_with": [],
+          "notes": "",
+          "conditional": [],
+          "atx_position": 6,
+          "layout_offset_from_bottom_edge_mm": null
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf p.7); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIEX4",
+          "mechanical": 16,
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "chipset",
+          "root_port": null,
+          "shares_with": [],
+          "notes": "",
+          "conditional": [],
+          "atx_position": 7,
+          "layout_offset_from_bottom_edge_mm": null
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf p.7); inferred"
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M2A_SOCKET",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2242-22110",
+          "shares_with": [],
+          "notes": "Gen3 with 2nd Gen Ryzen; SATA or PCIe"
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+        "locator": "p.11",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2B_SOCKET",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2242-22110",
+          "shares_with": [],
+          "notes": "SATA or PCIe"
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+        "locator": "p.11",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2C_SOCKET",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2242/2260/2280",
+          "shares_with": [],
+          "notes": "SATA or PCIe"
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+        "locator": "p.11",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": [
+        "PCIEX8 shares with PCIEX16: x16 or x8/x8"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": "x16 or x8/x8 (PCIEX16/PCIEX8)",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "positions": {
+          "PCIEX16": 2,
+          "PCIEX8": 5,
+          "PCIEX4": 7
+        },
+        "gpu_slot_gap_positions": {
+          "PCIEX16->PCIEX8": 3,
+          "PCIEX8->PCIEX4": 2
+        },
+        "gap_mm": {
+          "PCIEX16->PCIEX8": 61.0,
+          "PCIEX8->PCIEX4": 40.6
+        }
+      },
+      "unit": "mm",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+      "locator": "p.7",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "slot positions counted on the manual's to-scale layout drawing; ATX pitch 0.8 in = 20.32 mm; a card of N slots fits above the next slot if gap >= N"
+    },
+    "max_gpus_double_width": {
+      "value": 3,
+      "unit": "count",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+      "locator": "p.7",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "x16-mechanical slots with >=2-position spacing: PCIEX16@pos2(CPU x16 max), PCIEX8@pos5(CPU x8 max), PCIEX4@pos7(chipset x4 max); 2 of them CPU-attached; a dual-slot card in position 7 needs an 8-slot case; electrical width per slot_conditional table"
+    },
+    "networking": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not transcribed"
+    },
+    "bmc": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "no BMC listed in the specifications summary"
+    },
+    "power_connectors": {
+      "value": {
+        "atx_24pin": 1,
+        "eps_8pin": 2,
+        "eps_4pin": 0,
+        "pcie_aux": 0
+      },
+      "unit": "count",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+      "locator": "p.12",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "2 x 8-pin ATX 12V"
+    },
+    "price": {
+      "value": null,
+      "unit": "USD",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AM4 legacy; no MSRP found"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x570-aorus-master_1002_e.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 28 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

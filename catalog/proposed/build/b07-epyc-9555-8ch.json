@@ -1,0 +1,281 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "b07-epyc-9555-8ch",
+  "kind": "build",
+  "tier": "T2",
+  "name": "EPYC 9555 on an SP5 board that wires only 8 of 12 channels, 8 x 64 GB, CPU only",
+  "version": "2026-12-03",
+  "spec": {
+    "title": "EPYC 9555 on an SP5 board that wires only 8 of 12 channels, 8 x 64 GB, CPU only",
+    "covers": "EPYC SP5 single socket, 8 wired channels (pair with b06)",
+    "build_kind": "diy",
+    "settings": {
+      "class": "server",
+      "input_voltage_v": 230
+    },
+    "parts": {
+      "board": "asrock-rack-turind8x-2t-500w",
+      "cpu": {
+        "ref": "amd-epyc-9555",
+        "count": 1,
+        "support_match": "AMD EPYC 9005"
+      },
+      "memory": {
+        "module": "kingston-ksm64r52bd4-64md",
+        "modules": 8,
+        "rate_rows": [
+          {
+            "ref": "amd-epyc-9555",
+            "path": "memory_speed_by_population",
+            "row": 0
+          },
+          {
+            "ref": "asrock-rack-turind8x-2t-500w",
+            "path": "memory.speed_by_population",
+            "row": 0
+          }
+        ]
+      },
+      "gpus": [],
+      "m2": [
+        {
+          "slot": "M2_1",
+          "ref": "samsung-990-pro-2tb"
+        }
+      ],
+      "psu": {
+        "ref": "seasonic-prime-px-2200",
+        "count": 1
+      },
+      "case": null,
+      "cooler": null
+    },
+    "requirements": [
+      "200-240 V circuit (PX-2200 is rated for 200-240 V input only)"
+    ],
+    "notes": "The board needs three 8-pin ATX12V cables; the HX1000i/HX1500i ship two, so the PX-2200 (three) is used. The 320.8 mm wide board is wider than SSI-EEB; no tower in parts.json fits it.",
+    "condition_bindings": {
+      "jumper selects MCIO": {
+        "setting": "PCIE7_MCIO2_SW",
+        "equals": "MCIO"
+      },
+      "shared MCIO or M.2 populated": {
+        "any": [
+          {
+            "m2": "M2_2"
+          },
+          {
+            "m2": "MCIO4"
+          }
+        ]
+      }
+    },
+    "derived": {
+      "memory": {
+        "module": "kingston-ksm64r52bd4-64md",
+        "modules": 8,
+        "capacity_gb": 512,
+        "ranks_per_module": 2,
+        "type": "RDIMM",
+        "channels_wired": 8,
+        "channels_cpu": 12,
+        "channels_populated": 8,
+        "dimms_per_channel": 1,
+        "rate_mts": 6400,
+        "rate_limits": [
+          {
+            "by": "module rating",
+            "mt_s": 6400,
+            "ref": "kingston-ksm64r52bd4-64md"
+          },
+          {
+            "by": "CPU vendor table",
+            "mt_s": 6400,
+            "ref": "amd-epyc-9555 memory_speed_by_population[0]"
+          },
+          {
+            "by": "board table",
+            "mt_s": 6400,
+            "ref": "asrock-rack-turind8x-2t-500w memory.speed_by_population[0]"
+          }
+        ],
+        "peak_bandwidth_gbs": 409.6,
+        "derivation": "8 x 64 GB 2R RDIMM over 8 of 8 wired channels (1DPC); rate = min(module rating 6400, CPU vendor table 6400, board table 6400) = 6400 MT/s; peak = 8 x 6400 MT/s x 8 B = 409.6 GB/s"
+      },
+      "pcie": {
+        "gpus": [],
+        "m2": [
+          {
+            "slot": "M2_1",
+            "device": "samsung-990-pro-2tb",
+            "root": "CPU",
+            "lanes": 4,
+            "gen": 5
+          }
+        ],
+        "cpu_direct_gpu_lanes": 0,
+        "chipset_gpu_lanes": 0,
+        "cpu_lanes_used": 4,
+        "cpu_lanes_usable": 128,
+        "derivation": "no GPUs"
+      },
+      "accelerator_memory": {
+        "dedicated_vram_gb": 0,
+        "per_gpu_vram_gb": [],
+        "unified_pool_gb": 0,
+        "host_ram_gb": 512,
+        "total_memory_gb": 512,
+        "derivation": "0 GB VRAM (separate pools, not one pool); host 512 GB"
+      },
+      "mechanical": {
+        "gpus": [],
+        "case_fit": {}
+      },
+      "power": {
+        "gpu_w": 0,
+        "cpu_w": 360,
+        "platform_allowance_w": 150,
+        "demand_w": 510,
+        "psu": "seasonic-prime-px-2200",
+        "psu_input_v": 230,
+        "psu_continuous_w": 2200,
+        "headroom_w": 1690,
+        "headroom_pct": 76.82,
+        "gpu_vendor_min_system_psu_w": null,
+        "connectors": [
+          "board: 1x 24-pin, 3x EPS 8-pin, 0x PCIe plug; not needed without GPU: 1x 6-pin 12V GFX power"
+        ],
+        "derivation": "0 W GPU + 1 x 360 W CPU TDP + 150 W platform (estimate) = 510 W vs 2200 W continuous at 230 V"
+      }
+    },
+    "validity": {
+      "status": "conditional",
+      "reasons": [],
+      "unknowns": [
+        {
+          "name": "case not selected: GPU length/clearance, PSU length, board size and expansion-slot count unverified",
+          "blocks": true
+        },
+        {
+          "name": "CPU cooler for SP5 not selected",
+          "blocks": true
+        }
+      ],
+      "warnings": [],
+      "requirements": [
+        "200-240 V circuit (PX-2200 is rated for 200-240 V input only)"
+      ]
+    },
+    "price": {
+      "status": "partial",
+      "currency": "USD",
+      "total": null,
+      "known_subtotal": 31725.89,
+      "missing": [
+        "board: ASRock Rack TURIND8X-2T/500W (No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task).)",
+        "case: not selected (part not selected)",
+        "CPU cooler: not selected (part not selected)"
+      ],
+      "lines": [
+        {
+          "item": "board",
+          "ref": "asrock-rack-turind8x-2t-500w",
+          "qty": 1,
+          "unit_usd": null,
+          "price_type": null,
+          "source_uri": null,
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "CPU",
+          "ref": "amd-epyc-9555",
+          "qty": 1,
+          "unit_usd": 5699.99,
+          "price_type": "offer",
+          "source_uri": "https://www.centralcomputer.com/amd-epyc-9555-64c-128t-3-2ghz-processor-4-4ghz-boost-tray-256-mb-l3-cache-360w-tdp-100-000001142.html",
+          "checked_at": "2026-12-03",
+          "availability": "special order"
+        },
+        {
+          "item": "memory",
+          "ref": "kingston-ksm64r52bd4-64md",
+          "qty": 8,
+          "unit_usd": 3066.99,
+          "price_type": "offer",
+          "source_uri": "https://www.cdw.com/product/p/8229342",
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "PSU",
+          "ref": "seasonic-prime-px-2200",
+          "qty": 1,
+          "unit_usd": 649.99,
+          "price_type": "offer",
+          "source_uri": "https://www.centralcomputer.com/seasonic-prime-px-2200-atx-3-2200w-power-supply-80-plus-platinum-atx-3-1-pci-e-5-0-black.html",
+          "checked_at": "2026-12-03",
+          "availability": "special order"
+        },
+        {
+          "item": "case",
+          "ref": null,
+          "qty": 1,
+          "unit_usd": null,
+          "price_type": null,
+          "source_uri": null,
+          "checked_at": null,
+          "availability": null
+        },
+        {
+          "item": "CPU cooler",
+          "ref": null,
+          "qty": 1,
+          "unit_usd": null,
+          "price_type": null,
+          "source_uri": null,
+          "checked_at": null,
+          "availability": null
+        },
+        {
+          "item": "storage",
+          "ref": "samsung-990-pro-2tb",
+          "qty": 1,
+          "unit_usd": 839.99,
+          "price_type": "offer",
+          "source_uri": "https://www.cdw.com/product/p/7194161",
+          "checked_at": "2026-12-03",
+          "availability": null
+        }
+      ]
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.centralcomputer.com/amd-epyc-9555-64c-128t-3-2ghz-processor-4-4ghz-boost-tray-256-mb-l3-cache-360w-tdp-100-000001142.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a CPU line"
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/8229342",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a memory line"
+    },
+    {
+      "source_uri": "https://www.centralcomputer.com/seasonic-prime-px-2200-atx-3-2200w-power-supply-80-plus-platinum-atx-3-1-pci-e-5-0-black.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a PSU line"
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/7194161",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a storage line"
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

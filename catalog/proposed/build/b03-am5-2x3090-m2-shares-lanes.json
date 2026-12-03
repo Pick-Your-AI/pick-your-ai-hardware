@@ -1,0 +1,393 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "b03-am5-2x3090-m2-shares-lanes",
+  "kind": "build",
+  "tier": "T2",
+  "name": "AM5 desktop, two RTX 3090 FE with M.2_2 populated (second slot drops to x4); four DIMMs",
+  "version": "2026-12-03",
+  "spec": {
+    "title": "AM5 desktop, two RTX 3090 FE with M.2_2 populated (second slot drops to x4); four DIMMs",
+    "covers": "board where M.2 use halves the second slot (fixture) + 2DPC on AM5",
+    "build_kind": "diy",
+    "settings": {
+      "class": "desktop",
+      "input_voltage_v": 115
+    },
+    "parts": {
+      "board": "asus-proart-x870e-creator-wifi",
+      "cpu": {
+        "ref": "amd-ryzen-9-9950x",
+        "count": 1,
+        "support_match": "Ryzen 9000"
+      },
+      "memory": {
+        "module": "kingston-kvr56u46bd8-48",
+        "modules": 4,
+        "rate_rows": [
+          {
+            "ref": "amd-ryzen-9-9950x",
+            "path": "memory_speed_by_population",
+            "row": 3
+          }
+        ]
+      },
+      "gpus": [
+        {
+          "ref": "nvidia-rtx-3090-fe",
+          "slot": "PCIEX16(G5)_1"
+        },
+        {
+          "ref": "nvidia-rtx-3090-fe",
+          "slot": "PCIEX16(G5)_2"
+        }
+      ],
+      "m2": [
+        {
+          "slot": "M.2_1",
+          "ref": "samsung-990-pro-2tb"
+        },
+        {
+          "slot": "M.2_2",
+          "ref": "samsung-990-pro-2tb"
+        }
+      ],
+      "psu": {
+        "ref": "corsair-hx1500i-2025",
+        "count": 1
+      },
+      "case": "fractal-define-7-xl",
+      "cooler": "corsair-nautilus-360-rs"
+    },
+    "requirements": [],
+    "notes": "Deliberately populates M.2_2: per ASUS E28680 p.8 PCIEX16(G5)_1 runs x8 and PCIEX16(G5)_2 x4. Four 2R DIMMs (2DPC) drop the AMD-stated rate from 5600 to 3600 MT/s.",
+    "condition_bindings": {
+      "PCIEX16(G5)_2 in use": {
+        "slot": "PCIEX16(G5)_2"
+      },
+      "M.2_2 enabled": {
+        "m2": "M.2_2"
+      },
+      "Ryzen 8700/8600/8400": {
+        "cpu_model_re": "Ryzen \\d 8(700|600|400)"
+      },
+      "Ryzen 8500/8300": {
+        "cpu_model_re": "Ryzen \\d 8(500|300)"
+      },
+      "PCIEX16(G5)_1 and _2 both used": {
+        "all": [
+          {
+            "slot": "PCIEX16(G5)_1"
+          },
+          {
+            "slot": "PCIEX16(G5)_2"
+          }
+        ]
+      },
+      "Ryzen 8000 series": {
+        "cpu_model_re": "Ryzen \\d 8\\d{3}"
+      }
+    },
+    "derived": {
+      "memory": {
+        "module": "kingston-kvr56u46bd8-48",
+        "modules": 4,
+        "capacity_gb": 192,
+        "ranks_per_module": 2,
+        "type": "UDIMM",
+        "channels_wired": 2,
+        "channels_cpu": 2,
+        "channels_populated": 2,
+        "dimms_per_channel": 2,
+        "rate_mts": 3600,
+        "rate_limits": [
+          {
+            "by": "module rating",
+            "mt_s": 5600,
+            "ref": "kingston-kvr56u46bd8-48"
+          },
+          {
+            "by": "CPU vendor table",
+            "mt_s": 3600,
+            "ref": "amd-ryzen-9-9950x memory_speed_by_population[3]"
+          }
+        ],
+        "peak_bandwidth_gbs": 57.6,
+        "derivation": "4 x 48 GB 2R UDIMM over 2 of 2 wired channels (2DPC); rate = min(module rating 5600, CPU vendor table 3600) = 3600 MT/s; peak = 2 x 3600 MT/s x 8 B = 57.6 GB/s"
+      },
+      "pcie": {
+        "gpus": [
+          {
+            "gpu": "nvidia-rtx-3090-fe",
+            "slot": "PCIEX16(G5)_1",
+            "root": "CPU",
+            "mechanical": 16,
+            "gen": 4,
+            "lanes": 8,
+            "cpu_direct": true,
+            "counts_as_cpu_x16": false,
+            "one_way_gbs": 15.75,
+            "conditions_applied": [
+              "PCIEX16(G5)_2 in use",
+              "M.2_2 enabled"
+            ]
+          },
+          {
+            "gpu": "nvidia-rtx-3090-fe",
+            "slot": "PCIEX16(G5)_2",
+            "root": "CPU",
+            "mechanical": 16,
+            "gen": 4,
+            "lanes": 4,
+            "cpu_direct": true,
+            "counts_as_cpu_x16": false,
+            "one_way_gbs": 7.88,
+            "conditions_applied": [
+              "PCIEX16(G5)_1 and _2 both used",
+              "M.2_2 enabled"
+            ]
+          }
+        ],
+        "m2": [
+          {
+            "slot": "M.2_1",
+            "device": "samsung-990-pro-2tb",
+            "root": "CPU",
+            "lanes": 4,
+            "gen": 5
+          },
+          {
+            "slot": "M.2_2",
+            "device": "samsung-990-pro-2tb",
+            "root": "CPU",
+            "lanes": 4,
+            "gen": 5
+          }
+        ],
+        "cpu_direct_gpu_lanes": 12,
+        "chipset_gpu_lanes": 0,
+        "cpu_lanes_used": 20,
+        "cpu_lanes_usable": 24,
+        "derivation": "GPU1 PCIEX16(G5)_1: CPU Gen4 x8 = 15.75 GB/s one way; GPU2 PCIEX16(G5)_2: CPU Gen4 x4 = 7.88 GB/s one way"
+      },
+      "accelerator_memory": {
+        "dedicated_vram_gb": 48,
+        "per_gpu_vram_gb": [
+          24,
+          24
+        ],
+        "unified_pool_gb": 0,
+        "host_ram_gb": 192,
+        "total_memory_gb": 240,
+        "derivation": "24 + 24 GB VRAM (separate pools, not one pool); host 192 GB"
+      },
+      "mechanical": {
+        "gpus": [
+          {
+            "gpu": "nvidia-rtx-3090-fe",
+            "slot": "PCIEX16(G5)_1",
+            "position": 2,
+            "clearance_slots": 3,
+            "span": [
+              2,
+              4
+            ],
+            "conflicts": []
+          },
+          {
+            "gpu": "nvidia-rtx-3090-fe",
+            "slot": "PCIEX16(G5)_2",
+            "position": 5,
+            "clearance_slots": 3,
+            "span": [
+              5,
+              7
+            ],
+            "conflicts": []
+          }
+        ],
+        "case_fit": {
+          "board": true,
+          "psu_length": true,
+          "gpu_length": true,
+          "cooler": true
+        }
+      },
+      "power": {
+        "gpu_w": 700,
+        "cpu_w": 170,
+        "platform_allowance_w": 75,
+        "demand_w": 945,
+        "psu": "corsair-hx1500i-2025",
+        "psu_input_v": 115,
+        "psu_continuous_w": 1500,
+        "headroom_w": 555,
+        "headroom_pct": 37,
+        "gpu_vendor_min_system_psu_w": null,
+        "connectors": [
+          "GPU1: 2 separate PCIe 8-pin cables",
+          "GPU2: 2 separate PCIe 8-pin cables",
+          "board: 1x 24-pin, 2x EPS 8-pin, 0x PCIe plug"
+        ],
+        "derivation": "350 + 350 W GPU + 1 x 170 W CPU TDP + 75 W platform (estimate) = 945 W vs 1500 W continuous at 115 V"
+      }
+    },
+    "validity": {
+      "status": "valid",
+      "reasons": [],
+      "unknowns": [
+        {
+          "name": "board-validated memory rate for Kingston ValueRAM KVR56U46BD8-48 on ASUS ProArt X870E-CREATOR WIFI (board publishes no non-OC rate table; QVL not checked; CPU vendor rate used)",
+          "blocks": false
+        }
+      ],
+      "warnings": [
+        "GPU 1 (PCIEX16(G5)_1) links at Gen4 x8 because: PCIEX16(G5)_2 in use; M.2_2 enabled",
+        "GPU 2 (PCIEX16(G5)_2) links at Gen4 x4 because: PCIEX16(G5)_1 and _2 both used; M.2_2 enabled"
+      ],
+      "requirements": []
+    },
+    "price": {
+      "status": "partial",
+      "currency": "USD",
+      "total": null,
+      "known_subtotal": 8118.89,
+      "missing": [
+        "GPU: NVIDIA GeForce RTX 3090 Founders Edition (discontinued; no current first-party or retailer offer collected (used-market prices are out of scope))"
+      ],
+      "lines": [
+        {
+          "item": "board",
+          "ref": "asus-proart-x870e-creator-wifi",
+          "qty": 1,
+          "unit_usd": 549.99,
+          "price_type": "offer",
+          "source_uri": "https://www.asus.com/us/motherboards-components/motherboards/proart/proart-x870e-creator-wifi/",
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "CPU",
+          "ref": "amd-ryzen-9-9950x",
+          "qty": 1,
+          "unit_usd": 697.99,
+          "price_type": "offer",
+          "source_uri": "https://www.cdw.com/product/p/8067000",
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "memory",
+          "ref": "kingston-kvr56u46bd8-48",
+          "qty": 4,
+          "unit_usd": 1098.99,
+          "price_type": "offer",
+          "source_uri": "https://www.cdw.com/product/p/8012543",
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "GPU",
+          "ref": "nvidia-rtx-3090-fe",
+          "qty": 2,
+          "unit_usd": null,
+          "price_type": null,
+          "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/",
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "PSU",
+          "ref": "corsair-hx1500i-2025",
+          "qty": 1,
+          "unit_usd": 444.99,
+          "price_type": "offer",
+          "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020261-na/hx1500i-fully-modular-ultra-low-noise-platinum-atx-1500-watt-pc-power-supply-cp-9020261-na",
+          "checked_at": "2026-12-03",
+          "availability": "OutOfStock"
+        },
+        {
+          "item": "case",
+          "ref": "fractal-define-7-xl",
+          "qty": 1,
+          "unit_usd": 239.99,
+          "price_type": "offer",
+          "source_uri": "https://www.centralcomputer.com/fractal-design-fd-c-def7x-01-define-7-xl-solid-panel-black-e-atx-full-tower-case.html",
+          "checked_at": "2026-12-03",
+          "availability": "special order"
+        },
+        {
+          "item": "CPU cooler",
+          "ref": "corsair-nautilus-360-rs",
+          "qty": 1,
+          "unit_usd": 109.99,
+          "price_type": "offer",
+          "source_uri": "https://www.corsair.com/us/en/p/cpu-coolers/cw-9061060-ww/nautilus-360-rs-aio-liquid-cpu-cooler-cw-9061060-ww",
+          "checked_at": "2026-12-03",
+          "availability": "InStock"
+        },
+        {
+          "item": "storage",
+          "ref": "samsung-990-pro-2tb",
+          "qty": 2,
+          "unit_usd": 839.99,
+          "price_type": "offer",
+          "source_uri": "https://www.cdw.com/product/p/7194161",
+          "checked_at": "2026-12-03",
+          "availability": null
+        }
+      ]
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.asus.com/us/motherboards-components/motherboards/proart/proart-x870e-creator-wifi/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a board line"
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/8067000",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a CPU line"
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/8012543",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a memory line"
+    },
+    {
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a GPU line"
+    },
+    {
+      "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020261-na/hx1500i-fully-modular-ultra-low-noise-platinum-atx-1500-watt-pc-power-supply-cp-9020261-na",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a PSU line"
+    },
+    {
+      "source_uri": "https://www.centralcomputer.com/fractal-design-fd-c-def7x-01-define-7-xl-solid-panel-black-e-atx-full-tower-case.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a case line"
+    },
+    {
+      "source_uri": "https://www.corsair.com/us/en/p/cpu-coolers/cw-9061060-ww/nautilus-360-rs-aio-liquid-cpu-cooler-cw-9061060-ww",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a CPU cooler line"
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/7194161",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a storage line"
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

@@ -1,0 +1,244 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "amd-epyc-4565p",
+  "kind": "cpu",
+  "tier": "T2",
+  "name": "AMD EPYC 4565P",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "AMD",
+    "model": "EPYC 4565P",
+    "revision": "EPYC 4005 Series",
+    "part_class": "cpu",
+    "family": "EPYC 4005 Series",
+    "launch_date": {
+      "value": "5/13/2025",
+      "unit": "date",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "AM5",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cores_total": {
+      "value": 16,
+      "unit": "cores",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cores_p": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AMD lists a single core type for this SKU; no P/E split published"
+    },
+    "cores_e": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "no E-cores listed"
+    },
+    "threads": {
+      "value": 32,
+      "unit": "threads",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "base_clock": {
+      "value": 4.3,
+      "unit": "GHz",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "boost_clock": {
+      "value": 5.7,
+      "unit": "GHz",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor 'Up to' max single-core boost"
+    },
+    "all_core_boost": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not listed on product page"
+    },
+    "l3_cache": {
+      "value": 64.0,
+      "unit": "MB",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "tdp": {
+      "value": 170.0,
+      "unit": "W",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "ctdp_range": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "cTDP not listed"
+    },
+    "ppt": {
+      "value": null,
+      "unit": "W",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AMD product page lists TDP only; PPT not published there"
+    },
+    "pcie_version": {
+      "value": "PCIe® 5.0 x28",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_type": {
+      "value": "DDR5",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_subtype": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "subtype (UDIMM/RDIMM) not listed on page"
+    },
+    "memory_channels": {
+      "value": 2,
+      "unit": "channels",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_max_capacity": {
+      "value": null,
+      "unit": "GB",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "max memory not listed on this AMD product page (EPYC/Threadripper pages omit it)"
+    },
+    "ecc": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "ECC field not listed on this product page"
+    },
+    "avx512": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Supported Extensions not listed on this page (EPYC pages omit ISA list)"
+    },
+    "amx": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "ISA list not on page"
+    },
+    "avx_vnni": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AMD page's Supported Extensions list does not break out AVX-512 VNNI / AVX-VNNI"
+    },
+    "launch_price": {
+      "value": 589.0,
+      "unit": "USD",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "AMD 1kU (tray, 1,000-unit) price, not retail"
+    },
+    "pcie_lanes_cpu_total": {
+      "value": 28,
+      "unit": "lanes",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "locator": "spec section 'Connectivity: PCI Express Version'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "per-socket lane count from 'PCIe 5.0 xN'; 2P lane totals depend on xGMI link config and are not given on page"
+    },
+    "pcie_lanes_cpu_usable": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "page gives only total 'PCIe 5.0 xN'"
+    },
+    "pcie_lanes_cpu_gen5": {
+      "value": 28,
+      "unit": "lanes",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_speed_by_population": {
+      "value": [
+        {
+          "dimms_per_channel": null,
+          "ranks": null,
+          "speed_mts": 5600
+        }
+      ],
+      "unit": "MT/s",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor states only 'Up to 5600 MT/s'; no per-DPC/rank breakdown on page"
+    },
+    "memory_bandwidth_per_socket": {
+      "value": 89.6,
+      "unit": "GB/s",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "locator": "spec section 'Connectivity: Per Socket Mem BW'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "AMD theoretical peak"
+    },
+    "socket_count": {
+      "value": "1P",
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4005-series/amd-epyc-4565p.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 19 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

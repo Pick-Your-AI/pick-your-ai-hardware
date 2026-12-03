@@ -1,0 +1,237 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "amd-ryzen-ai-max-385",
+  "kind": "cpu",
+  "tier": "T2",
+  "name": "AMD Ryzen AI Max 385",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "AMD",
+    "model": "Ryzen AI Max 385",
+    "revision": "Strix Halo",
+    "part_class": "cpu",
+    "family": "Ryzen AI Max 300 Series",
+    "launch_date": {
+      "value": null,
+      "unit": "date",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "unknown"
+    },
+    "socket": {
+      "value": "FP11",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cores_total": {
+      "value": 8,
+      "unit": "cores",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cores_p": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AMD lists a single core type for this SKU; no P/E split published"
+    },
+    "cores_e": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "no E-cores listed"
+    },
+    "threads": {
+      "value": 16,
+      "unit": "threads",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "base_clock": {
+      "value": 3.6,
+      "unit": "GHz",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "boost_clock": {
+      "value": 5.0,
+      "unit": "GHz",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor 'Up to' max single-core boost"
+    },
+    "all_core_boost": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not listed on product page"
+    },
+    "l3_cache": {
+      "value": 32.0,
+      "unit": "MB",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "tdp": {
+      "value": 55.0,
+      "unit": "W",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "ctdp_range": {
+      "value": "45-120W",
+      "unit": "W",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "ppt": {
+      "value": null,
+      "unit": "W",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AMD product page lists TDP only; PPT not published there"
+    },
+    "pcie_version": {
+      "value": "PCIe® 4.0",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_type": {
+      "value": "256-bit LPDDR5x",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_subtype": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "subtype (UDIMM/RDIMM) not listed on page"
+    },
+    "memory_channels": {
+      "value": null,
+      "unit": "channels",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "unknown"
+    },
+    "memory_max_capacity": {
+      "value": 128.0,
+      "unit": "GB",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "ecc": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "ECC field not listed on this product page"
+    },
+    "avx512": {
+      "value": true,
+      "unit": "bool",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "locator": "spec section 'General Specifications: Supported Extensions'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "amx": {
+      "value": false,
+      "unit": "bool",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "locator": "spec section 'General Specifications: Supported Extensions'",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "AMX not in AMD's Supported Extensions list; AMX is an Intel ISA extension"
+    },
+    "avx_vnni": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AMD page's Supported Extensions list does not break out AVX-512 VNNI / AVX-VNNI"
+    },
+    "launch_price": {
+      "value": null,
+      "unit": "USD",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AMD product page publishes no launch/1kU price for this SKU"
+    },
+    "pcie_lanes_cpu_total": {
+      "value": 16,
+      "unit": "lanes",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "locator": "spec section 'Connectivity: Native PCIe Lanes'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "pcie_lanes_cpu_usable": {
+      "value": 16,
+      "unit": "lanes",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "locator": "spec section 'Connectivity: Native PCIe Lanes'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "usable = total minus lanes reserved for chipset link"
+    },
+    "pcie_lanes_cpu_gen5": {
+      "value": null,
+      "unit": "lanes",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "page gives version 'PCIe 5.0' with no per-gen split; assumes all usable lanes are Gen5"
+    },
+    "memory_speed_by_population": {
+      "value": [
+        {
+          "dimms_per_channel": null,
+          "ranks": null,
+          "speed_mts": 8000
+        }
+      ],
+      "unit": "MT/s",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor states only 'LPDDR5x-8000'; no per-DPC/rank breakdown on page"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-385.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 21 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

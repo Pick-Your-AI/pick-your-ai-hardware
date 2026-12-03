@@ -1,0 +1,515 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asus-pro-ws-w790e-sage-se",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "ASUS Pro WS W790E-SAGE SE",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASUS",
+    "model": "Pro WS W790E-SAGE SE",
+    "revision": null,
+    "segment": "workstation",
+    "platform": {
+      "value": "Intel Xeon W-3400/W-2400 LGA4677 / W790",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+      "locator": "PDF p.7",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "LGA4677",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+      "locator": "PDF p.7",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+      "locator": "PDF p.7",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "Intel W790",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+      "locator": "PDF p.7",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "Xeon W-3400",
+        "Xeon W-2400"
+      ],
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+      "locator": "PDF p.7",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Manual V2 (2023). W-3500/W-2500 support: check ASUS CPU support list (not verified here)."
+    },
+    "cpu_tdp_max": {
+      "value": null,
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+      "locator": "PDF p.7",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated."
+    },
+    "form_factor": {
+      "value": "EEB",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+      "locator": "PDF p.11",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 330
+      },
+      "unit": "mm",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+      "locator": "PDF p.11",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "12 x 13 inch."
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 ECC Registered (RDIMM)",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 8,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 8,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "8-channel with W-3400; W-2400 CPUs have 4 channels per Intel CPU spec (not restated per slot in manual)."
+      },
+      "dimms_per_channel": {
+        "value": 1,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.83, Appendix block diagram for W-3400",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "max_capacity": {
+        "value": "2048GB",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "Xeon W-3400",
+            "dpc": 1,
+            "module": "ECC RDIMM",
+            "ranks": "any",
+            "mt_s": 4800,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Spec summary: 'DDR5 4800 ECC Registered'; XMP supported (overclock, not guaranteed)."
+      },
+      "mrdimm": {
+        "value": null,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.7",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not listed."
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "population_rules": {
+        "value": null,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.20",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Recommended-configuration table not machine-readable (image) in manual; same CAS latency, same vendor/date code advised."
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not described in manual."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIEX16(G5)_1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 1,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.83, Appendix block diagram for W-3400",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_2",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 2,
+          "conditional": [
+            {
+              "when": "Xeon W-2400 installed",
+              "width": 0
+            }
+          ],
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.83, Appendix block diagram for W-3400",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 3,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.83, Appendix block diagram for W-3400",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_4",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 4,
+          "conditional": [
+            {
+              "when": "Xeon W-2400 installed",
+              "width": 0
+            }
+          ],
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.83, Appendix block diagram for W-3400",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_5",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 5,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.83, Appendix block diagram for W-3400",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_6",
+          "mechanical": "x16",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 6,
+          "conditional": [
+            {
+              "when": "Xeon W-2400 installed",
+              "width": 0
+            }
+          ],
+          "notes": "x16 slot in x8 mode"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.83, Appendix block diagram for W-3400",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_7",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 7,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.83, Appendix block diagram for W-3400",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2_1",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2242/2260/2280/22110",
+          "shares_with": null,
+          "notes": "disabled with W-2400"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.83, Appendix block diagram for W-3400",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_2",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2242/2260/2280/22110",
+          "shares_with": null,
+          "notes": "disabled with W-2400"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.83, Appendix block diagram for W-3400",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_3",
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "chipset",
+          "cpu_socket": null,
+          "size": "2242/2260/2280/22110",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.83, Appendix block diagram for W-3400",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "SlimSAS_1",
+          "connector": "SlimSAS x4",
+          "count": 1,
+          "lanes_each": 4,
+          "gen": 4,
+          "root": "chipset",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": "NVMe PCIe 4.0 x4"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.83, Appendix block diagram for W-3400",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "SlimSAS_2",
+          "connector": "SlimSAS x4",
+          "count": 1,
+          "lanes_each": 4,
+          "gen": 4,
+          "root": "chipset",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": "NVMe PCIe 4.0 x4"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+        "locator": "PDF p.83, Appendix block diagram for W-3400",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": {
+        "W-3400": "x16/x16/x16/x16/x16/x8/x16",
+        "W-2400": "slots 1,3,5,7 at x16; 2,4,6 and M.2_1/M.2_2 disabled"
+      },
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+      "locator": "PDF p.12, Connectors with shared bandwidth); https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf (PDF p.21",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": {
+        "W-3400": {
+          "PCIEX16(G5)_1": "x4+x4+x4+x4",
+          "PCIEX16(G5)_2": "x4+x4+x4+x4",
+          "PCIEX16(G5)_3": "x4+x4+x4+x4",
+          "PCIEX16(G5)_4": "x4+x4+x4+x4",
+          "PCIEX16(G5)_5": "x4+x4+x4+x4",
+          "PCIEX16(G5)_6": "x4+x4",
+          "PCIEX16(G5)_7": "x4+x4+x4+x4"
+        },
+        "W-2400": {
+          "PCIEX16(G5)_1": "x4+x4+x4+x4",
+          "PCIEX16(G5)_3": "x4+x4+x4+x4",
+          "PCIEX16(G5)_5": "x4+x4+x4+x4",
+          "PCIEX16(G5)_7": "x4+x4+x4+x4"
+        }
+      },
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+      "locator": "PDF p.22",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+      "locator": "PDF p.21",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Manual references a recommended VGA table but it was not present as extractable text; slots at positions 1-7 allow 4 double-width cards in 1/3/5/7 physically [inference, not vendor statement]."
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "gpu_slot_gap_positions": {
+          "1->3": 2,
+          "3->5": 2,
+          "5->7": 2
+        }
+      },
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+      "locator": "PDF p.21, expansion slot drawing",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "7 slots in consecutive positions per drawing; ATX pitch assumed."
+    },
+    "networking": {
+      "value": [
+        "Intel X710 dual 10GbE (chipset PCIe x4)",
+        "Realtek 1GbE (RTL8211F, BMC LAN)"
+      ],
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+      "locator": "PDF p.7); https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf (PDF p.83, Appendix block diagram for W-3400",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "ASPEED AST2600 (VGA port from AST2600)",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+      "locator": "PDF p.7); https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf (PDF p.83, Appendix block diagram for W-3400",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": [
+        "2x 24-pin main",
+        "4x 8-pin +12V",
+        "1x 8-pin PCIe",
+        "1x 6-pin PCIe"
+      ],
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+      "locator": "PDF p.8",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+      "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-w790e-sage-se/techspec/"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4677/Pro_WS_W790E-SAGE_SE/E22125_Pro_WS_W790E_SAGE_SE_UM_V2_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 37 fact(s)."
+    },
+    {
+      "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-w790e-sage-se/techspec/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Listed as a record source on 2026-12-03; no single fact cites it."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

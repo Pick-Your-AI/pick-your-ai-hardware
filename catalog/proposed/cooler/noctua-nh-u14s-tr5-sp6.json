@@ -1,0 +1,74 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "noctua-nh-u14s-tr5-sp6",
+  "kind": "cooler",
+  "tier": "T2",
+  "name": "Noctua NH-U14S TR5-SP6",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Noctua",
+    "model": "NH-U14S TR5-SP6",
+    "cooler_type": {
+      "value": "air",
+      "source_uri": "https://www.noctua.at/en/products/nh-u14s-tr5-sp6/specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "140 mm single tower"
+    },
+    "radiator_mm": {
+      "value": null,
+      "unit": "mm",
+      "source_uri": "https://www.noctua.at/en/products/nh-u14s-tr5-sp6/specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "air cooler"
+    },
+    "sockets": {
+      "value": [
+        "sTR5",
+        "SP6"
+      ],
+      "source_uri": "https://www.noctua.at/en/products/nh-u14s-tr5-sp6/specifications",
+      "locator": "'Socket compatibility sTR5, SP6'; 'Incompatible with other sockets'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "not SP5"
+    },
+    "height_mm": {
+      "value": 165,
+      "unit": "mm",
+      "source_uri": "https://www.noctua.at/en/products/nh-u14s-tr5-sp6/specifications",
+      "locator": "'Total height 165 mm'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": {
+        "amount": 139.99,
+        "currency": "USD",
+        "price_type": "offer",
+        "availability": "special order"
+      },
+      "source_uri": "https://www.centralcomputer.com/noctua-nh-u14s-tr5-sp6-premium-quality-quiet-140mm-cpu-cooler-for-amd-threadripper-strx5-swrx9-and-epyc-8004-sp6.html",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Central Computer US"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.noctua.at/en/products/nh-u14s-tr5-sp6/specifications",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 4 fact(s)."
+    },
+    {
+      "source_uri": "https://www.centralcomputer.com/noctua-nh-u14s-tr5-sp6-premium-quality-quiet-140mm-cpu-cooler-for-amd-threadripper-strx5-swrx9-and-epyc-8004-sp6.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

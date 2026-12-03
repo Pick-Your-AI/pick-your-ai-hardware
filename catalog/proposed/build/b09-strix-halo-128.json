@@ -1,0 +1,128 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "b09-strix-halo-128",
+  "kind": "build",
+  "tier": "T2",
+  "name": "GMKtec EVO-X2, Ryzen AI Max+ 395, 128 GB unified",
+  "version": "2026-12-03",
+  "spec": {
+    "title": "GMKtec EVO-X2, Ryzen AI Max+ 395, 128 GB unified",
+    "covers": "Strix Halo mini PC (shared-memory SoC)",
+    "build_kind": "prebuilt",
+    "settings": {
+      "class": "desktop"
+    },
+    "parts": {
+      "system": "gmktec-evo-x2-128gb-2tb",
+      "soc": "amd-ryzen-ai-max-395"
+    },
+    "requirements": [],
+    "notes": "One physical LPDDR5X pool shared by CPU and GPU; the 96 GB GPU figure is a cap inside the 128 GB, not extra memory.",
+    "system_facts": {
+      "unified_memory_gb": {
+        "value": 128,
+        "unit": "GB",
+        "source_uri": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc",
+        "locator": "'128GB LPDDR5X-8000 (soldered, unified)'",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "via systems.json configuration.memory"
+      },
+      "memory_bus_bits": {
+        "value": 256,
+        "unit": "bit",
+        "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-395.html",
+        "locator": "spec section 'Connectivity': '256-bit LPDDR5x'",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "via cpus.json memory_type"
+      },
+      "memory_mts": {
+        "value": 8000,
+        "unit": "MT/s",
+        "source_uri": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc",
+        "locator": "'LPDDR5X-8000'",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "matches cpus.json memory_speed_by_population (8000)"
+      },
+      "gpu_allocatable_max_gb": {
+        "value": 96,
+        "unit": "GB",
+        "source_uri": "https://www.amd.com/en/blogs/2025/experience-unparalleled-performance-with-the-amd-ryzen.html",
+        "checked_at": "2026-12-02",
+        "basis": "published",
+        "note": "AMD advertises up to 96 GB graphics memory out of a 128 GB configuration (as cited in BUILD_MODEL.md); BIOS/OS/API dependent, part of the same pool"
+      }
+    },
+    "derived": {
+      "memory": {
+        "kind": "unified",
+        "capacity_gb": 128,
+        "peak_bandwidth_gbs": 256,
+        "derivation": "256-bit bus x 8000 MT/s / 8 = 256 GB/s"
+      },
+      "accelerator_memory": {
+        "dedicated_vram_gb": 0,
+        "per_gpu_vram_gb": [],
+        "unified_pool_gb": 128,
+        "gpu_allocatable_max_gb": 96,
+        "host_ram_gb": 0,
+        "total_memory_gb": 128,
+        "derivation": "one 128 GB pool shared by CPU and GPU, counted once; GPU cap 96 GB is inside it, not added"
+      },
+      "power": {
+        "psu_w": null,
+        "note": "vendor-integrated power path"
+      }
+    },
+    "validity": {
+      "status": "valid",
+      "reasons": [],
+      "unknowns": [],
+      "warnings": [],
+      "requirements": []
+    },
+    "price": {
+      "status": "complete",
+      "currency": "USD",
+      "total": 3649.99,
+      "known_subtotal": 3649.99,
+      "missing": [],
+      "lines": [
+        {
+          "item": "system",
+          "ref": "gmktec-evo-x2-128gb-2tb",
+          "qty": 1,
+          "unit_usd": 3649.99,
+          "price_type": "offer",
+          "source_uri": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc",
+          "checked_at": "2026-12-03",
+          "availability": null
+        }
+      ]
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "cited by 2 system fact(s)"
+    },
+    {
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-395.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "cited by 1 system fact(s)"
+    },
+    {
+      "source_uri": "https://www.amd.com/en/blogs/2025/experience-unparalleled-performance-with-the-amd-ryzen.html",
+      "checked_at": "2026-12-02",
+      "verification_status": "unverified",
+      "notes": "cited by 1 system fact(s)"
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

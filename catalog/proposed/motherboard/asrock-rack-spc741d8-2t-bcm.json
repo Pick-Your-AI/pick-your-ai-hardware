@@ -1,0 +1,419 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asrock-rack-spc741d8-2t-bcm",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "ASRock Rack SPC741D8-2T/BCM",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASRock Rack",
+    "model": "SPC741D8-2T/BCM",
+    "revision": null,
+    "segment": "server",
+    "platform": {
+      "value": "Intel Xeon Scalable 4th/5th Gen LGA4677 single-socket",
+      "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "LGA4677 (Socket E)",
+      "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "Intel C741",
+      "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "5th Gen Xeon Scalable",
+        "4th Gen Xeon Scalable"
+      ],
+      "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_tdp_max": {
+      "value": 350,
+      "unit": "W",
+      "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "CEB",
+      "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 304.8,
+        "d": 266.7
+      },
+      "unit": "mm",
+      "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 RDIMM / RDIMM-3DS",
+        "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 8,
+        "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 8,
+        "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "8 slots at 1DPC on an 8-channel Xeon SP: one DIMM per channel [inferred from 1DPC + CPU channel count]."
+      },
+      "dimms_per_channel": {
+        "value": 1,
+        "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "max_capacity": {
+        "value": "RDIMM 96GB; RDIMM-3DS 2H 128GB / 4H 256GB per DIMM",
+        "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "5th Gen Xeon SP",
+            "dpc": 1,
+            "module": "RDIMM/3DS",
+            "ranks": "any",
+            "mt_s": 5600,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "4th Gen Xeon SP",
+            "dpc": 1,
+            "module": "RDIMM/3DS",
+            "ranks": "any",
+            "mt_s": 4800,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "'Memory support is to be validated.'"
+      },
+      "mrdimm": {
+        "value": null,
+        "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not listed."
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "population_rules": {
+        "value": null,
+        "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Population table in manual §2.4 not transcribed."
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not described; Xeon SNC options are CPU/BIOS features not checked here."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIE7",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 1,
+          "conditional": [],
+          "notes": "PCIe 5.0/CXL 1.1 x16 [CPU]"
+        },
+        "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Root published ([CPU]); position inferred from 'SLOT7 close to CPU' numbering."
+      },
+      {
+        "value": {
+          "id": "PCIE5",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 3,
+          "conditional": [],
+          "notes": "PCIe 5.0/CXL 1.1 x16 [CPU]"
+        },
+        "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Root published ([CPU]); position inferred from 'SLOT7 close to CPU' numbering."
+      },
+      {
+        "value": {
+          "id": "PCIE3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 5,
+          "conditional": [],
+          "notes": "PCIe 5.0/CXL 1.1 x16 [CPU]"
+        },
+        "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Root published ([CPU]); position inferred from 'SLOT7 close to CPU' numbering."
+      },
+      {
+        "value": {
+          "id": "PCIE1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 7,
+          "conditional": [],
+          "notes": "PCIe 5.0/CXL 1.1 x16 [CPU]"
+        },
+        "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Root published ([CPU]); position inferred from 'SLOT7 close to CPU' numbering."
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M2_1",
+          "electrical_lanes": 4,
+          "gen": 3,
+          "root": "chipset",
+          "cpu_socket": null,
+          "size": "22110/2280/2242",
+          "shares_with": null,
+          "notes": "PCIe 3.0 x4 or SATA [PCH]"
+        },
+        "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_2",
+          "electrical_lanes": 4,
+          "gen": 3,
+          "root": "chipset",
+          "cpu_socket": null,
+          "size": "22110/2280",
+          "shares_with": null,
+          "notes": "PCIe 3.0 x4 or SATA [PCH]"
+        },
+        "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "MCIO1/MCIO2",
+          "connector": "MCIO x8",
+          "count": 2,
+          "lanes_each": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "MCIO3",
+          "connector": "MCIO x4",
+          "count": 1,
+          "lanes_each": 4,
+          "gen": 3,
+          "root": "chipset",
+          "cpu_socket": null,
+          "alt_modes": [
+            "SATA"
+          ],
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": "No sharing footnotes; four CPU x16 slots + 2 CPU MCIO x8; M.2 and MCIO3 on C741 PCH (PCIe 3.0).",
+      "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": "BIOS 'PCIE1/3/5/7 Link Width' selects bifurcation; option list not printed in manual.",
+      "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+      "locator": "PDF p.73",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Option values not given."
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated. x16 slots at positions 1,3,5,7 [inferred] → 4 double-width physically."
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "gpu_slot_gap_positions": {
+          "PCIE7->PCIE5": 2,
+          "PCIE5->PCIE3": 2,
+          "PCIE3->PCIE1": 2
+        }
+      },
+      "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "networking": {
+      "value": [
+        "2x 10GbE RJ45 Broadcom BCM57416",
+        "1x dedicated IPMI LAN (RTL8211FD)"
+      ],
+      "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+      "locator": "PDF p.12",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "ASPEED AST2600 (IPMI 2.0, iKVM)",
+      "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+      "locator": "PDF p.12",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": [
+        "1x Micro-Fit 4-pin ATX PSU signal",
+        "3x 8-pin ATX 12V"
+      ],
+      "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+      "locator": "PDF p.12",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+      "https://www.asrockrack.com/general/productdetail.asp?Model=SPC741D8-2T/BCM"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://download.asrock.com/Manual/SPC741D8-2L2TBCM.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 33 fact(s)."
+    },
+    {
+      "source_uri": "https://www.asrockrack.com/general/productdetail.asp?Model=SPC741D8-2T/BCM",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Listed as a record source on 2026-12-03; no single fact cites it."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

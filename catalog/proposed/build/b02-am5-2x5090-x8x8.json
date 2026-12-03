@@ -1,0 +1,382 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "b02-am5-2x5090-x8x8",
+  "kind": "build",
+  "tier": "T2",
+  "name": "AM5 desktop, two RTX 5090 FE at CPU x8/x8",
+  "version": "2026-12-03",
+  "spec": {
+    "title": "AM5 desktop, two RTX 5090 FE at CPU x8/x8",
+    "covers": "dual GPU x8/x8 consumer on a board confirmed x8/x8",
+    "build_kind": "diy",
+    "settings": {
+      "class": "desktop",
+      "input_voltage_v": 115
+    },
+    "parts": {
+      "board": "asus-proart-x870e-creator-wifi",
+      "cpu": {
+        "ref": "amd-ryzen-9-9950x",
+        "count": 1,
+        "support_match": "Ryzen 9000"
+      },
+      "memory": {
+        "module": "kingston-kvr56u46bd8-48",
+        "modules": 2,
+        "rate_rows": [
+          {
+            "ref": "amd-ryzen-9-9950x",
+            "path": "memory_speed_by_population",
+            "row": 1
+          }
+        ]
+      },
+      "gpus": [
+        {
+          "ref": "nvidia-rtx-5090-fe",
+          "slot": "PCIEX16(G5)_1"
+        },
+        {
+          "ref": "nvidia-rtx-5090-fe",
+          "slot": "PCIEX16(G5)_2"
+        }
+      ],
+      "m2": [
+        {
+          "slot": "M.2_1",
+          "ref": "samsung-990-pro-2tb"
+        }
+      ],
+      "psu": {
+        "ref": "corsair-hx1500i-2025",
+        "count": 1
+      },
+      "case": "fractal-define-7-xl",
+      "cooler": "corsair-nautilus-360-rs"
+    },
+    "requirements": [],
+    "notes": "x8/x8 per ASUS manual E28680 p.8; M.2_2 must stay empty or slot 2 drops to x4 (see b03). The HX1500i (200 mm) does not fit the 3500X case (180 mm limit), so a Define 7 XL is used.",
+    "condition_bindings": {
+      "PCIEX16(G5)_2 in use": {
+        "slot": "PCIEX16(G5)_2"
+      },
+      "M.2_2 enabled": {
+        "m2": "M.2_2"
+      },
+      "Ryzen 8700/8600/8400": {
+        "cpu_model_re": "Ryzen \\d 8(700|600|400)"
+      },
+      "Ryzen 8500/8300": {
+        "cpu_model_re": "Ryzen \\d 8(500|300)"
+      },
+      "PCIEX16(G5)_1 and _2 both used": {
+        "all": [
+          {
+            "slot": "PCIEX16(G5)_1"
+          },
+          {
+            "slot": "PCIEX16(G5)_2"
+          }
+        ]
+      },
+      "Ryzen 8000 series": {
+        "cpu_model_re": "Ryzen \\d 8\\d{3}"
+      }
+    },
+    "derived": {
+      "memory": {
+        "module": "kingston-kvr56u46bd8-48",
+        "modules": 2,
+        "capacity_gb": 96,
+        "ranks_per_module": 2,
+        "type": "UDIMM",
+        "channels_wired": 2,
+        "channels_cpu": 2,
+        "channels_populated": 2,
+        "dimms_per_channel": 1,
+        "rate_mts": 5600,
+        "rate_limits": [
+          {
+            "by": "module rating",
+            "mt_s": 5600,
+            "ref": "kingston-kvr56u46bd8-48"
+          },
+          {
+            "by": "CPU vendor table",
+            "mt_s": 5600,
+            "ref": "amd-ryzen-9-9950x memory_speed_by_population[1]"
+          }
+        ],
+        "peak_bandwidth_gbs": 89.6,
+        "derivation": "2 x 48 GB 2R UDIMM over 2 of 2 wired channels (1DPC); rate = min(module rating 5600, CPU vendor table 5600) = 5600 MT/s; peak = 2 x 5600 MT/s x 8 B = 89.6 GB/s"
+      },
+      "pcie": {
+        "gpus": [
+          {
+            "gpu": "nvidia-rtx-5090-fe",
+            "slot": "PCIEX16(G5)_1",
+            "root": "CPU",
+            "mechanical": 16,
+            "gen": 5,
+            "lanes": 8,
+            "cpu_direct": true,
+            "counts_as_cpu_x16": false,
+            "one_way_gbs": 31.51,
+            "conditions_applied": [
+              "PCIEX16(G5)_2 in use"
+            ]
+          },
+          {
+            "gpu": "nvidia-rtx-5090-fe",
+            "slot": "PCIEX16(G5)_2",
+            "root": "CPU",
+            "mechanical": 16,
+            "gen": 5,
+            "lanes": 8,
+            "cpu_direct": true,
+            "counts_as_cpu_x16": false,
+            "one_way_gbs": 31.51,
+            "conditions_applied": [
+              "PCIEX16(G5)_1 and _2 both used"
+            ]
+          }
+        ],
+        "m2": [
+          {
+            "slot": "M.2_1",
+            "device": "samsung-990-pro-2tb",
+            "root": "CPU",
+            "lanes": 4,
+            "gen": 5
+          }
+        ],
+        "cpu_direct_gpu_lanes": 16,
+        "chipset_gpu_lanes": 0,
+        "cpu_lanes_used": 20,
+        "cpu_lanes_usable": 24,
+        "derivation": "GPU1 PCIEX16(G5)_1: CPU Gen5 x8 = 31.51 GB/s one way; GPU2 PCIEX16(G5)_2: CPU Gen5 x8 = 31.51 GB/s one way"
+      },
+      "accelerator_memory": {
+        "dedicated_vram_gb": 64,
+        "per_gpu_vram_gb": [
+          32,
+          32
+        ],
+        "unified_pool_gb": 0,
+        "host_ram_gb": 96,
+        "total_memory_gb": 160,
+        "derivation": "32 + 32 GB VRAM (separate pools, not one pool); host 96 GB"
+      },
+      "mechanical": {
+        "gpus": [
+          {
+            "gpu": "nvidia-rtx-5090-fe",
+            "slot": "PCIEX16(G5)_1",
+            "position": 2,
+            "clearance_slots": 3,
+            "span": [
+              2,
+              4
+            ],
+            "conflicts": []
+          },
+          {
+            "gpu": "nvidia-rtx-5090-fe",
+            "slot": "PCIEX16(G5)_2",
+            "position": 5,
+            "clearance_slots": 3,
+            "span": [
+              5,
+              7
+            ],
+            "conflicts": []
+          }
+        ],
+        "case_fit": {
+          "board": true,
+          "psu_length": true,
+          "gpu_length": true,
+          "cooler": true
+        }
+      },
+      "power": {
+        "gpu_w": 1150,
+        "cpu_w": 170,
+        "platform_allowance_w": 75,
+        "demand_w": 1395,
+        "psu": "corsair-hx1500i-2025",
+        "psu_input_v": 115,
+        "psu_continuous_w": 1500,
+        "headroom_w": 105,
+        "headroom_pct": 7,
+        "gpu_vendor_min_system_psu_w": null,
+        "connectors": [
+          "GPU1: 1x 12V-2x6 (native, 600 W)",
+          "GPU2: 4 separate PCIe 8-pin cables",
+          "board: 1x 24-pin, 2x EPS 8-pin, 0x PCIe plug"
+        ],
+        "derivation": "575 + 575 W GPU + 1 x 170 W CPU TDP + 75 W platform (estimate) = 1395 W vs 1500 W continuous at 115 V"
+      }
+    },
+    "validity": {
+      "status": "conditional",
+      "reasons": [],
+      "unknowns": [
+        {
+          "name": "board-validated memory rate for Kingston ValueRAM KVR56U46BD8-48 on ASUS ProArt X870E-CREATOR WIFI (board publishes no non-OC rate table; QVL not checked; CPU vendor rate used)",
+          "blocks": false
+        },
+        {
+          "name": "power headroom 105 W (7%) under 10%: CPU package power limit (PPT) is unpublished and GPU transients are not modeled",
+          "blocks": true
+        }
+      ],
+      "warnings": [
+        "GPU 1 (PCIEX16(G5)_1) links at Gen5 x8 because: PCIEX16(G5)_2 in use",
+        "GPU 2 (PCIEX16(G5)_2) links at Gen5 x8 because: PCIEX16(G5)_1 and _2 both used"
+      ],
+      "requirements": []
+    },
+    "price": {
+      "status": "complete_reference",
+      "currency": "USD",
+      "total": 9078.92,
+      "known_subtotal": 9078.92,
+      "missing": [],
+      "lines": [
+        {
+          "item": "board",
+          "ref": "asus-proart-x870e-creator-wifi",
+          "qty": 1,
+          "unit_usd": 549.99,
+          "price_type": "offer",
+          "source_uri": "https://www.asus.com/us/motherboards-components/motherboards/proart/proart-x870e-creator-wifi/",
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "CPU",
+          "ref": "amd-ryzen-9-9950x",
+          "qty": 1,
+          "unit_usd": 697.99,
+          "price_type": "offer",
+          "source_uri": "https://www.cdw.com/product/p/8067000",
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "memory",
+          "ref": "kingston-kvr56u46bd8-48",
+          "qty": 2,
+          "unit_usd": 1098.99,
+          "price_type": "offer",
+          "source_uri": "https://www.cdw.com/product/p/8012543",
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "GPU",
+          "ref": "nvidia-rtx-5090-fe",
+          "qty": 2,
+          "unit_usd": 1999.0,
+          "price_type": "launch_msrp",
+          "source_uri": "https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics",
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "PSU",
+          "ref": "corsair-hx1500i-2025",
+          "qty": 1,
+          "unit_usd": 444.99,
+          "price_type": "offer",
+          "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020261-na/hx1500i-fully-modular-ultra-low-noise-platinum-atx-1500-watt-pc-power-supply-cp-9020261-na",
+          "checked_at": "2026-12-03",
+          "availability": "OutOfStock"
+        },
+        {
+          "item": "case",
+          "ref": "fractal-define-7-xl",
+          "qty": 1,
+          "unit_usd": 239.99,
+          "price_type": "offer",
+          "source_uri": "https://www.centralcomputer.com/fractal-design-fd-c-def7x-01-define-7-xl-solid-panel-black-e-atx-full-tower-case.html",
+          "checked_at": "2026-12-03",
+          "availability": "special order"
+        },
+        {
+          "item": "CPU cooler",
+          "ref": "corsair-nautilus-360-rs",
+          "qty": 1,
+          "unit_usd": 109.99,
+          "price_type": "offer",
+          "source_uri": "https://www.corsair.com/us/en/p/cpu-coolers/cw-9061060-ww/nautilus-360-rs-aio-liquid-cpu-cooler-cw-9061060-ww",
+          "checked_at": "2026-12-03",
+          "availability": "InStock"
+        },
+        {
+          "item": "storage",
+          "ref": "samsung-990-pro-2tb",
+          "qty": 1,
+          "unit_usd": 839.99,
+          "price_type": "offer",
+          "source_uri": "https://www.cdw.com/product/p/7194161",
+          "checked_at": "2026-12-03",
+          "availability": null
+        }
+      ]
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.asus.com/us/motherboards-components/motherboards/proart/proart-x870e-creator-wifi/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a board line"
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/8067000",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a CPU line"
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/8012543",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a memory line"
+    },
+    {
+      "source_uri": "https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a GPU line"
+    },
+    {
+      "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020261-na/hx1500i-fully-modular-ultra-low-noise-platinum-atx-1500-watt-pc-power-supply-cp-9020261-na",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a PSU line"
+    },
+    {
+      "source_uri": "https://www.centralcomputer.com/fractal-design-fd-c-def7x-01-define-7-xl-solid-panel-black-e-atx-full-tower-case.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a case line"
+    },
+    {
+      "source_uri": "https://www.corsair.com/us/en/p/cpu-coolers/cw-9061060-ww/nautilus-360-rs-aio-liquid-cpu-cooler-cw-9061060-ww",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a CPU cooler line"
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/7194161",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a storage line"
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asus-ascent-gx10-90ms0371-m000h0",
+  "kind": "system",
+  "tier": "T2",
+  "name": "ASUS Ascent GX10 (90MS0371-M000H0)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASUS",
+    "model": "Ascent GX10 (90MS0371-M000H0)",
+    "revision": null,
+    "class": "small-ai-pc",
+    "configuration": {
+      "cpu": {
+        "value": "NVIDIA GB10 Grace Blackwell Superchip",
+        "source_uri": "https://eshop.asus.com/us/90ms0371-m000h0-asus-ascent-gx10.html",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "cpu_ref": null,
+      "gpu_count": {
+        "value": 1,
+        "unit": "count",
+        "source_uri": "https://eshop.asus.com/us/90ms0371-m000h0-asus-ascent-gx10.html",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "gpu_model": {
+        "value": "integrated Blackwell GPU in GB10",
+        "source_uri": "https://eshop.asus.com/us/90ms0371-m000h0-asus-ascent-gx10.html",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "memory": {
+        "value": null,
+        "source_uri": "https://eshop.asus.com/us/90ms0371-m000h0-asus-ascent-gx10.html",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "not stated on the vendor page"
+      },
+      "storage": {
+        "value": "4TB M.2 NVMe PCIe 5.0 SSD (single slot)",
+        "source_uri": "https://eshop.asus.com/us/90ms0371-m000h0-asus-ascent-gx10.html",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "psu": {
+        "value": null,
+        "source_uri": "https://eshop.asus.com/us/90ms0371-m000h0-asus-ascent-gx10.html",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "not stated on the vendor page"
+      }
+    },
+    "price": {
+      "value": {
+        "amount": 7999.0,
+        "currency": "USD",
+        "date": "2026-12-03",
+        "promo": false,
+        "promo_detail": null,
+        "compare_at": null
+      },
+      "unit": "USD",
+      "source_uri": "https://eshop.asus.com/us/90ms0371-m000h0-asus-ascent-gx10.html",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "eShop structured data: regular_price 7999, special_price 7999 (no discount)"
+    },
+    "included": {
+      "value": "customized Linux-based OS (per page); all sales final",
+      "source_uri": "https://eshop.asus.com/us/90ms0371-m000h0-asus-ascent-gx10.html",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "notes": "memory size not in fetched page text"
+  },
+  "provenance": [
+    {
+      "source_uri": "https://eshop.asus.com/us/90ms0371-m000h0-asus-ascent-gx10.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 8 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

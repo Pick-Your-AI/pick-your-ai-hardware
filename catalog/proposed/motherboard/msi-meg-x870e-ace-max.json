@@ -1,0 +1,463 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "msi-meg-x870e-ace-max",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "MSI MEG X870E ACE MAX",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "MSI",
+    "model": "MEG X870E ACE MAX",
+    "revision": "unspecified",
+    "segment": "consumer-desktop",
+    "manual": {
+      "value": "MSI MEG X870E ACE MAX User Guide (English, MEGX870EACEMAX_English.pdf)",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor user manual used as primary source"
+    },
+    "socket": {
+      "value": "AM5",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+      "locator": "p.17",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "unit": "count",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+      "locator": "p.17",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "AMD X870E",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+      "locator": "p.17",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": "AMD Ryzen 9000/8000/7000 series desktop (Socket AM5)",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+      "locator": "p.17",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "ATX",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+      "locator": "p.21",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 244
+      },
+      "unit": "mm",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+      "locator": "p.21",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "9.6 in x 12 in (244 mm x 305 mm)"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 UDIMM (CUDIMM clock-driver bypass only)",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 4,
+        "unit": "count",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "DIMM slots / channels as stated in the manual"
+      },
+      "max_capacity": {
+        "value": 256,
+        "unit": "GB",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "dimms": 2,
+            "dpc": 1,
+            "ranks": 1,
+            "mt_s": 8400,
+            "oc": true,
+            "cpu": "Ryzen 9000"
+          },
+          {
+            "dimms": 2,
+            "dpc": 1,
+            "ranks": 2,
+            "mt_s": 6400,
+            "oc": true,
+            "cpu": "Ryzen 9000"
+          },
+          {
+            "dimms": 4,
+            "dpc": 2,
+            "ranks": 1,
+            "mt_s": 6400,
+            "oc": true,
+            "cpu": "Ryzen 9000"
+          },
+          {
+            "dimms": 4,
+            "dpc": 2,
+            "ranks": 2,
+            "mt_s": 6400,
+            "oc": true,
+            "cpu": "Ryzen 9000"
+          },
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 5600,
+            "oc": false,
+            "cpu": "Ryzen 9000",
+            "note": "JEDEC range 5600-4800 MT/s per MSI spec page"
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://www.msi.com/Motherboard/MEG-X870E-ACE-MAX/Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "1DPC/2DPC rates are 'max. overclocking' values from the MSI specification page https://www.msi.com/Motherboard/MEG-X870E-ACE-MAX/Specification (checked 2026-12-03); not guaranteed; dimms assumes 2 slots per channel populated symmetrically"
+      },
+      "ecc": {
+        "value": "non-ECC unbuffered only",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "manual/spec page: 'Supports Non-ECC, Un-buffered memory'"
+      },
+      "population_rules": {
+        "value": "1 DIMM: DIMMA2; 2 DIMMs: DIMMA2 + DIMMB2; 4 DIMMs: all ('Always insert memory modules in the DIMMA2 slot first')",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+        "locator": "p.33",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCI_E1",
+          "mechanical": 16,
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCI_E2"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "PCI_E2 in use (x8/x8)",
+              "lanes": 8
+            },
+            {
+              "when": "Ryzen 8700/8600/8400",
+              "lanes": 8,
+              "gen": 4
+            },
+            {
+              "when": "Ryzen 8500/8300",
+              "lanes": 4,
+              "gen": 4
+            }
+          ],
+          "atx_position": 2,
+          "layout_offset_from_bottom_edge_mm": 122.4
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf p.29); inferred"
+      },
+      {
+        "value": {
+          "id": "PCI_E2",
+          "mechanical": 16,
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCI_E1"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "Ryzen 8000 series",
+              "lanes": 0,
+              "state": "x0"
+            }
+          ],
+          "atx_position": 6,
+          "layout_offset_from_bottom_edge_mm": 41.4
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf p.29); inferred"
+      },
+      {
+        "value": {
+          "id": "PCI_E3",
+          "mechanical": 4,
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "M2_1"
+          ],
+          "notes": "x4 CPU-attached slot shared with M2_1 (the CPU's dedicated NVMe x4)",
+          "conditional": [
+            {
+              "when": "default with device installed (M2_1 shares)",
+              "lanes": 2,
+              "note": "manual p.17: M2_1 runs x2 when PCI_E3 used; BIOS can give PCI_E3 x4 (disables M2_1)"
+            },
+            {
+              "when": "Ryzen 8000",
+              "gen": 4
+            }
+          ],
+          "atx_position": 7,
+          "layout_offset_from_bottom_edge_mm": 21.2
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf p.29); inferred"
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M2_1",
+          "gen": 5,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2260/2280",
+          "shares_with": [
+            "PCI_E3"
+          ],
+          "notes": "x2 when PCI_E3 used; BIOS x4 disables PCI_E3"
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+        "locator": "p.18",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_2",
+          "gen": 5,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2260/2280",
+          "shares_with": [
+            "USB4 40Gbps"
+          ],
+          "notes": "USB4 ports x2 when M2_2 used; BIOS x4 disables USB4; unavailable with Ryzen 8500/8300"
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+        "locator": "p.18",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_3",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2280/22110",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+        "locator": "p.18",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_4",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2260/2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+        "locator": "p.18",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_5",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+        "locator": "p.18",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": [
+        "PCI_E1/PCI_E2: x16/x0 or x8/x8",
+        "M2_1 and PCI_E3 share CPU x4 (x2/x2 default with both populated, BIOS-selectable)",
+        "M2_2 shares with USB4 40Gbps controller"
+      ],
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+      "locator": "p.18",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": "PCI_E1 & PCI_E2: x16/x0 or x8/x8 (Ryzen 9000/7000)",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+      "locator": "p.17",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "positions": {
+          "PCI_E1": 2,
+          "PCI_E2": 6
+        },
+        "gpu_slot_gap_positions": {
+          "PCI_E1->PCI_E2": 4
+        },
+        "gap_mm": {
+          "PCI_E1->PCI_E2": 81.3
+        }
+      },
+      "unit": "mm",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+      "locator": "p.29",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "slot positions counted on the manual's to-scale layout drawing; ATX pitch 0.8 in = 20.32 mm; a card of N slots fits above the next slot if gap >= N"
+    },
+    "max_gpus_double_width": {
+      "value": 2,
+      "unit": "count",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+      "locator": "p.29",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "x16-mechanical slots with >=2-position spacing: PCI_E1@pos2(CPU x16 max), PCI_E2@pos6(CPU x8 max); 2 of them CPU-attached; a dual-slot card in position 7 needs an 8-slot case; electrical width per slot_conditional table"
+    },
+    "networking": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not transcribed"
+    },
+    "bmc": {
+      "value": null,
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+      "locator": "p.17",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "no BMC listed in the specifications summary"
+    },
+    "power_connectors": {
+      "value": {
+        "atx_24pin": 1,
+        "eps_8pin": 2,
+        "eps_4pin": 0,
+        "pcie_aux": 1
+      },
+      "unit": "count",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+      "locator": "p.19",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "2 x 8-pin +12V; 1 x 8-pin PCIe power; 1 x 6-pin PD power"
+    },
+    "price": {
+      "value": null,
+      "unit": "USD",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "MSI US store page showed no product price on 2026-12-03"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EACEMAX_English.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 28 fact(s)."
+    },
+    {
+      "source_uri": "https://www.msi.com/Motherboard/MEG-X870E-ACE-MAX/Specification",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

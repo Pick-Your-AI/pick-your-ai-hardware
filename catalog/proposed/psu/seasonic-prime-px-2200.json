@@ -1,0 +1,106 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "seasonic-prime-px-2200",
+  "kind": "psu",
+  "tier": "T2",
+  "name": "Seasonic PRIME PX-2200 (ATX 3.1)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Seasonic",
+    "model": "PRIME PX-2200 (ATX 3.1)",
+    "continuous_w": {
+      "value": [
+        {
+          "input_v_min": 200,
+          "input_v_max": 240,
+          "watts": 2200
+        }
+      ],
+      "unit": "W",
+      "source_uri": "https://seasonic.com/wp-content/uploads/2024/06/ATX-3.1-PRIME-PX-2200.pdf",
+      "locator": "p.1 ('AC Input Range: 200 - 240 Vac only'; total power 2200 W)",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "no rating below 200 V: needs a 200-240 V circuit; uses a C19 15 A inlet per https://seasonic.com/atx3-prime-px-2200"
+    },
+    "atx_version": {
+      "value": "ATX 3.1 / PCIe 5.1",
+      "source_uri": "https://seasonic.com/wp-content/uploads/2024/06/ATX-3.1-PRIME-PX-2200.pdf",
+      "locator": "p.1",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "connectors": {
+      "value": {
+        "atx24": 1,
+        "eps8_cables": 3,
+        "pcie8_cables": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "v12x6_cables": [
+          {
+            "kind": "native",
+            "rated_w": null
+          },
+          {
+            "kind": "native",
+            "rated_w": null
+          },
+          {
+            "kind": "from_2x8",
+            "rated_w": null
+          },
+          {
+            "kind": "from_2x8",
+            "rated_w": null
+          }
+        ]
+      },
+      "unit": "count",
+      "source_uri": "https://seasonic.com/wp-content/uploads/2024/06/ATX-3.1-PRIME-PX-2200.pdf",
+      "locator": "p.1 (connector quantity: Main 1, EPS 3, 12V-2x6 (12+4P) 2, 12V-2x6 (2x 8-pins to 12V-2x6) 2, PCI-E (8P/6P) 4)",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "per-cable power class of the 12V-2x6 cables is not stated in the datasheet or on the product page"
+    },
+    "length_mm": {
+      "value": 210,
+      "unit": "mm",
+      "source_uri": "https://seasonic.com/wp-content/uploads/2024/06/ATX-3.1-PRIME-PX-2200.pdf",
+      "locator": "p.1 ('Dimensions: 210 mm (L) x 150 mm (W) x 86 mm (H)')",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": {
+        "amount": 649.99,
+        "currency": "USD",
+        "price_type": "offer",
+        "availability": "special order"
+      },
+      "source_uri": "https://www.centralcomputer.com/seasonic-prime-px-2200-atx-3-2200w-power-supply-80-plus-platinum-atx-3-1-pci-e-5-0-black.html",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Central Computer US"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://seasonic.com/wp-content/uploads/2024/06/ATX-3.1-PRIME-PX-2200.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 4 fact(s)."
+    },
+    {
+      "source_uri": "https://www.centralcomputer.com/seasonic-prime-px-2200-atx-3-2200w-power-supply-80-plus-platinum-atx-3-1-pci-e-5-0-black.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

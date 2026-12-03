@@ -1,0 +1,485 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "gigabyte-mz33-ar1-rev3",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "Gigabyte MZ33-AR1",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Gigabyte",
+    "model": "MZ33-AR1",
+    "revision": "3.x",
+    "segment": "server",
+    "platform": {
+      "value": "AMD EPYC SP5 single-socket",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "SP5 (LGA6096)",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "System on Chip",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "AMD EPYC 9005",
+        "AMD EPYC 9004"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_tdp_max": {
+      "value": 500,
+      "unit": "W",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "cTDP up to 500W"
+    },
+    "form_factor": {
+      "value": "E-ATX",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 304.8,
+        "d": 330.2
+      },
+      "unit": "mm",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 RDIMM / 3DS RDIMM",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 24,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 12,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 2,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+        "locator": "PDF p.15, 1-4-4 Memory Population Table",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "max_capacity": {
+        "value": null,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not stated in spec page of manual."
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "EPYC 9005",
+            "dpc": 1,
+            "module": "RDIMM 1R/2R/3DS, 6400-grade",
+            "ranks": "1R/2R/3DS",
+            "mt_s": 5200,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "EPYC 9005",
+            "dpc": 1,
+            "module": "RDIMM, 5600/4800-grade",
+            "ranks": "any",
+            "mt_s": 4800,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "EPYC 9005",
+            "dpc": 2,
+            "module": "RDIMM 1R+1R, 6400-grade",
+            "ranks": "1R",
+            "mt_s": 4400,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "EPYC 9005",
+            "dpc": 2,
+            "module": "RDIMM 1R+1R, 5600/4800-grade",
+            "ranks": "1R",
+            "mt_s": 4000,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "EPYC 9005",
+            "dpc": 2,
+            "module": "RDIMM 2R+2R or 3DS, 6400-grade",
+            "ranks": "2R/3DS",
+            "mt_s": 4000,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "EPYC 9005",
+            "dpc": 2,
+            "module": "RDIMM 2R+2R or 3DS, 5600/4800-grade",
+            "ranks": "2R/3DS",
+            "mt_s": 3600,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "EPYC 9004",
+            "dpc": 1,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 4800,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "EPYC 9004",
+            "dpc": 2,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 3600,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+        "locator": "PDF p.15, 1-4-4 Memory Population Table); https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf (PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Spec page: 9005 RDIMM 5200 (1DPC), 4400 (1R 2DPC), 4000 (2R 2DPC); 9004 4800 (1DPC), 3600 (2DPC). Table rows by DIMM speed grade. Mixed density/rank within a channel not supported."
+      },
+      "mrdimm": {
+        "value": null,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not listed."
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "RDIMM-only platform."
+      },
+      "population_rules": {
+        "value": {
+          "rule": "single DIMM must go in DIMM1 of the channel; 2DPC mixing of DIMM/RCD/PMIC vendors only for 6400-grade; no mixed density/rank in a channel",
+          "matrix": "1/2/4/6/8/10/12/16/20/24 DIMM matrix in manual 1-4-3"
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+        "locator": "PDF p.15, 1-4-4 Memory Population Table); https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf (PDF p.14, 1-4-3 matrix",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "BIOS NPS options not transcribed."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "Slot_3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 3,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+        "locator": "PDF p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position = Gigabyte slot number; layout drawing shows slots 3/4 and 6/7 as adjacent pairs."
+      },
+      {
+        "value": {
+          "id": "Slot_4",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 4,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+        "locator": "PDF p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position = Gigabyte slot number; layout drawing shows slots 3/4 and 6/7 as adjacent pairs."
+      },
+      {
+        "value": {
+          "id": "Slot_6",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 6,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+        "locator": "PDF p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position = Gigabyte slot number; layout drawing shows slots 3/4 and 6/7 as adjacent pairs."
+      },
+      {
+        "value": {
+          "id": "Slot_7",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 7,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+        "locator": "PDF p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position = Gigabyte slot number; layout drawing shows slots 3/4 and 6/7 as adjacent pairs."
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2",
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "MCIO 8i (Gen5/SATA)",
+          "connector": "MCIO 8i",
+          "count": 2,
+          "lanes_each": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": [
+            "16x SATA total"
+          ],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+        "locator": "PDF p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "MCIO 8i (Gen5)",
+          "connector": "MCIO 8i",
+          "count": 3,
+          "lanes_each": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+        "locator": "PDF p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "MCIO 8i (Gen4)",
+          "connector": "MCIO 8i",
+          "count": 1,
+          "lanes_each": 8,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+        "locator": "PDF p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": "No sharing stated: 4x Gen5 x16 slots, 5x MCIO 8i Gen5, 1x MCIO 8i Gen4, 1x M.2 Gen4 x4 (block diagram).",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+      "locator": "PDF p.7, Block Diagram",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "BIOS options not transcribed."
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+      "locator": "PDF p.5, layout",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated by Gigabyte. Slots in two adjacent pairs (3/4, 6/7) → 2 double-width cards physically [inference]; more requires MCIO risers."
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "gpu_slot_gap_positions": {
+          "3->4": 1,
+          "4->6": 2,
+          "6->7": 1
+        }
+      },
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+      "locator": "PDF p.5",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "networking": {
+      "value": [
+        "2x 10GbE Broadcom BCM57416 (NCSI)",
+        "1x 1GbE management LAN (RTL8211FD)"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "ASPEED AST2600",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": [
+        "1x 24-pin ATX",
+        "2x 8-pin ATX 12V",
+        "1x 6-pin ATX 12V"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+      "locator": "PDF p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+      "https://www.gigabyte.com/Enterprise/Server-Motherboard/MZ33-AR1-rev-3x"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_mz33ar1_e_v3.0.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 33 fact(s). Record sampled in the 2026-12-03 spot check (SPOTCHECKS.md)."
+    },
+    {
+      "source_uri": "https://www.gigabyte.com/Enterprise/Server-Motherboard/MZ33-AR1-rev-3x",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Listed as a record source on 2026-12-03; no single fact cites it. Record sampled in the 2026-12-03 spot check (SPOTCHECKS.md)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}
