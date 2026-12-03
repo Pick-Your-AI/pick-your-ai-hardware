@@ -1,0 +1,247 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "intel-core-ultra-7-270k-plus",
+  "kind": "cpu",
+  "tier": "T2",
+  "name": "Intel Core Ultra 7 270K Plus",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Intel",
+    "model": "Core Ultra 7 270K Plus",
+    "revision": "Products formerly Arrow Lake",
+    "part_class": "cpu",
+    "family": "Intel® Core™ Ultra Processors (Series 2)",
+    "launch_date": {
+      "value": "Q1'26",
+      "unit": "quarter",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'Essentials'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "FCLGA1851",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'Package Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cores_total": {
+      "value": 24,
+      "unit": "cores",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'CPU Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cores_p": {
+      "value": 8,
+      "unit": "cores",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'CPU Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cores_e": {
+      "value": 16,
+      "unit": "cores",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'CPU Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "threads": {
+      "value": 24,
+      "unit": "threads",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'CPU Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "base_clock": {
+      "value": 3.7,
+      "unit": "GHz",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'CPU Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "P-core base"
+    },
+    "boost_clock": {
+      "value": 5.5,
+      "unit": "GHz",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'CPU Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "all_core_boost": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "ARK lists no all-core turbo for this SKU"
+    },
+    "l3_cache": {
+      "value": 36.0,
+      "unit": "MB",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'CPU Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "36 MB Intel® Smart Cache"
+    },
+    "tdp": {
+      "value": 125.0,
+      "unit": "W",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'CPU Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Processor Base Power"
+    },
+    "ppt": {
+      "value": 250.0,
+      "unit": "W",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'CPU Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Intel 'Maximum Turbo Power' (PL2), not AMD PPT"
+    },
+    "pcie_version": {
+      "value": "5.0 and 4.0",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'Expansion Options'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "pcie_lanes_cpu_total": {
+      "value": 24,
+      "unit": "lanes",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'Expansion Options'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "ARK 'Max # of PCI Express Lanes' (CPU); 1S"
+    },
+    "pcie_lanes_cpu_usable": {
+      "value": 24,
+      "unit": "lanes",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'Expansion Options'",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "ARK gives one CPU lane count; DMI chipset link is separate (8 DMI lanes)"
+    },
+    "pcie_lanes_cpu_gen5": {
+      "value": 16,
+      "unit": "lanes",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'Expansion Options'",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "ARK says revision '5.0 and 4.0' without per-gen split; config Up to 1x16+2x4, 2x8+2x4, 1x8+4x4"
+    },
+    "memory_type": {
+      "value": "Up To DDR5 7200 MT/s",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'Memory Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_subtype": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "ARK does not state UDIMM vs RDIMM on this page"
+    },
+    "memory_channels": {
+      "value": 2,
+      "unit": "channels",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'Memory Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_max_capacity": {
+      "value": 256.0,
+      "unit": "GB",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'Memory Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "ARK: 256 GB (dependent on memory type)"
+    },
+    "memory_speed_by_population": {
+      "value": [
+        {
+          "dimms_per_channel": null,
+          "ranks": null,
+          "speed_mts": 7200,
+          "module": "DDR5"
+        }
+      ],
+      "unit": "MT/s",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'Memory Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "ARK states max speed per memory type only, not by DIMMs-per-channel/ranks; 1DPC/2DPC derating is in platform docs"
+    },
+    "ecc": {
+      "value": "Yes",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'Memory Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "avx512": {
+      "value": false,
+      "unit": "bool",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'Advanced Technologies: Instruction Set Extensions'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "amx": {
+      "value": false,
+      "unit": "bool",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'Advanced Technologies'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "avx_vnni": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "ARK does not list AVX-VNNI separately; 'Intel DL Boost on CPU' = Yes"
+    },
+    "launch_price": {
+      "value": "$339.00-$349.00",
+      "unit": "USD",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'Essentials'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Intel RCP (tray/box range), not street price"
+    },
+    "socket_count": {
+      "value": "1S Only",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "locator": "ARK section 'Expansion Options'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 24 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

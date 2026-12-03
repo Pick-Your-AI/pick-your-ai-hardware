@@ -1,0 +1,264 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "amd-ryzen-7-9700x",
+  "kind": "cpu",
+  "tier": "T2",
+  "name": "AMD Ryzen 7 9700X",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "AMD",
+    "model": "Ryzen 7 9700X",
+    "revision": "Granite Ridge AM5",
+    "part_class": "cpu",
+    "family": "Ryzen 9000 Series",
+    "launch_date": {
+      "value": "08/08/2024",
+      "unit": "date",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "AM5",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cores_total": {
+      "value": 8,
+      "unit": "cores",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cores_p": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AMD lists a single core type for this SKU; no P/E split published"
+    },
+    "cores_e": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "no E-cores listed"
+    },
+    "threads": {
+      "value": 16,
+      "unit": "threads",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "base_clock": {
+      "value": 3.8,
+      "unit": "GHz",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "boost_clock": {
+      "value": 5.5,
+      "unit": "GHz",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor 'Up to' max single-core boost"
+    },
+    "all_core_boost": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not listed on product page"
+    },
+    "l3_cache": {
+      "value": 32.0,
+      "unit": "MB",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "tdp": {
+      "value": 65.0,
+      "unit": "W",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'General Specifications'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "ctdp_range": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "cTDP not listed"
+    },
+    "ppt": {
+      "value": null,
+      "unit": "W",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AMD product page lists TDP only; PPT not published there"
+    },
+    "pcie_version": {
+      "value": "PCIe® 5.0",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_type": {
+      "value": "DDR5",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_subtype": {
+      "value": "UDIMM",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_channels": {
+      "value": 2,
+      "unit": "channels",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_max_capacity": {
+      "value": 256.0,
+      "unit": "GB",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "ecc": {
+      "value": "Yes (Requires mobo support)",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "avx512": {
+      "value": true,
+      "unit": "bool",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'General Specifications: Supported Extensions'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "amx": {
+      "value": false,
+      "unit": "bool",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'General Specifications: Supported Extensions'",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "AMX not in AMD's Supported Extensions list; AMX is an Intel ISA extension"
+    },
+    "avx_vnni": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AMD page's Supported Extensions list does not break out AVX-512 VNNI / AVX-VNNI"
+    },
+    "launch_price": {
+      "value": null,
+      "unit": "USD",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AMD product page publishes no launch/1kU price for this SKU"
+    },
+    "pcie_lanes_cpu_total": {
+      "value": 28,
+      "unit": "lanes",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'Connectivity: Native PCIe Lanes'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "pcie_lanes_cpu_usable": {
+      "value": 24,
+      "unit": "lanes",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'Connectivity: Native PCIe Lanes'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "usable = total minus lanes reserved for chipset link"
+    },
+    "pcie_lanes_cpu_gen5": {
+      "value": 24,
+      "unit": "lanes",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'Connectivity'",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "page gives version 'PCIe 5.0' with no per-gen split; assumes all usable lanes are Gen5"
+    },
+    "chipset_pcie_lanes_by_chipset": {
+      "value": "X870E 8x Gen4 X870 4x Gen4 X670E 12x Gen4 X670 12x Gen4 B650E 8x Gen4 B650 8x Gen4",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'Connectivity: Additional Usable PCIe Lanes from Motherboard'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "CHIPSET lanes, not CPU lanes"
+    },
+    "memory_speed_by_population": {
+      "value": [
+        {
+          "dimms_total": 2,
+          "ranks": "1R",
+          "speed_mts": 5600,
+          "dimms_per_channel": 1
+        },
+        {
+          "dimms_total": 2,
+          "ranks": "2R",
+          "speed_mts": 5600,
+          "dimms_per_channel": 1
+        },
+        {
+          "dimms_total": 4,
+          "ranks": "1R",
+          "speed_mts": 3600,
+          "dimms_per_channel": 2
+        },
+        {
+          "dimms_total": 4,
+          "ranks": "2R",
+          "speed_mts": 3600,
+          "dimms_per_channel": 2
+        }
+      ],
+      "unit": "MT/s",
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "locator": "spec section 'Connectivity: Max Memory Speed'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "AMD lists speed by DIMM count x ranks; dimms_per_channel derived as dimms_total/channels"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 23 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

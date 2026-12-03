@@ -1,0 +1,236 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "apple-m5-ultra-30c-64g",
+  "kind": "cpu",
+  "tier": "T2",
+  "name": "Apple M5 Ultra (30-core CPU, 64-core GPU)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Apple",
+    "model": "M5 Ultra (30-core CPU, 64-core GPU)",
+    "revision": null,
+    "part_class": "soc",
+    "family": "Apple silicon",
+    "socket": {
+      "value": "soldered SoC (no socket)",
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "locator": "section 'Chip'",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "Apple SoC in Mac; not a socketed part"
+    },
+    "cores_total": {
+      "value": 30,
+      "unit": "cores",
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "locator": "section 'Chip'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cores_p": {
+      "value": 30,
+      "unit": "cores",
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "locator": "section 'Chip'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Apple lists 10 'super cores' + 20 performance cores; counted together as P-class"
+    },
+    "cores_e": {
+      "value": 0,
+      "unit": "cores",
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "locator": "section 'Chip'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cores_breakdown": {
+      "value": {
+        "super": 10,
+        "performance": 20,
+        "efficiency": 0
+      },
+      "unit": "cores",
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "locator": "section 'Chip'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "threads": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Apple tech-specs page does not publish thread count"
+    },
+    "base_clock": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Apple tech-specs page does not publish clocks"
+    },
+    "boost_clock": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Apple tech-specs page does not publish clocks"
+    },
+    "all_core_boost": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Apple tech-specs page does not publish clocks"
+    },
+    "l3_cache": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Apple tech-specs page does not publish cache sizes"
+    },
+    "tdp": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Apple tech-specs page does not publish chip TDP (system max continuous power only)"
+    },
+    "ppt": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Apple tech-specs page does not publish package power"
+    },
+    "gpu_cores": {
+      "value": 64,
+      "unit": "cores",
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "locator": "section 'Chip'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "pcie_version": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Apple tech-specs page does not publish PCIe"
+    },
+    "pcie_lanes_cpu_total": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Apple tech-specs page does not publish PCIe lanes"
+    },
+    "pcie_lanes_cpu_usable": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Apple tech-specs page does not publish PCIe lanes"
+    },
+    "pcie_lanes_cpu_gen5": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Apple tech-specs page does not publish PCIe lanes"
+    },
+    "memory_type": {
+      "value": "unified memory",
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "locator": "section 'Memory'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Apple does not name the LPDDR generation on the specs page"
+    },
+    "memory_subtype": {
+      "value": "on-package, not upgradeable",
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "locator": "section 'Memory'",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "configured at purchase only"
+    },
+    "memory_channels": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Apple tech-specs page does not publish memory channels"
+    },
+    "memory_bandwidth": {
+      "value": 1200,
+      "unit": "GB/s",
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "locator": "section 'Chip'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Apple-stated memory bandwidth"
+    },
+    "memory_capacity_options": {
+      "value": [
+        96
+      ],
+      "unit": "GB",
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "locator": "section 'Memory'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "96GB unified memory; 256/512GB listed for the 36-core/80-core M5 Ultra"
+    },
+    "memory_max_capacity": {
+      "value": 96,
+      "unit": "GB",
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "locator": "section 'Memory'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_speed_by_population": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not applicable (soldered unified memory); MT/s not published"
+    },
+    "ecc": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Apple tech-specs page does not publish ECC"
+    },
+    "avx512": {
+      "value": false,
+      "unit": "bool",
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "locator": "section 'Chip'",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "Arm SoC; x86 ISA extensions do not apply"
+    },
+    "amx": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Apple's matrix unit is not Intel AMX; not published on specs page"
+    },
+    "avx_vnni": {
+      "value": false,
+      "unit": "bool",
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "locator": "section 'Chip'",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "Arm SoC"
+    },
+    "launch_price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Apple does not sell the chip separately; see systems.json for Mac prices"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 13 fact(s). Record sampled in the 2026-12-03 spot check (SPOTCHECKS.md)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}
