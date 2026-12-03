@@ -12,9 +12,9 @@ The hardware catalog behind Pick Your AI: GPUs and other accelerators, PC parts,
 
 ## Data
 
-- [`catalog/proposed/`](catalog/proposed/README.md): draft records for kinds the contract does not have yet (`cpu`, `motherboard`, `system`), one JSON file per item. Each stated fact carries its source URL and check date; unknowns are marked `unknown`, not guessed. Not v1 catalog items; see #45.
+- [`catalog/proposed/`](catalog/proposed/README.md): draft records for kinds the contract does not have yet (`cpu`, `motherboard`, `system`, `gpu`, `psu`, `memory_module`, `chassis`, `cooler`, `storage`, `offer`, `build`), one JSON file per item. Each stated fact carries its source URL and check date; unknowns are marked `unknown`, not guessed. Not v1 catalog items; see #45.
 - Large or raw source material (manual PDFs, page captures, bulk samples) is kept out of git. It will go to external object storage (Cloudflare R2); records cite the vendor URL.
-- Check: `python scripts/validate_proposed.py` (also runs in CI).
+- Check: `python scripts/validate_proposed.py` and `python scripts/check_builds.py` (both run in CI; the second recomputes the reference builds and asserts the build-model fixtures).
 
 ## Open work
 

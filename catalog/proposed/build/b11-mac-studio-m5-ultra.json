@@ -1,0 +1,141 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "b11-mac-studio-m5-ultra",
+  "kind": "build",
+  "tier": "T2",
+  "name": "Mac Studio, M5 Ultra 30-core CPU / 64-core GPU, 96 GB, 1 TB",
+  "version": "2026-12-03",
+  "spec": {
+    "title": "Mac Studio, M5 Ultra 30-core CPU / 64-core GPU, 96 GB, 1 TB",
+    "covers": "Mac Studio (shared-memory SoC)",
+    "build_kind": "prebuilt",
+    "settings": {
+      "class": "desktop"
+    },
+    "parts": {
+      "system": "apple-mac-studio-m5ultra",
+      "soc": "apple-m5-ultra-30c-64g"
+    },
+    "requirements": [],
+    "notes": "Price is the 'from' price of the base M5 Ultra configuration.",
+    "system_facts": {
+      "unified_memory_gb": {
+        "value": 96,
+        "unit": "GB",
+        "source_uri": "https://www.apple.com/shop/buy-mac/mac-studio",
+        "checked_at": "2026-12-02",
+        "basis": "inferred",
+        "note": "base listed M5 Ultra config '30-core CPU, 64-core GPU, 96GB, 1TB' per onprem-hardware.json [INFERENCE in that record]; cpus.json memory_max_capacity 96"
+      },
+      "memory_bandwidth_gbs": {
+        "value": 1200,
+        "unit": "GB/s",
+        "source_uri": "https://www.apple.com/mac-studio/specs/",
+        "locator": "section 'Chip'",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "via cpus.json apple-m5-ultra-30c-64g memory_bandwidth"
+      },
+      "gpu_allocatable_max_gb": {
+        "value": null,
+        "unit": "GB",
+        "source_uri": "https://developer.apple.com/documentation/metal/mtldevice/recommendedmaxworkingsetsize",
+        "checked_at": "2026-12-02",
+        "basis": "unknown",
+        "note": "runtime recommendation, not a published fixed cap"
+      },
+      "psu_w": {
+        "value": 480,
+        "unit": "W",
+        "source_uri": "https://support.apple.com/en-us/102027",
+        "checked_at": "2026-12-02",
+        "basis": "published",
+        "note": "internal supply, max continuous; max measured 385 W in Apple's tested 36-core/512 GB config (via onprem-hardware.json)"
+      }
+    },
+    "derived": {
+      "memory": {
+        "kind": "unified",
+        "capacity_gb": 96,
+        "peak_bandwidth_gbs": 1200,
+        "derivation": "vendor-stated 1200 GB/s"
+      },
+      "accelerator_memory": {
+        "dedicated_vram_gb": 0,
+        "per_gpu_vram_gb": [],
+        "unified_pool_gb": 96,
+        "gpu_allocatable_max_gb": null,
+        "host_ram_gb": 0,
+        "total_memory_gb": 96,
+        "derivation": "one 96 GB pool shared by CPU and GPU, counted once"
+      },
+      "power": {
+        "psu_w": 480,
+        "note": "vendor-integrated power path"
+      }
+    },
+    "validity": {
+      "status": "valid",
+      "reasons": [],
+      "unknowns": [
+        {
+          "name": "GPU-allocatable share of the unified pool (runtime/BIOS dependent; not published as a fixed cap)",
+          "blocks": false
+        },
+        {
+          "name": "memory size at this price is inferred (base listed M5 Ultra config '30-core CPU, 64-core GPU, 96GB, 1TB' per onprem-hardware.json [INFERENCE in that record]; cpus.json memory_max_capacity 96)",
+          "blocks": false
+        }
+      ],
+      "warnings": [],
+      "requirements": []
+    },
+    "price": {
+      "status": "complete",
+      "currency": "USD",
+      "total": 5499,
+      "known_subtotal": 5499,
+      "missing": [],
+      "lines": [
+        {
+          "item": "system",
+          "ref": "apple-mac-studio-m5ultra",
+          "qty": 1,
+          "unit_usd": 5499.0,
+          "price_type": "offer",
+          "source_uri": "https://www.apple.com/shop/buy-mac/mac-studio",
+          "checked_at": "2026-12-02",
+          "availability": null
+        }
+      ]
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.apple.com/shop/buy-mac/mac-studio",
+      "checked_at": "2026-12-02",
+      "verification_status": "unverified",
+      "notes": "cited by 1 system fact(s)"
+    },
+    {
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "cited by 1 system fact(s)"
+    },
+    {
+      "source_uri": "https://developer.apple.com/documentation/metal/mtldevice/recommendedmaxworkingsetsize",
+      "checked_at": "2026-12-02",
+      "verification_status": "unverified",
+      "notes": "cited by 1 system fact(s)"
+    },
+    {
+      "source_uri": "https://support.apple.com/en-us/102027",
+      "checked_at": "2026-12-02",
+      "verification_status": "unverified",
+      "notes": "cited by 1 system fact(s)"
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

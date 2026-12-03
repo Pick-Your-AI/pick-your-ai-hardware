@@ -18,7 +18,7 @@ import urllib.parse
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PROPOSED = ROOT / "catalog" / "proposed"
-KINDS = ("cpu", "motherboard", "system")
+KINDS = ("cpu", "motherboard", "system", "gpu", "psu", "memory_module", "chassis", "cooler", "storage", "offer", "build")
 MAX_FILE_BYTES = 256 * 1024  # large or raw material belongs in external storage, not git
 ALLOWED_SUFFIXES = {".json", ".md"}
 
@@ -31,6 +31,7 @@ BASES = {"published", "inferred", "unknown"}
 # contracts/v1 common.schema.json $defs
 ID_RE = re.compile(r"^[a-z][a-z0-9._:-]{2,119}$")
 VERIFICATION_STATUSES = {"verified", "user_supplied", "estimated", "unverified"}
+PRICE_TYPES = {"offer", "launch_msrp", "reference_1ku"}
 PROVENANCE_KEYS = {"source_uri", "checked_at", "verification_status", "notes"}
 
 errors: list[str] = []
@@ -215,6 +216,20 @@ def main() -> int:
         for ref in cpu_refs(doc["spec"]):
             if ref is not None and ref not in cpu_ids:
                 err(path, f"cpu_ref {ref!r} does not resolve to catalog/proposed/cpu/")
+
+    for rid, (kind, path, doc) in records.items():
+        if kind != "offer":
+            continue
+        target = doc["spec"].get("item_ref")
+        if target not in records or records[target][0] in ("offer", "build"):
+            err(path, f"item_ref {target!r} does not resolve to a component or system record")
+        price = doc["spec"].get("price")
+        if not isinstance(price, dict) or "basis" not in price:
+            err(path, "offer needs a price fact")
+        elif price.get("value") is not None and not (isinstance(price["value"], dict)
+                                                     and isinstance(price["value"].get("amount"), (int, float))
+                                                     and price["value"].get("price_type") in PRICE_TYPES):
+            err(path, f"price value must be {{amount, currency, price_type in {sorted(PRICE_TYPES)}, availability}}")
 
     counts = {k: sum(1 for v in records.values() if v[0] == k) for k in KINDS}
     if errors:

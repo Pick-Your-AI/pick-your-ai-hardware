@@ -1,0 +1,320 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "b08-epyc-moe-offload-2dpc",
+  "kind": "build",
+  "tier": "T2",
+  "name": "EPYC 9555, 24 x 64 GB at 2DPC (1.5 TB) + one RTX PRO 6000 Workstation for RAM-offloaded MoE",
+  "version": "2026-12-03",
+  "spec": {
+    "title": "EPYC 9555, 24 x 64 GB at 2DPC (1.5 TB) + one RTX PRO 6000 Workstation for RAM-offloaded MoE",
+    "covers": "RAM-offload MoE build (high-channel DDR5 + one GPU); 2DPC lowers MT/s",
+    "build_kind": "diy",
+    "settings": {
+      "class": "server",
+      "input_voltage_v": 115
+    },
+    "parts": {
+      "board": "gigabyte-mz33-ar1-rev3",
+      "cpu": {
+        "ref": "amd-epyc-9555",
+        "count": 1,
+        "support_match": "AMD EPYC 9005"
+      },
+      "memory": {
+        "module": "kingston-ksm64r52bd4-64md",
+        "modules": 24,
+        "rate_rows": [
+          {
+            "ref": "amd-epyc-9555",
+            "path": "memory_speed_by_population",
+            "row": 0
+          },
+          {
+            "ref": "gigabyte-mz33-ar1-rev3",
+            "path": "memory.speed_by_population",
+            "row": 4
+          }
+        ]
+      },
+      "gpus": [
+        {
+          "ref": "nvidia-rtx-pro-6000-blackwell-workstation",
+          "slot": "Slot_4"
+        }
+      ],
+      "m2": [
+        {
+          "slot": "M.2",
+          "ref": "samsung-990-pro-2tb"
+        }
+      ],
+      "psu": {
+        "ref": "corsair-hx1500i-2025",
+        "count": 1
+      },
+      "case": "fractal-define-7-xl",
+      "cooler": null
+    },
+    "requirements": [],
+    "notes": "Capacity over speed: 2DPC 2R runs at 4000 MT/s per the Gigabyte table; the same board at 1DPC runs 5200 MT/s (check.mjs fixture).",
+    "condition_bindings": {},
+    "derived": {
+      "memory": {
+        "module": "kingston-ksm64r52bd4-64md",
+        "modules": 24,
+        "capacity_gb": 1536,
+        "ranks_per_module": 2,
+        "type": "RDIMM",
+        "channels_wired": 12,
+        "channels_cpu": 12,
+        "channels_populated": 12,
+        "dimms_per_channel": 2,
+        "rate_mts": 4000,
+        "rate_limits": [
+          {
+            "by": "module rating",
+            "mt_s": 6400,
+            "ref": "kingston-ksm64r52bd4-64md"
+          },
+          {
+            "by": "CPU vendor table",
+            "mt_s": 6400,
+            "ref": "amd-epyc-9555 memory_speed_by_population[0]"
+          },
+          {
+            "by": "board table",
+            "mt_s": 4000,
+            "ref": "gigabyte-mz33-ar1-rev3 memory.speed_by_population[4]"
+          }
+        ],
+        "peak_bandwidth_gbs": 384,
+        "derivation": "24 x 64 GB 2R RDIMM over 12 of 12 wired channels (2DPC); rate = min(module rating 6400, CPU vendor table 6400, board table 4000) = 4000 MT/s; peak = 12 x 4000 MT/s x 8 B = 384 GB/s"
+      },
+      "pcie": {
+        "gpus": [
+          {
+            "gpu": "nvidia-rtx-pro-6000-blackwell-workstation",
+            "slot": "Slot_4",
+            "root": "CPU",
+            "mechanical": "x16",
+            "gen": 5,
+            "lanes": 16,
+            "cpu_direct": true,
+            "counts_as_cpu_x16": true,
+            "one_way_gbs": 63.02,
+            "conditions_applied": []
+          }
+        ],
+        "m2": [
+          {
+            "slot": "M.2",
+            "device": "samsung-990-pro-2tb",
+            "root": "CPU",
+            "lanes": 4,
+            "gen": 4
+          }
+        ],
+        "cpu_direct_gpu_lanes": 16,
+        "chipset_gpu_lanes": 0,
+        "cpu_lanes_used": 20,
+        "cpu_lanes_usable": 128,
+        "derivation": "GPU1 Slot_4: CPU Gen5 x16 = 63.02 GB/s one way"
+      },
+      "accelerator_memory": {
+        "dedicated_vram_gb": 96,
+        "per_gpu_vram_gb": [
+          96
+        ],
+        "unified_pool_gb": 0,
+        "host_ram_gb": 1536,
+        "total_memory_gb": 1632,
+        "derivation": "96 GB VRAM (separate pools, not one pool); host 1536 GB"
+      },
+      "mechanical": {
+        "gpus": [
+          {
+            "gpu": "nvidia-rtx-pro-6000-blackwell-workstation",
+            "slot": "Slot_4",
+            "position": 4,
+            "clearance_slots": 2,
+            "span": [
+              4,
+              5
+            ],
+            "conflicts": []
+          }
+        ],
+        "case_fit": {
+          "board": true,
+          "psu_length": true,
+          "gpu_length": true
+        }
+      },
+      "power": {
+        "gpu_w": 600,
+        "cpu_w": 360,
+        "platform_allowance_w": 150,
+        "demand_w": 1110,
+        "psu": "corsair-hx1500i-2025",
+        "psu_input_v": 115,
+        "psu_continuous_w": 1500,
+        "headroom_w": 390,
+        "headroom_pct": 26,
+        "gpu_vendor_min_system_psu_w": null,
+        "connectors": [
+          "GPU1: 1x 12V-2x6 (native, 600 W)",
+          "board: 1x 24-pin, 2x EPS 8-pin, 0x PCIe plug"
+        ],
+        "derivation": "600 W GPU + 1 x 360 W CPU TDP + 150 W platform (estimate) = 1110 W vs 1500 W continuous at 115 V"
+      }
+    },
+    "validity": {
+      "status": "conditional",
+      "reasons": [],
+      "unknowns": [
+        {
+          "name": "CPU cooler for SP5 not selected",
+          "blocks": true
+        },
+        {
+          "name": "Gigabyte MZ33-AR1 connector '1x 6-pin ATX 12V' has no PSU-side mapping",
+          "blocks": true
+        }
+      ],
+      "warnings": [],
+      "requirements": []
+    },
+    "price": {
+      "status": "partial",
+      "currency": "USD",
+      "total": null,
+      "known_subtotal": 97968.71,
+      "missing": [
+        "board: Gigabyte MZ33-AR1 (No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task).)",
+        "CPU cooler: not selected (part not selected)"
+      ],
+      "lines": [
+        {
+          "item": "board",
+          "ref": "gigabyte-mz33-ar1-rev3",
+          "qty": 1,
+          "unit_usd": null,
+          "price_type": null,
+          "source_uri": null,
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "CPU",
+          "ref": "amd-epyc-9555",
+          "qty": 1,
+          "unit_usd": 5699.99,
+          "price_type": "offer",
+          "source_uri": "https://www.centralcomputer.com/amd-epyc-9555-64c-128t-3-2ghz-processor-4-4ghz-boost-tray-256-mb-l3-cache-360w-tdp-100-000001142.html",
+          "checked_at": "2026-12-03",
+          "availability": "special order"
+        },
+        {
+          "item": "memory",
+          "ref": "kingston-ksm64r52bd4-64md",
+          "qty": 24,
+          "unit_usd": 3066.99,
+          "price_type": "offer",
+          "source_uri": "https://www.cdw.com/product/p/8229342",
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "GPU",
+          "ref": "nvidia-rtx-pro-6000-blackwell-workstation",
+          "qty": 1,
+          "unit_usd": 17135.99,
+          "price_type": "offer",
+          "source_uri": "https://www.cdw.com/product/p/8326705",
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "PSU",
+          "ref": "corsair-hx1500i-2025",
+          "qty": 1,
+          "unit_usd": 444.99,
+          "price_type": "offer",
+          "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020261-na/hx1500i-fully-modular-ultra-low-noise-platinum-atx-1500-watt-pc-power-supply-cp-9020261-na",
+          "checked_at": "2026-12-03",
+          "availability": "OutOfStock"
+        },
+        {
+          "item": "case",
+          "ref": "fractal-define-7-xl",
+          "qty": 1,
+          "unit_usd": 239.99,
+          "price_type": "offer",
+          "source_uri": "https://www.centralcomputer.com/fractal-design-fd-c-def7x-01-define-7-xl-solid-panel-black-e-atx-full-tower-case.html",
+          "checked_at": "2026-12-03",
+          "availability": "special order"
+        },
+        {
+          "item": "CPU cooler",
+          "ref": null,
+          "qty": 1,
+          "unit_usd": null,
+          "price_type": null,
+          "source_uri": null,
+          "checked_at": null,
+          "availability": null
+        },
+        {
+          "item": "storage",
+          "ref": "samsung-990-pro-2tb",
+          "qty": 1,
+          "unit_usd": 839.99,
+          "price_type": "offer",
+          "source_uri": "https://www.cdw.com/product/p/7194161",
+          "checked_at": "2026-12-03",
+          "availability": null
+        }
+      ]
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.centralcomputer.com/amd-epyc-9555-64c-128t-3-2ghz-processor-4-4ghz-boost-tray-256-mb-l3-cache-360w-tdp-100-000001142.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a CPU line"
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/8229342",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a memory line"
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/8326705",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a GPU line"
+    },
+    {
+      "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020261-na/hx1500i-fully-modular-ultra-low-noise-platinum-atx-1500-watt-pc-power-supply-cp-9020261-na",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a PSU line"
+    },
+    {
+      "source_uri": "https://www.centralcomputer.com/fractal-design-fd-c-def7x-01-define-7-xl-solid-panel-black-e-atx-full-tower-case.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a case line"
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/7194161",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a storage line"
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

@@ -1,0 +1,426 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "b14-trx50-4x5090-invalid",
+  "kind": "build",
+  "tier": "T2",
+  "name": "Threadripper 9970X on TRX50, four RTX 5090 FE (the common mistake)",
+  "version": "2026-12-03",
+  "spec": {
+    "title": "Threadripper 9970X on TRX50, four RTX 5090 FE (the common mistake)",
+    "covers": "insufficient PSU wattage and GPUs too thick for slot spacing",
+    "build_kind": "diy",
+    "settings": {
+      "class": "workstation",
+      "input_voltage_v": 230
+    },
+    "parts": {
+      "board": "asus-pro-ws-trx50-sage-wifi-a",
+      "cpu": {
+        "ref": "amd-ryzen-threadripper-9970x",
+        "count": 1,
+        "support_match": "Ryzen Threadripper 9000"
+      },
+      "memory": {
+        "module": "kingston-ksm64r52bd4-64md",
+        "modules": 4,
+        "rate_rows": [
+          {
+            "ref": "amd-ryzen-threadripper-9970x",
+            "path": "memory_speed_by_population",
+            "row": 0
+          }
+        ]
+      },
+      "gpus": [
+        {
+          "ref": "nvidia-rtx-5090-fe",
+          "slot": "PCIEX16(G5)_1"
+        },
+        {
+          "ref": "nvidia-rtx-5090-fe",
+          "slot": "PCIEX16(G5)_2"
+        },
+        {
+          "ref": "nvidia-rtx-5090-fe",
+          "slot": "PCIEX16(G5)_3"
+        },
+        {
+          "ref": "nvidia-rtx-5090-fe",
+          "slot": "PCIEX16(G4)_1"
+        }
+      ],
+      "m2": [
+        {
+          "slot": "M.2_1",
+          "ref": "samsung-990-pro-2tb"
+        }
+      ],
+      "psu": {
+        "ref": "seasonic-prime-px-2200",
+        "count": 1
+      },
+      "case": "fractal-define-7-xl",
+      "cooler": "noctua-nh-u14s-tr5-sp6"
+    },
+    "requirements": [
+      "200-240 V circuit (PX-2200 is rated for 200-240 V input only)"
+    ],
+    "notes": "Same platform as b04 with 5090 FEs: the FE needs 3 free slots of clearance but the slots are 2 positions apart, and 4 x 575 W + CPU exceeds the 2200 W PSU.",
+    "condition_bindings": {},
+    "derived": {
+      "memory": {
+        "module": "kingston-ksm64r52bd4-64md",
+        "modules": 4,
+        "capacity_gb": 256,
+        "ranks_per_module": 2,
+        "type": "RDIMM",
+        "channels_wired": 4,
+        "channels_cpu": 4,
+        "channels_populated": 4,
+        "dimms_per_channel": 1,
+        "rate_mts": 6400,
+        "rate_limits": [
+          {
+            "by": "module rating",
+            "mt_s": 6400,
+            "ref": "kingston-ksm64r52bd4-64md"
+          },
+          {
+            "by": "CPU vendor table",
+            "mt_s": 6400,
+            "ref": "amd-ryzen-threadripper-9970x memory_speed_by_population[0]"
+          }
+        ],
+        "peak_bandwidth_gbs": 204.8,
+        "derivation": "4 x 64 GB 2R RDIMM over 4 of 4 wired channels (1DPC); rate = min(module rating 6400, CPU vendor table 6400) = 6400 MT/s; peak = 4 x 6400 MT/s x 8 B = 204.8 GB/s"
+      },
+      "pcie": {
+        "gpus": [
+          {
+            "gpu": "nvidia-rtx-5090-fe",
+            "slot": "PCIEX16(G5)_1",
+            "root": "CPU",
+            "mechanical": "x16",
+            "gen": 5,
+            "lanes": 16,
+            "cpu_direct": true,
+            "counts_as_cpu_x16": true,
+            "one_way_gbs": 63.02,
+            "conditions_applied": []
+          },
+          {
+            "gpu": "nvidia-rtx-5090-fe",
+            "slot": "PCIEX16(G5)_2",
+            "root": "CPU",
+            "mechanical": "x16",
+            "gen": 5,
+            "lanes": 16,
+            "cpu_direct": true,
+            "counts_as_cpu_x16": true,
+            "one_way_gbs": 63.02,
+            "conditions_applied": []
+          },
+          {
+            "gpu": "nvidia-rtx-5090-fe",
+            "slot": "PCIEX16(G5)_3",
+            "root": "CPU",
+            "mechanical": "x16",
+            "gen": 5,
+            "lanes": 16,
+            "cpu_direct": true,
+            "counts_as_cpu_x16": true,
+            "one_way_gbs": 63.02,
+            "conditions_applied": []
+          },
+          {
+            "gpu": "nvidia-rtx-5090-fe",
+            "slot": "PCIEX16(G4)_1",
+            "root": "CPU",
+            "mechanical": "x16",
+            "gen": 4,
+            "lanes": 16,
+            "cpu_direct": true,
+            "counts_as_cpu_x16": true,
+            "one_way_gbs": 31.51,
+            "conditions_applied": []
+          }
+        ],
+        "m2": [
+          {
+            "slot": "M.2_1",
+            "device": "samsung-990-pro-2tb",
+            "root": "CPU",
+            "lanes": 4,
+            "gen": 5
+          }
+        ],
+        "cpu_direct_gpu_lanes": 64,
+        "chipset_gpu_lanes": 0,
+        "cpu_lanes_used": 68,
+        "cpu_lanes_usable": 88,
+        "derivation": "GPU1 PCIEX16(G5)_1: CPU Gen5 x16 = 63.02 GB/s one way; GPU2 PCIEX16(G5)_2: CPU Gen5 x16 = 63.02 GB/s one way; GPU3 PCIEX16(G5)_3: CPU Gen5 x16 = 63.02 GB/s one way; GPU4 PCIEX16(G4)_1: CPU Gen4 x16 = 31.51 GB/s one way"
+      },
+      "accelerator_memory": {
+        "dedicated_vram_gb": 128,
+        "per_gpu_vram_gb": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "unified_pool_gb": 0,
+        "host_ram_gb": 256,
+        "total_memory_gb": 384,
+        "derivation": "32 + 32 + 32 + 32 GB VRAM (separate pools, not one pool); host 256 GB"
+      },
+      "mechanical": {
+        "gpus": [
+          {
+            "gpu": "nvidia-rtx-5090-fe",
+            "slot": "PCIEX16(G5)_1",
+            "position": 1,
+            "clearance_slots": 3,
+            "span": [
+              1,
+              3
+            ],
+            "conflicts": [
+              "PCIEX16(G5)_2"
+            ]
+          },
+          {
+            "gpu": "nvidia-rtx-5090-fe",
+            "slot": "PCIEX16(G5)_2",
+            "position": 3,
+            "clearance_slots": 3,
+            "span": [
+              3,
+              5
+            ],
+            "conflicts": [
+              "PCIEX16(G5)_3"
+            ]
+          },
+          {
+            "gpu": "nvidia-rtx-5090-fe",
+            "slot": "PCIEX16(G5)_3",
+            "position": 5,
+            "clearance_slots": 3,
+            "span": [
+              5,
+              7
+            ],
+            "conflicts": [
+              "PCIEX16(G4)_1"
+            ]
+          },
+          {
+            "gpu": "nvidia-rtx-5090-fe",
+            "slot": "PCIEX16(G4)_1",
+            "position": 7,
+            "clearance_slots": 3,
+            "span": [
+              7,
+              9
+            ],
+            "conflicts": []
+          }
+        ],
+        "case_fit": {
+          "board": true,
+          "psu_length": true,
+          "gpu_length": true,
+          "cooler": true
+        }
+      },
+      "power": {
+        "gpu_w": 2300,
+        "cpu_w": 350,
+        "platform_allowance_w": 150,
+        "demand_w": 2800,
+        "psu": "seasonic-prime-px-2200",
+        "psu_input_v": 230,
+        "psu_continuous_w": 2200,
+        "headroom_w": -600,
+        "headroom_pct": -27.27,
+        "gpu_vendor_min_system_psu_w": null,
+        "connectors": [
+          "GPU1: 1x 12V-2x6 (native)",
+          "GPU2: 1x 12V-2x6 (native)",
+          "GPU3: 1x 12V-2x6 (from_2x8)",
+          "GPU4: 1x 12V-2x6 (from_2x8)",
+          "board: 1x 24-pin, 2x EPS 8-pin, 4x PCIe plug"
+        ],
+        "derivation": "575 + 575 + 575 + 575 W GPU + 1 x 350 W CPU TDP + 150 W platform (estimate) = 2800 W vs 2200 W continuous at 230 V"
+      }
+    },
+    "validity": {
+      "status": "invalid",
+      "reasons": [
+        "GPU 1 in PCIEX16(G5)_1 needs 3 slots of clearance (positions 1-3) but PCIEX16(G5)_2 is occupied inside that span",
+        "GPU 2 in PCIEX16(G5)_2 needs 3 slots of clearance (positions 3-5) but PCIEX16(G5)_3 is occupied inside that span",
+        "GPU 3 in PCIEX16(G5)_3 needs 3 slots of clearance (positions 5-7) but PCIEX16(G4)_1 is occupied inside that span",
+        "power demand 2800 W (GPU 2300 + CPU 350 + platform 150) exceeds PSU continuous 2200 W at 230 V"
+      ],
+      "unknowns": [
+        {
+          "name": "board-validated memory rate for Kingston Server Premier KSM64R52BD4-64MD on ASUS Pro WS TRX50-SAGE WIFI A (board publishes no non-OC rate table; QVL not checked; CPU vendor rate used)",
+          "blocks": false
+        },
+        {
+          "name": "Seasonic PRIME PX-2200 (ATX 3.1) 12V-2x6 cable power class not published (GPU 1 needs 600 W; GPU 2 needs 600 W; GPU 3 needs 600 W; GPU 4 needs 600 W)",
+          "blocks": true
+        },
+        {
+          "name": "ASUS Pro WS TRX50-SAGE WIFI A connector '1x 4-pin to 24-pin main' has no PSU-side mapping",
+          "blocks": true
+        }
+      ],
+      "warnings": [],
+      "requirements": [
+        "200-240 V circuit (PX-2200 is rated for 200-240 V input only)"
+      ]
+    },
+    "price": {
+      "status": "complete_reference",
+      "currency": "USD",
+      "total": 25583.9,
+      "known_subtotal": 25583.9,
+      "missing": [],
+      "lines": [
+        {
+          "item": "board",
+          "ref": "asus-pro-ws-trx50-sage-wifi-a",
+          "qty": 1,
+          "unit_usd": 1049.99,
+          "price_type": "offer",
+          "source_uri": "https://eshop.asus.com/us/90mb1le0-mvaay0-pro-ws-trx50-sage-wifi-a.html",
+          "checked_at": "2026-12-03",
+          "availability": "InStock"
+        },
+        {
+          "item": "CPU",
+          "ref": "amd-ryzen-threadripper-9970x",
+          "qty": 1,
+          "unit_usd": 2399.99,
+          "price_type": "offer",
+          "source_uri": "https://www.centralcomputer.com/amd-ryzen-threadripper-9970x-processor-32-cores-64-threads-4ghz-base-5-4ghz-max-boost-str5-socket-160mb-cache-350w.html",
+          "checked_at": "2026-12-03",
+          "availability": "special order"
+        },
+        {
+          "item": "memory",
+          "ref": "kingston-ksm64r52bd4-64md",
+          "qty": 4,
+          "unit_usd": 3066.99,
+          "price_type": "offer",
+          "source_uri": "https://www.cdw.com/product/p/8229342",
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "GPU",
+          "ref": "nvidia-rtx-5090-fe",
+          "qty": 4,
+          "unit_usd": 1999.0,
+          "price_type": "launch_msrp",
+          "source_uri": "https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics",
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "PSU",
+          "ref": "seasonic-prime-px-2200",
+          "qty": 1,
+          "unit_usd": 649.99,
+          "price_type": "offer",
+          "source_uri": "https://www.centralcomputer.com/seasonic-prime-px-2200-atx-3-2200w-power-supply-80-plus-platinum-atx-3-1-pci-e-5-0-black.html",
+          "checked_at": "2026-12-03",
+          "availability": "special order"
+        },
+        {
+          "item": "case",
+          "ref": "fractal-define-7-xl",
+          "qty": 1,
+          "unit_usd": 239.99,
+          "price_type": "offer",
+          "source_uri": "https://www.centralcomputer.com/fractal-design-fd-c-def7x-01-define-7-xl-solid-panel-black-e-atx-full-tower-case.html",
+          "checked_at": "2026-12-03",
+          "availability": "special order"
+        },
+        {
+          "item": "CPU cooler",
+          "ref": "noctua-nh-u14s-tr5-sp6",
+          "qty": 1,
+          "unit_usd": 139.99,
+          "price_type": "offer",
+          "source_uri": "https://www.centralcomputer.com/noctua-nh-u14s-tr5-sp6-premium-quality-quiet-140mm-cpu-cooler-for-amd-threadripper-strx5-swrx9-and-epyc-8004-sp6.html",
+          "checked_at": "2026-12-03",
+          "availability": "special order"
+        },
+        {
+          "item": "storage",
+          "ref": "samsung-990-pro-2tb",
+          "qty": 1,
+          "unit_usd": 839.99,
+          "price_type": "offer",
+          "source_uri": "https://www.cdw.com/product/p/7194161",
+          "checked_at": "2026-12-03",
+          "availability": null
+        }
+      ]
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://eshop.asus.com/us/90mb1le0-mvaay0-pro-ws-trx50-sage-wifi-a.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a board line"
+    },
+    {
+      "source_uri": "https://www.centralcomputer.com/amd-ryzen-threadripper-9970x-processor-32-cores-64-threads-4ghz-base-5-4ghz-max-boost-str5-socket-160mb-cache-350w.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a CPU line"
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/8229342",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a memory line"
+    },
+    {
+      "source_uri": "https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a GPU line"
+    },
+    {
+      "source_uri": "https://www.centralcomputer.com/seasonic-prime-px-2200-atx-3-2200w-power-supply-80-plus-platinum-atx-3-1-pci-e-5-0-black.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a PSU line"
+    },
+    {
+      "source_uri": "https://www.centralcomputer.com/fractal-design-fd-c-def7x-01-define-7-xl-solid-panel-black-e-atx-full-tower-case.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a case line"
+    },
+    {
+      "source_uri": "https://www.centralcomputer.com/noctua-nh-u14s-tr5-sp6-premium-quality-quiet-140mm-cpu-cooler-for-amd-threadripper-strx5-swrx9-and-epyc-8004-sp6.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a CPU cooler line"
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/7194161",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a storage line"
+    }
+  ],
+  "updated_at": "2026-12-03"
+}
