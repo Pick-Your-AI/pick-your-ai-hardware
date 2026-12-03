@@ -1,0 +1,89 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "puget-ai-dev-multi-gpu-9975wx-2x-rtxpro6000maxq",
+  "kind": "system",
+  "tier": "T2",
+  "name": "Puget Systems Multi GPU Workstation (AI development, full tower)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Puget Systems",
+    "model": "Multi GPU Workstation (AI development, full tower)",
+    "revision": null,
+    "class": "workstation",
+    "configuration": {
+      "cpu": {
+        "value": "AMD Threadripper PRO 9975WX",
+        "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "cpu_ref": "amd-ryzen-threadripper-pro-9975wx",
+      "gpu_count": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "gpu_model": {
+        "value": "NVIDIA RTX PRO 6000 Blackwell Max-Q",
+        "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "memory": {
+        "value": "8x 32GB DDR5 RDIMM (256GB total)",
+        "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "storage": {
+        "value": null,
+        "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "not stated on the vendor page"
+      },
+      "psu": {
+        "value": null,
+        "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "not stated on the vendor page"
+      }
+    },
+    "price": {
+      "value": {
+        "amount": 53043.8,
+        "currency": "USD",
+        "date": "2026-12-03",
+        "promo": false,
+        "promo_detail": null,
+        "compare_at": null
+      },
+      "unit": "USD",
+      "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Price as Configured"
+    },
+    "included": {
+      "value": null,
+      "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not stated on the vendor page"
+    },
+    "notes": "Puget 'Price as Configured' from the AI Development Workstations listing; storage/PSU/chassis of the default build are in a JS configurator not readable as text; 'Starting At' $14,826.55; listing: 'Multiple NVIDIA GPUs at full PCIe x16 each'"
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 8 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

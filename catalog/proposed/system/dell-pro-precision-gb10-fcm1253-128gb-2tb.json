@@ -1,0 +1,91 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "dell-pro-precision-gb10-fcm1253-128gb-2tb",
+  "kind": "system",
+  "tier": "T2",
+  "name": "Dell Pro Precision with GB10 (FCM1253), default config",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Dell",
+    "model": "Pro Precision with GB10 (FCM1253), default config",
+    "revision": null,
+    "class": "small-ai-pc",
+    "configuration": {
+      "cpu": {
+        "value": "NVIDIA GB10 Grace Blackwell Superchip with ConnectX-7 SuperNIC",
+        "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellpromaxwithgb10fcm1253",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "default ('Selected') options from page"
+      },
+      "cpu_ref": null,
+      "gpu_count": {
+        "value": 1,
+        "unit": "count",
+        "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellpromaxwithgb10fcm1253",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "default ('Selected') options from page"
+      },
+      "gpu_model": {
+        "value": "integrated Blackwell GPU in GB10",
+        "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellpromaxwithgb10fcm1253",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "default ('Selected') options from page"
+      },
+      "memory": {
+        "value": "128 GB LPDDR5x, up to 8533 MT/s (onboard)",
+        "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellpromaxwithgb10fcm1253",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "default ('Selected') options from page"
+      },
+      "storage": {
+        "value": "2TB M.2 2230 SSD Gen4x4 QLC",
+        "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellpromaxwithgb10fcm1253",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "default ('Selected') options from page"
+      },
+      "psu": {
+        "value": "280W USB-C AC Adapter",
+        "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellpromaxwithgb10fcm1253",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "default ('Selected') options from page"
+      }
+    },
+    "price": {
+      "value": {
+        "amount": 7901.0,
+        "currency": "USD",
+        "date": "2026-12-03",
+        "promo": true,
+        "promo_detail": "page banner 'Cyber Week: Save Up to $1000' (no discount shown on this config)",
+        "compare_at": null
+      },
+      "unit": "USD",
+      "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellpromaxwithgb10fcm1253",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "included": {
+      "value": "NVIDIA DGX OS 7; WiFi 7 & BT 5.4; Basic Hardware Service with Onsite Support After Remote Diagnosis",
+      "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellpromaxwithgb10fcm1253",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "notes": "URL formerly labelled 'Dell Pro Max with GB10'; page title now 'Dell Pro Precision'. Option list also offers a 64GB LPDDR5x config at –$2,150.00 relative to default"
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellpromaxwithgb10fcm1253",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 8 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

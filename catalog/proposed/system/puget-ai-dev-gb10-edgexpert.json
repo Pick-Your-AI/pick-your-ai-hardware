@@ -1,0 +1,89 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "puget-ai-dev-gb10-edgexpert",
+  "kind": "system",
+  "tier": "T2",
+  "name": "Puget Systems GB10 EdgeXpert (AI development)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Puget Systems",
+    "model": "GB10 EdgeXpert (AI development)",
+    "revision": null,
+    "class": "small-ai-pc",
+    "configuration": {
+      "cpu": {
+        "value": "NVIDIA Grace 20-core Arm",
+        "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "cpu_ref": null,
+      "gpu_count": {
+        "value": 1,
+        "unit": "count",
+        "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "gpu_model": {
+        "value": "NVIDIA Blackwell architecture (GB10)",
+        "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "memory": {
+        "value": "128GB LPDDR5x unified memory",
+        "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "storage": {
+        "value": null,
+        "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "not stated on the vendor page"
+      },
+      "psu": {
+        "value": null,
+        "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "not stated on the vendor page"
+      }
+    },
+    "price": {
+      "value": {
+        "amount": 9711.8,
+        "currency": "USD",
+        "date": "2026-12-03",
+        "promo": false,
+        "promo_detail": null,
+        "compare_at": null
+      },
+      "unit": "USD",
+      "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Price as Configured"
+    },
+    "included": {
+      "value": null,
+      "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not stated on the vendor page"
+    },
+    "notes": "Puget 'Price as Configured' from the AI Development Workstations listing; storage/PSU/chassis of the default build are in a JS configurator not readable as text; 'Starting At' $9,415.05"
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 8 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}
