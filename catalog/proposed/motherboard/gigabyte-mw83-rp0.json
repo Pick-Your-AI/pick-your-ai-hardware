@@ -1,0 +1,472 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "gigabyte-mw83-rp0",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "Gigabyte MW83-RP0",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Gigabyte",
+    "model": "MW83-RP0",
+    "revision": null,
+    "segment": "workstation",
+    "platform": {
+      "value": "Intel Xeon W LGA4677 / W790",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+      "locator": "PDF p.10, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "LGA4677 (Socket E)",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+      "locator": "PDF p.10, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+      "locator": "PDF p.10, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "Intel W790",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+      "locator": "PDF p.10, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "Xeon W-3500",
+        "Xeon W-2500",
+        "Xeon W-3400",
+        "Xeon W-2400"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+      "locator": "PDF p.10, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "W-2500/2400 carriers not included; select W-3500/3400 to enable all functions."
+    },
+    "cpu_tdp_max": {
+      "value": 385,
+      "unit": "W",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+      "locator": "PDF p.10, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "CEB",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+      "locator": "PDF p.10, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 304.8,
+        "d": 266.7
+      },
+      "unit": "mm",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+      "locator": "PDF p.10, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 RDIMM / 3DS RDIMM",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+        "locator": "PDF p.10, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 8,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+        "locator": "PDF p.10, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 8,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+        "locator": "PDF p.10, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Only 4 DIMM slots usable with W-2500/2400."
+      },
+      "dimms_per_channel": {
+        "value": 1,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+        "locator": "PDF p.10, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "8 slots, 8 channels; populate DIMM_P0_x0 first."
+      },
+      "max_capacity": {
+        "value": "RDIMM up to 64GB, 3DS RDIMM up to 256GB per DIMM",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+        "locator": "PDF p.10, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "Xeon W-3500/3400/2500/2400",
+            "dpc": 1,
+            "module": "RDIMM/3DS",
+            "ranks": "any",
+            "mt_s": 4800,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+        "locator": "PDF p.10, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "mrdimm": {
+        "value": null,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+        "locator": "PDF p.10, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not listed."
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+        "locator": "PDF p.10, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "RDIMM-only."
+      },
+      "population_rules": {
+        "value": "Begin with the first socket of each channel (DIMM_P0_A0, B0, C0, D0 ...); W-2500/2400: only 4 slots supported",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+        "locator": "PDF p.10, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not described."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "Slot_7",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 7,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+        "locator": "PDF p.11",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position = slot number [inferred]."
+      },
+      {
+        "value": {
+          "id": "Slot_6",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 6,
+          "conditional": [
+            {
+              "when": "Xeon W-2500/2400",
+              "width": 0
+            }
+          ],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+        "locator": "PDF p.11",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position = slot number [inferred]."
+      },
+      {
+        "value": {
+          "id": "Slot_5",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 5,
+          "conditional": [
+            {
+              "when": "Xeon W-2500/2400",
+              "width": 0
+            }
+          ],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+        "locator": "PDF p.11",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position = slot number [inferred]."
+      },
+      {
+        "value": {
+          "id": "Slot_4",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 4,
+          "conditional": [
+            {
+              "when": "Xeon W-2500/2400",
+              "width": 0
+            }
+          ],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+        "locator": "PDF p.11",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position = slot number [inferred]."
+      },
+      {
+        "value": {
+          "id": "Slot_3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 3,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+        "locator": "PDF p.11",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position = slot number [inferred]."
+      },
+      {
+        "value": {
+          "id": "Slot_2",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 2,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+        "locator": "PDF p.11",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position = slot number [inferred]."
+      },
+      {
+        "value": {
+          "id": "Slot_1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 1,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+        "locator": "PDF p.11",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position = slot number [inferred]."
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2 #1",
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "chipset",
+          "cpu_socket": null,
+          "size": "2280",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+        "locator": "PDF p.11",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2 #2",
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "chipset",
+          "cpu_socket": null,
+          "size": "2280",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+        "locator": "PDF p.11",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "SlimSAS (SATA)",
+          "connector": "SlimSAS",
+          "count": 2,
+          "lanes_each": null,
+          "gen": null,
+          "root": "chipset",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": "8x SATA from PCH"
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+        "locator": "PDF p.10, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": {
+        "W-3500/3400": "7 slots x16 (Slot_3 and Slot_1 Gen4)",
+        "W-2500/2400": "Slot_4/5/6 not supported"
+      },
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+      "locator": "PDF p.11",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not transcribed."
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+      "locator": "PDF p.11",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated. 7 x16 slots at consecutive positions → 4 double-width physically (Slot_7/5/3/1, two of them Gen4) [inference]."
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "gpu_slot_gap_positions": {
+          "Slot_7->Slot_5": 2,
+          "Slot_5->Slot_3": 2,
+          "Slot_3->Slot_1": 2
+        }
+      },
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+      "locator": "PDF p.11",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "Assumes slot number = position on 7-slot CEB."
+    },
+    "networking": {
+      "value": [
+        "2x 10GbE Intel X710-AT2 (NCSI)",
+        "1x 1GbE management LAN"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+      "locator": "PDF p.10, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "ASPEED AST2600",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+      "locator": "PDF p.10, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": [
+        "1x 24-pin ATX",
+        "2x 8-pin ATX 12V"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+      "locator": "PDF p.11",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+      "https://www.gigabyte.com/Enterprise/Workstation-Motherboard/MW83-RP0"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_MW83-RP0_e_v10.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 35 fact(s)."
+    },
+    {
+      "source_uri": "https://www.gigabyte.com/Enterprise/Workstation-Motherboard/MW83-RP0",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Listed as a record source on 2026-12-03; no single fact cites it."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

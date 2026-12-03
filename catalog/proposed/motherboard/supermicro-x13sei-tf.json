@@ -1,0 +1,379 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "supermicro-x13sei-tf",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "Supermicro X13SEI-TF",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Supermicro",
+    "model": "X13SEI-TF",
+    "revision": null,
+    "segment": "server",
+    "platform": {
+      "value": "Intel Xeon Scalable 4th/5th Gen LGA4677 single-socket",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "LGA4677 (Socket E)",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "Intel C741",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "5th Gen Xeon Scalable (BIOS 2.1+)",
+        "4th Gen Xeon Scalable"
+      ],
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_tdp_max": {
+      "value": 350,
+      "unit": "W",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "E-ATX",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 312.4,
+        "d": 256.5
+      },
+      "unit": "mm",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "12.3 x 10.1 in."
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 ECC RDIMM / 3DS RDIMM",
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 8,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 8,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "8 slots on 8-channel Xeon SP; 1DPC."
+      },
+      "dimms_per_channel": {
+        "value": 1,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+        "checked_at": "2026-12-03",
+        "basis": "inferred"
+      },
+      "max_capacity": {
+        "value": "2TB (3DS RDIMM)",
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "5th Gen Xeon SP",
+            "dpc": 1,
+            "module": "RDIMM/3DS",
+            "ranks": "any",
+            "mt_s": 5600,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "4th Gen Xeon SP",
+            "dpc": 1,
+            "module": "RDIMM/3DS",
+            "ranks": "any",
+            "mt_s": 4800,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Spec: up to 5600 MT/s (1DPC); 4th Gen 4800 per Intel CPU limit [CPU-level, not restated by board]; 24/48/96GB 24Gb-die DIMMs only on XCC CPUs."
+      },
+      "mrdimm": {
+        "value": null,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not listed."
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "population_rules": {
+        "value": null,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Manual not retrieved."
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not retrieved."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "x16 slot #1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Spec: 2x PCIe 5.0 x16; CPU root inferred (Gen5 only from CPU on this platform)."
+      },
+      {
+        "value": {
+          "id": "x16 slot #2",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Spec: 2x PCIe 5.0 x16; CPU root inferred (Gen5 only from CPU on this platform)."
+      },
+      {
+        "value": {
+          "id": "x8 slot #1",
+          "mechanical": "x8",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Spec: 3x PCIe 5.0 x8; root inferred."
+      },
+      {
+        "value": {
+          "id": "x8 slot #2",
+          "mechanical": "x8",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Spec: 3x PCIe 5.0 x8; root inferred."
+      },
+      {
+        "value": {
+          "id": "x8 slot #3",
+          "mechanical": "x8",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Spec: 3x PCIe 5.0 x8; root inferred."
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2 #1",
+          "electrical_lanes": null,
+          "gen": 5,
+          "root": null,
+          "cpu_socket": null,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "'M.2 Interface: 2 PCIe 5.0'; lanes x4 assumed? not stated."
+      },
+      {
+        "value": {
+          "id": "M.2 #2",
+          "electrical_lanes": null,
+          "gen": 5,
+          "root": null,
+          "cpu_socket": null,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "'M.2 Interface: 2 PCIe 5.0'; lanes x4 assumed? not stated."
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "MCIO",
+          "connector": "MCIO x8",
+          "count": 2,
+          "lanes_each": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Root inferred."
+      }
+    ],
+    "lane_sharing": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated."
+    },
+    "bifurcation": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not retrieved."
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated."
+    },
+    "slot_spacing": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not retrieved."
+    },
+    "networking": {
+      "value": [
+        "2x 10GbE Intel X550",
+        "1x dedicated IPMI LAN"
+      ],
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "ASPEED AST2600",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not retrieved."
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://www.supermicro.com/en/products/motherboard/x13sei-tf"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x13sei-tf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 33 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

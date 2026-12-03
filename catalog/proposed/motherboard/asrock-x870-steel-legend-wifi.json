@@ -1,0 +1,350 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asrock-x870-steel-legend-wifi",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "ASRock X870 Steel Legend WiFi",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASRock",
+    "model": "X870 Steel Legend WiFi",
+    "revision": "unspecified",
+    "segment": "consumer-desktop",
+    "manual": {
+      "value": "ASRock X870 Steel Legend WiFi User Manual (English)",
+      "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor user manual used as primary source"
+    },
+    "socket": {
+      "value": "AM5",
+      "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "unit": "count",
+      "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "AMD X870",
+      "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": "AMD Ryzen 9000/8000/7000 series desktop (Socket AM5)",
+      "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "ATX",
+      "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 244
+      },
+      "unit": "mm",
+      "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "ATX form factor per manual; 305 x 244 mm is the ATX standard size, vendor dimension page not read"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 UDIMM",
+        "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 4,
+        "unit": "count",
+        "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "DIMM slots / channels as stated in the manual"
+      },
+      "max_capacity": {
+        "value": 256,
+        "unit": "GB",
+        "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 8000,
+            "oc": true,
+            "cpu": "Ryzen 9000/8000/7000"
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "ASRock states only the maximum overclocked rate; no DIMM-count/rank table in this manual"
+      },
+      "ecc": {
+        "value": "ECC and non-ECC unbuffered DDR5 listed",
+        "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "manual: 'Supports DDR5 ECC/non-ECC, un-buffered memory'; end-to-end ECC also needs CPU/BIOS support (not verified)"
+      },
+      "population_rules": {
+        "value": "Recommended Memory Configuration table for 1/2/4 DIMMs (graphic, slots A1/A2/B1/B2); dual channel needs identical pairs; dual channel cannot be activated with one or three modules",
+        "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+        "locator": "p.27",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIE1",
+          "mechanical": 16,
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "Ryzen 8000 (Phoenix 1)",
+              "lanes": 8,
+              "gen": 4
+            },
+            {
+              "when": "Ryzen 8000 (Phoenix 2)",
+              "lanes": 4,
+              "gen": 4
+            }
+          ],
+          "atx_position": 2,
+          "layout_offset_from_bottom_edge_mm": null
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "positions estimated visually from raster-like layout; lower confidence atx_position measured from manual layout drawing (https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf p.11); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIE2",
+          "mechanical": 16,
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "chipset",
+          "root_port": null,
+          "shares_with": [
+            "M2_3"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "M2_3 occupied",
+              "lanes": 0,
+              "state": "disabled"
+            }
+          ],
+          "atx_position": 5,
+          "layout_offset_from_bottom_edge_mm": null
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf p.11); inferred"
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M2_1",
+          "gen": 5,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_2",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2230/2260/2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_3",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2260/2280",
+          "shares_with": [
+            "PCIE2"
+          ],
+          "notes": "PCIE2 disabled when occupied"
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": [
+        "Two cards: PCIE1 Gen5 x16 + PCIE2 Gen4 x4 (chipset)",
+        "M2_3 occupied: PCIE2 disabled"
+      ],
+      "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+      "locator": "p.34",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "bifurcation table not found in the manual; see vendor BIOS/FAQ"
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "positions": {
+          "PCIE1": 2,
+          "PCIE2": 5
+        },
+        "gpu_slot_gap_positions": {
+          "PCIE1->PCIE2": 3
+        },
+        "gap_mm": {
+          "PCIE1->PCIE2": 61.0
+        }
+      },
+      "unit": "mm",
+      "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+      "locator": "p.11",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "slot positions counted on the manual's to-scale layout drawing; ATX pitch 0.8 in = 20.32 mm; a card of N slots fits above the next slot if gap >= N"
+    },
+    "max_gpus_double_width": {
+      "value": 2,
+      "unit": "count",
+      "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+      "locator": "p.11",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "x16-mechanical slots with >=2-position spacing: PCIE1@pos2(CPU x16 max), PCIE2@pos5(chipset x4 max); 1 of them CPU-attached; a dual-slot card in position 7 needs an 8-slot case; electrical width per slot_conditional table"
+    },
+    "networking": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not transcribed"
+    },
+    "bmc": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "no BMC listed in the specifications summary"
+    },
+    "power_connectors": {
+      "value": {
+        "atx_24pin": 1,
+        "eps_8pin": 2,
+        "eps_4pin": 0,
+        "pcie_aux": 0
+      },
+      "unit": "count",
+      "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+      "locator": "p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "2 x 8-pin 12V (Hi-Density)"
+    },
+    "price": {
+      "value": null,
+      "unit": "USD",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "ASRock has no direct store; no MSRP found"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://download.asrock.com/Manual/X870%20Steel%20Legend%20WiFi.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 25 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

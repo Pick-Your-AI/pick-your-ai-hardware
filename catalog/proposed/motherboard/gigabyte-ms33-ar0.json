@@ -1,0 +1,535 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "gigabyte-ms33-ar0",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "Gigabyte MS33-AR0",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Gigabyte",
+    "model": "MS33-AR0",
+    "revision": null,
+    "segment": "server",
+    "platform": {
+      "value": "Intel Xeon Scalable 4th/5th Gen + Xeon Max LGA4677 single-socket",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "LGA4677 (Socket E)",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "Intel C741",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "5th Gen Xeon Scalable",
+        "4th Gen Xeon Scalable",
+        "Xeon CPU Max Series"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_tdp_max": {
+      "value": 350,
+      "unit": "W",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "E-ATX",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 304.8,
+        "d": 330.2
+      },
+      "unit": "mm",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 RDIMM / 3DS RDIMM",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 16,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 8,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 2,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "max_capacity": {
+        "value": "RDIMM up to 96GB, 3DS RDIMM up to 256GB per DIMM",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "5th Gen Xeon SP",
+            "dpc": 1,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 5600,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "5th Gen Xeon SP",
+            "dpc": 2,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 4400,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "4th Gen Xeon SP",
+            "dpc": 1,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 4800,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "4th Gen Xeon SP",
+            "dpc": 2,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 4400,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "Xeon Max",
+            "dpc": 1,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 4800,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "Xeon Max",
+            "dpc": 2,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 4400,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "'5600MHz support under 2DPC configuration requires verified memory and BIOS setup' (QVL)."
+      },
+      "mrdimm": {
+        "value": false,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Not listed; 4th/5th Gen Xeon SP do not support MRDIMM per Intel [not verified here]."
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "RDIMM-only."
+      },
+      "population_rules": {
+        "value": null,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not transcribed."
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not described (SNC is a CPU/BIOS feature)."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "Slot_7",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 7,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+        "locator": "PDF p.10",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Root not stated per slot; M.2 explicitly 'from PCH', slots not → CPU [inferred]."
+      },
+      {
+        "value": {
+          "id": "Slot_6",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": "Slot_5",
+          "atx_position": 6,
+          "conditional": [
+            {
+              "when": "Slot_5 empty",
+              "width": 16
+            },
+            {
+              "when": "Slot_5 populated",
+              "width": 8
+            }
+          ],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+        "locator": "PDF p.10",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Root: single-socket board, slots not attributed to PCH in spec [inferred CPU]; position = slot number [inferred]."
+      },
+      {
+        "value": {
+          "id": "Slot_5",
+          "mechanical": "x16",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": "Slot_6",
+          "atx_position": 5,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+        "locator": "PDF p.10",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "x8 bus; position = slot number [inferred]."
+      },
+      {
+        "value": {
+          "id": "Slot_4",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": "Slot_3",
+          "atx_position": 4,
+          "conditional": [
+            {
+              "when": "Slot_3 empty",
+              "width": 16
+            },
+            {
+              "when": "Slot_3 populated",
+              "width": 8
+            }
+          ],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+        "locator": "PDF p.10",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Root: single-socket board, slots not attributed to PCH in spec [inferred CPU]; position = slot number [inferred]."
+      },
+      {
+        "value": {
+          "id": "Slot_3",
+          "mechanical": "x16",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": "Slot_4",
+          "atx_position": 3,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+        "locator": "PDF p.10",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "x8 bus; position = slot number [inferred]."
+      },
+      {
+        "value": {
+          "id": "Slot_2",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": "Slot_1",
+          "atx_position": 2,
+          "conditional": [
+            {
+              "when": "Slot_1 empty",
+              "width": 16
+            },
+            {
+              "when": "Slot_1 populated",
+              "width": 8
+            }
+          ],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+        "locator": "PDF p.10",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Root: single-socket board, slots not attributed to PCH in spec [inferred CPU]; position = slot number [inferred]."
+      },
+      {
+        "value": {
+          "id": "Slot_1",
+          "mechanical": "x16",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": "Slot_2",
+          "atx_position": 1,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+        "locator": "PDF p.10",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "x8 bus; position = slot number [inferred]."
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2",
+          "electrical_lanes": 4,
+          "gen": 3,
+          "root": "chipset",
+          "cpu_socket": null,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": "PCIe Gen3 x4 from PCH"
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+        "locator": "PDF p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "MCIO 8i",
+          "connector": "MCIO 8i",
+          "count": 2,
+          "lanes_each": 8,
+          "gen": null,
+          "root": null,
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": "'For system integration only'"
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+        "locator": "PDF p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "SlimSAS (SATA)",
+          "connector": "SlimSAS",
+          "count": 2,
+          "lanes_each": null,
+          "gen": null,
+          "root": "chipset",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": "8x SATA"
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": {
+        "Slot_6/Slot_5": "x16/0 or x8/x8",
+        "Slot_4/Slot_3": "x16/0 or x8/x8",
+        "Slot_2/Slot_1": "x16/0 or x8/x8",
+        "Slot_7": "x16 dedicated"
+      },
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+      "locator": "PDF p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not transcribed."
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+      "locator": "PDF p.10",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated. With 7 consecutive slots, double-width cards in Slot_7, Slot_6(x16 if Slot_5 empty), Slot_4, Slot_2 → 4 physically if slot numbering = position [inference]."
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "gpu_slot_gap_positions": {
+          "Slot_7->Slot_6": 1,
+          "Slot_6->Slot_4": 2,
+          "Slot_4->Slot_2": 2
+        }
+      },
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+      "locator": "PDF p.10",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "Assumes slot number = position."
+    },
+    "networking": {
+      "value": [
+        "2x 10GbE Intel X710-AT2 (NCSI)",
+        "1x 1GbE management LAN"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "ASPEED AST2600",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": [
+        "1x 24-pin ATX",
+        "2x 8-pin ATX 12V",
+        "1x 6-pin ATX 12V"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+      "locator": "PDF p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+      "https://www.gigabyte.com/Enterprise/Server-Motherboard/MS33-AR0"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_mb_manual_MS33-AR0_e_v1.0.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 35 fact(s)."
+    },
+    {
+      "source_uri": "https://www.gigabyte.com/Enterprise/Server-Motherboard/MS33-AR0",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Listed as a record source on 2026-12-03; no single fact cites it."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

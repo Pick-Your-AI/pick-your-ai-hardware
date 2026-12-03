@@ -1,0 +1,436 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "msi-meg-z790-ace",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "MSI MEG Z790 ACE",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "MSI",
+    "model": "MEG Z790 ACE",
+    "revision": "unspecified",
+    "segment": "consumer-desktop (previous gen)",
+    "manual": {
+      "value": "MSI MEG Z790 ACE User Guide (English, MEGZ790ACE.pdf)",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor user manual used as primary source"
+    },
+    "socket": {
+      "value": "LGA1700",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+      "locator": "p.17",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "unit": "count",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+      "locator": "p.17",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "Intel Z790",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+      "locator": "p.17",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": "Intel Core 14th/13th/12th Gen, Pentium Gold, Celeron (LGA1700)",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+      "locator": "p.17",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "E-ATX",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+      "locator": "p.22",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 277
+      },
+      "unit": "mm",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+      "locator": "p.22",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "10.9 in x 12 in (277 mm x 305 mm)"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 UDIMM",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 4,
+        "unit": "count",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "DIMM slots / channels as stated in the manual"
+      },
+      "max_capacity": {
+        "value": 192,
+        "unit": "GB",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "dimms": 2,
+            "dpc": 1,
+            "ranks": 1,
+            "mt_s": 7800,
+            "oc": true,
+            "cpu": "Intel 14th/13th/12th Gen"
+          },
+          {
+            "dimms": 2,
+            "dpc": 1,
+            "ranks": 2,
+            "mt_s": 6600,
+            "oc": true,
+            "cpu": "Intel 14th/13th/12th Gen"
+          },
+          {
+            "dimms": 4,
+            "dpc": 2,
+            "ranks": 1,
+            "mt_s": 6400,
+            "oc": true,
+            "cpu": "Intel 14th/13th/12th Gen"
+          },
+          {
+            "dimms": 4,
+            "dpc": 2,
+            "ranks": 2,
+            "mt_s": 5600,
+            "oc": true,
+            "cpu": "Intel 14th/13th/12th Gen"
+          },
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 5600,
+            "oc": false,
+            "cpu": "Intel 14th/13th/12th Gen",
+            "note": "manual: 'Supports 1R 5600 MHz (by JEDEC & POR)'"
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "1DPC/2DPC 'max. overclocking frequency' values as printed in the manual; not guaranteed"
+      },
+      "ecc": {
+        "value": "non-ECC unbuffered only",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "manual: 'Supports non-ECC, un-buffered memory'"
+      },
+      "population_rules": {
+        "value": "1 DIMM: DIMMA2; 2 DIMMs: DIMMA2 + DIMMB2; 4 DIMMs: all ('Always insert memory modules in the DIMMA2 slot first')",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCI_E1",
+          "mechanical": 16,
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCI_E2",
+            "M2_4"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "device in PCI_E2 or M2_4",
+              "lanes": 8
+            }
+          ],
+          "atx_position": 2,
+          "layout_offset_from_bottom_edge_mm": 122.5
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf p.31); inferred"
+      },
+      {
+        "value": {
+          "id": "PCI_E2",
+          "mechanical": 16,
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCI_E1",
+            "M2_4"
+          ],
+          "notes": "M2_4 unavailable when PCI_E2 used",
+          "conditional": [],
+          "atx_position": 5,
+          "layout_offset_from_bottom_edge_mm": 61.5
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf p.31); inferred"
+      },
+      {
+        "value": {
+          "id": "PCI_E3",
+          "mechanical": 16,
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "chipset",
+          "root_port": null,
+          "shares_with": [],
+          "notes": "",
+          "conditional": [],
+          "atx_position": 7,
+          "layout_offset_from_bottom_edge_mm": 21.1
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+        "locator": "p.17",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf p.31); inferred"
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M2_1",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2260/2280/22110",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+        "locator": "p.19",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_2",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2260/2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+        "locator": "p.19",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_3",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2260/2280",
+          "shares_with": [],
+          "notes": "PCIe or SATA"
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+        "locator": "p.19",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_4",
+          "gen": 5,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2280",
+          "shares_with": [
+            "PCI_E1",
+            "PCI_E2"
+          ],
+          "notes": "takes CPU x16 lanes: PCI_E1 x8; unavailable when PCI_E2 used"
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+        "locator": "p.19",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_5",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2260/2280/22110",
+          "shares_with": [
+            "SATA7"
+          ],
+          "notes": "SATA M.2 disables SATA7"
+        },
+        "unit": "lanes",
+        "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+        "locator": "p.19",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": [
+        "x16/x0 or x8/x8",
+        "PCI_E2 or M2_4 used: PCI_E1 x8",
+        "PCI_E2 used: M2_4 unavailable"
+      ],
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+      "locator": "p.17",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": "PCI_E1/PCI_E2: x16/x0 or x8/x8",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+      "locator": "p.17",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "positions": {
+          "PCI_E1": 2,
+          "PCI_E2": 5,
+          "PCI_E3": 7
+        },
+        "gpu_slot_gap_positions": {
+          "PCI_E1->PCI_E2": 3,
+          "PCI_E2->PCI_E3": 2
+        },
+        "gap_mm": {
+          "PCI_E1->PCI_E2": 61.0,
+          "PCI_E2->PCI_E3": 40.6
+        }
+      },
+      "unit": "mm",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+      "locator": "p.31",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "slot positions counted on the manual's to-scale layout drawing; ATX pitch 0.8 in = 20.32 mm; a card of N slots fits above the next slot if gap >= N"
+    },
+    "max_gpus_double_width": {
+      "value": 3,
+      "unit": "count",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+      "locator": "p.31",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "x16-mechanical slots with >=2-position spacing: PCI_E1@pos2(CPU x16 max), PCI_E2@pos5(CPU x8 max), PCI_E3@pos7(chipset x4 max); 2 of them CPU-attached; a dual-slot card in position 7 needs an 8-slot case; electrical width per slot_conditional table"
+    },
+    "networking": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not transcribed"
+    },
+    "bmc": {
+      "value": null,
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+      "locator": "p.17",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "no BMC listed in the specifications summary"
+    },
+    "power_connectors": {
+      "value": {
+        "atx_24pin": 1,
+        "eps_8pin": 2,
+        "eps_4pin": 0,
+        "pcie_aux": 0
+      },
+      "unit": "count",
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+      "locator": "p.20",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "2 x 8-pin ATX 12V; 1 x 6-pin PD power"
+    },
+    "price": {
+      "value": null,
+      "unit": "USD",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "no MSI store listing found"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://download-2.msi.com/archive/mnu_exe/mb/MEGZ790ACE.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 29 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

@@ -1,0 +1,562 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asus-pro-ws-w890e-sage-se",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "ASUS Pro WS W890E-SAGE SE",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASUS",
+    "model": "Pro WS W890E-SAGE SE",
+    "revision": null,
+    "segment": "workstation",
+    "platform": {
+      "value": "Intel Xeon 600 for Workstation LGA4710-2 / W890",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+      "locator": "PDF p.9, specifications summary",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "LGA4710-2",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+      "locator": "PDF p.9, specifications summary",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+      "locator": "PDF p.9, specifications summary",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "Intel W890",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+      "locator": "PDF p.9, specifications summary",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "Xeon 690/670/650 series (8-channel, full I/O)",
+        "Xeon 630 series (4-channel, reduced slots)"
+      ],
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+      "locator": "PDF p.9, specifications summary",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_tdp_max": {
+      "value": null,
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+      "locator": "PDF p.9, specifications summary",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated."
+    },
+    "form_factor": {
+      "value": "EEB",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+      "locator": "PDF p.14",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 330
+      },
+      "unit": "mm",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+      "locator": "PDF p.14",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "12 x 13 in."
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 RDIMM / 3DS-RDIMM / MRDIMM",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.9, specifications summary",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 8,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.9, specifications summary",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 8,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.9, specifications summary",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Only channels A,C,E,G function with Xeon 630 series."
+      },
+      "dimms_per_channel": {
+        "value": 1,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.76, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "max_capacity": {
+        "value": null,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.9, specifications summary",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not stated."
+      },
+      "speed_by_population": {
+        "value": null,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.9, specifications summary",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "ASUS defers speed to CPU/Memory support list; XMP supported (overclock, not guaranteed)."
+      },
+      "mrdimm": {
+        "value": "Supported (speed per CPU support list)",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.9, specifications summary",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.9, specifications summary",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "population_rules": {
+        "value": {
+          "1": [
+            "A1"
+          ],
+          "2": [
+            "A1",
+            "E1"
+          ],
+          "4": [
+            "A1",
+            "B1",
+            "E1",
+            "F1"
+          ],
+          "6": [
+            "A1",
+            "B1",
+            "C1",
+            "E1",
+            "F1",
+            "G1"
+          ],
+          "8": "all"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.21, Memory configurations",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not described."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIEX16(G5)_1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 1,
+          "conditional": [],
+          "notes": "CXL capable"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.76, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position assumes 7 slots in 7 EEB positions (as on WRX90E/W790E SAGE) [inferred]."
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_2",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 2,
+          "conditional": [
+            {
+              "when": "Xeon 630 series",
+              "width": 0
+            }
+          ],
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.76, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position assumes 7 slots in 7 EEB positions (as on WRX90E/W790E SAGE) [inferred]."
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 3,
+          "conditional": [],
+          "notes": "CXL capable"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.76, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position assumes 7 slots in 7 EEB positions (as on WRX90E/W790E SAGE) [inferred]."
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_4",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 4,
+          "conditional": [
+            {
+              "when": "Xeon 630 series",
+              "width": 0
+            }
+          ],
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.76, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position assumes 7 slots in 7 EEB positions (as on WRX90E/W790E SAGE) [inferred]."
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_5",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 5,
+          "conditional": [],
+          "notes": "CXL capable"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.76, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position assumes 7 slots in 7 EEB positions (as on WRX90E/W790E SAGE) [inferred]."
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_6",
+          "mechanical": "x16",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 6,
+          "conditional": [
+            {
+              "when": "Xeon 630 series",
+              "width": 0
+            }
+          ],
+          "notes": "x16 slot in x8 mode"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.76, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position assumes 7 slots in 7 EEB positions (as on WRX90E/W790E SAGE) [inferred]."
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_7",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 7,
+          "conditional": [],
+          "notes": "CXL capable"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.76, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position assumes 7 slots in 7 EEB positions (as on WRX90E/W790E SAGE) [inferred]."
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2_1",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2242-22110",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.76, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_2",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2242-22110",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.76, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_3",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2242-2280",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.76, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_4",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2242-2280",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.76, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "MCIO",
+          "connector": "MCIO x8",
+          "count": 1,
+          "lanes_each": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": "runs x4/x4"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.9, specifications summary",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "SlimSAS_1",
+          "connector": "SlimSAS x4",
+          "count": 1,
+          "lanes_each": 4,
+          "gen": 4,
+          "root": "chipset",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.76, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "SlimSAS_2",
+          "connector": "SlimSAS x4",
+          "count": 1,
+          "lanes_each": 4,
+          "gen": 4,
+          "root": "chipset",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+        "locator": "PDF p.76, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": {
+        "Xeon 690/670/650": "x16/x16/x16/x16/x16/x8/x16",
+        "Xeon 630": "x16/x0/x16/x0/x16/x0/x16"
+      },
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+      "locator": "PDF p.9, specifications summary",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": {
+        "690/670/650": {
+          "PCIEX16(G5)_1": "x4+x4+x4+x4",
+          "PCIEX16(G5)_2": "x4+x4+x4+x4",
+          "PCIEX16(G5)_3": "x4+x4+x4+x4",
+          "PCIEX16(G5)_4": "x4+x4+x4+x4",
+          "PCIEX16(G5)_5": "x4+x4+x4+x4",
+          "PCIEX16(G5)_6": "x4+x4",
+          "PCIEX16(G5)_7": "x4+x4+x4+x4"
+        },
+        "630": {
+          "PCIEX16(G5)_1": "x4+x4+x4+x4",
+          "PCIEX16(G5)_3": "x4+x4+x4+x4",
+          "PCIEX16(G5)_5": "x4+x4+x4+x4",
+          "PCIEX16(G5)_7": "x4+x4+x4+x4"
+        }
+      },
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+      "locator": "PDF p.23",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No recommended-VGA table found in this manual; 7-slot EEB layout → 4 double-width at slots 1/3/5/7 physically [inference]."
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "gpu_slot_gap_positions": {
+          "1->3": 2,
+          "3->5": 2,
+          "5->7": 2
+        }
+      },
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "networking": {
+      "value": [
+        "Intel E610 dual 10GbE (PCIe x4)",
+        "Realtek RTL8211F 1GbE (BMC/IPMI only)"
+      ],
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+      "locator": "PDF p.10); https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf (PDF p.76, Appendix block diagram",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "ASPEED AST2600",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+      "locator": "PDF p.9, specifications summary",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": [
+        "1x 24-pin main",
+        "1x 4-pin to 24-pin",
+        "2x 8-pin +12V CPU",
+        "2x 8-pin PCIe-to-CPU",
+        "2x 8-pin PCIe power"
+      ],
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+      "locator": "PDF p.11",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+      "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-w890e-sage-se/techspec/"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA4710/Pro_WS_W890E-SAGE_SE/E26993_Pro_WS_W890E-SAGE_SE_EM_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 39 fact(s)."
+    },
+    {
+      "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-w890e-sage-se/techspec/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Listed as a record source on 2026-12-03; no single fact cites it."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

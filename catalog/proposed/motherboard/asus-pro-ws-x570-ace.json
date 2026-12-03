@@ -1,0 +1,416 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asus-pro-ws-x570-ace",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "ASUS Pro WS X570-ACE",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASUS",
+    "model": "Pro WS X570-ACE",
+    "revision": "unspecified",
+    "segment": "workstation-desktop (AM4 legacy)",
+    "manual": {
+      "value": "E15611 Pro WS X570-ACE User's Manual, Revised Edition V2",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor user manual used as primary source"
+    },
+    "socket": {
+      "value": "AM4",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "unit": "count",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "AMD X570",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": "AMD Ryzen 3rd/2nd Gen and 2nd/1st Gen with Radeon Vega (AM4) per manual V2; later CPUs via CPU support list",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "ATX",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 244
+      },
+      "unit": "mm",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "12 in x 9.6 in"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR4 UDIMM",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 4,
+        "unit": "count",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "DIMM slots / channels as stated in the manual"
+      },
+      "max_capacity": {
+        "value": 128,
+        "unit": "GB",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 4400,
+            "oc": true,
+            "cpu": "Ryzen 3rd Gen"
+          },
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 3200,
+            "oc": false,
+            "cpu": "Ryzen 3rd Gen"
+          },
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 3600,
+            "oc": true,
+            "cpu": "Ryzen 2nd Gen"
+          },
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 2933,
+            "oc": false,
+            "cpu": "Ryzen 2nd Gen"
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "vendor lists data rates without DIMM count/rank; max OC and max non-OC values from the list are transcribed"
+      },
+      "ecc": {
+        "value": null,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "manual spec summary lists 'un-buffered memory' only; ECC support must be checked on the vendor spec page/QVL"
+      },
+      "population_rules": {
+        "value": null,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "no population order found in the manual pages read"
+      }
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIEX16_1",
+          "mechanical": 16,
+          "electrical_lanes": 16,
+          "gen": 4,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCIEX16_2"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "dual x8/x8",
+              "lanes": 8
+            },
+            {
+              "when": "Ryzen 2nd Gen",
+              "gen": 3
+            }
+          ],
+          "atx_position": 2,
+          "layout_offset_from_bottom_edge_mm": 122.0
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "slot ids assigned from layout order atx_position measured from manual layout drawing (https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf p.11); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIEX1_1",
+          "mechanical": 1,
+          "electrical_lanes": 1,
+          "gen": 4,
+          "root": "chipset",
+          "root_port": null,
+          "shares_with": [
+            "M.2_2"
+          ],
+          "notes": "",
+          "conditional": [],
+          "atx_position": 4,
+          "layout_offset_from_bottom_edge_mm": 81.5
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf p.11); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIEX16_2",
+          "mechanical": 16,
+          "electrical_lanes": 8,
+          "gen": 4,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCIEX16_1"
+          ],
+          "notes": "",
+          "conditional": [],
+          "atx_position": 5,
+          "layout_offset_from_bottom_edge_mm": 61.2
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf p.11); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIEX16_3",
+          "mechanical": 16,
+          "electrical_lanes": 8,
+          "gen": 4,
+          "root": "chipset",
+          "root_port": null,
+          "shares_with": [],
+          "notes": "chipset slot rated 'max. at x8 mode' — chipset uplink is shared, not CPU lanes",
+          "conditional": [],
+          "atx_position": 7,
+          "layout_offset_from_bottom_edge_mm": 20.6
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf p.11); inferred"
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2_1",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2242/2260/2280/22110",
+          "shares_with": [],
+          "notes": "PCIe 4.0 x4 & SATA (3rd Gen Ryzen)"
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_2",
+          "gen": 4,
+          "electrical_lanes": 2,
+          "root": "chipset",
+          "size": "2242/2260/2280",
+          "shares_with": [
+            "PCIEX1_1"
+          ],
+          "notes": "x1 when PCIeX1_1 occupied"
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": [
+        "PCIEX16_1/_2: x16 or x8/x8 (CPU)",
+        "PCIeX1_1 occupied: M.2_2 x1"
+      ],
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "bifurcation table not found in the manual; see vendor BIOS/FAQ"
+    },
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "U.2",
+          "gen": 4,
+          "electrical_lanes": null,
+          "root": "chipset",
+          "notes": "1 x U.2 connector (NVMe); lane width per block diagram not transcribed"
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "positions": {
+          "PCIEX16_1": 2,
+          "PCIEX16_2": 5,
+          "PCIEX16_3": 7
+        },
+        "gpu_slot_gap_positions": {
+          "PCIEX16_1->PCIEX16_2": 3,
+          "PCIEX16_2->PCIEX16_3": 2
+        },
+        "gap_mm": {
+          "PCIEX16_1->PCIEX16_2": 61.0,
+          "PCIEX16_2->PCIEX16_3": 40.6
+        }
+      },
+      "unit": "mm",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+      "locator": "p.11",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "slot positions counted on the manual's to-scale layout drawing; ATX pitch 0.8 in = 20.32 mm; a card of N slots fits above the next slot if gap >= N"
+    },
+    "max_gpus_double_width": {
+      "value": 3,
+      "unit": "count",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+      "locator": "p.11",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "x16-mechanical slots with >=2-position spacing: PCIEX16_1@pos2(CPU x16 max), PCIEX16_2@pos5(CPU x8 max), PCIEX16_3@pos7(chipset x8 max); 2 of them CPU-attached; a dual-slot card in position 7 needs an 8-slot case; electrical width per slot_conditional table"
+    },
+    "networking": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not transcribed"
+    },
+    "bmc": {
+      "value": null,
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "no BMC listed in the specifications summary"
+    },
+    "power_connectors": {
+      "value": {
+        "atx_24pin": 1,
+        "eps_8pin": 1,
+        "eps_4pin": 0,
+        "pcie_aux": 0
+      },
+      "unit": "count",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "1 x 8-pin EATX12V"
+    },
+    "price": {
+      "value": null,
+      "unit": "USD",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "AM4 legacy board; ASUS page price match was ambiguous (not this product); unknown"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_WS_X570-ACE/E15611_Pro_WS_X570-ACE_UM_V2_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 27 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

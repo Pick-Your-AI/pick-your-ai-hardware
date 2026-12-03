@@ -1,0 +1,447 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asus-pro-ws-w680-ace",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "ASUS Pro WS W680-ACE",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASUS",
+    "model": "Pro WS W680-ACE",
+    "revision": "unspecified",
+    "segment": "workstation-desktop (ECC UDIMM)",
+    "manual": {
+      "value": "E21247 Pro WS W680-ACE User's Manual, First Edition",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor user manual used as primary source"
+    },
+    "socket": {
+      "value": "LGA1700",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+      "locator": "p.7",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "unit": "count",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+      "locator": "p.7",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "Intel W680",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+      "locator": "p.7",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": "Intel 13th/12th Gen Core, Pentium Gold, Celeron (LGA1700); 14th Gen via BIOS/CPU support list (not in this manual edition)",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+      "locator": "p.7",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "ATX",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 244
+      },
+      "unit": "mm",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "12 in x 9.6 in"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 UDIMM (ECC and non-ECC)",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 4,
+        "unit": "count",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "DIMM slots / channels as stated in the manual"
+      },
+      "max_capacity": {
+        "value": 128,
+        "unit": "GB",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 6000,
+            "oc": true,
+            "cpu": "Intel 13th/12th Gen non-ECC"
+          },
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 4800,
+            "oc": false,
+            "cpu": "Intel 13th/12th Gen non-ECC"
+          },
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 4800,
+            "oc": false,
+            "cpu": "Intel 13th/12th Gen ECC"
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "vendor lists data rates without DIMM count/rank; max OC and max non-OC values from the list are transcribed"
+      },
+      "ecc": {
+        "value": "ECC UDIMM supported at DDR5-4800",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "manual: '4 x DIMM, Max. 128GB, DDR5 4800 ECC Memory'; end-to-end ECC also depends on the CPU SKU (not verified here)"
+      },
+      "population_rules": {
+        "value": null,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "no population order found in the manual pages read"
+      }
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIEX1",
+          "mechanical": 1,
+          "electrical_lanes": 1,
+          "gen": 3,
+          "root": "chipset",
+          "root_port": null,
+          "shares_with": [],
+          "notes": "",
+          "conditional": [],
+          "atx_position": 1,
+          "layout_offset_from_bottom_edge_mm": 142.7
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "id assigned from layout order atx_position measured from manual layout drawing (https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf p.14); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_1",
+          "mechanical": 16,
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCIEX16(G5)_2"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "dual VGA",
+              "lanes": 8
+            }
+          ],
+          "atx_position": 2,
+          "layout_offset_from_bottom_edge_mm": 122.4
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf p.14); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_2",
+          "mechanical": 16,
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCIEX16(G5)_1"
+          ],
+          "notes": "",
+          "conditional": [],
+          "atx_position": 4,
+          "layout_offset_from_bottom_edge_mm": 81.7
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf p.14); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G3)_1",
+          "mechanical": 16,
+          "electrical_lanes": 4,
+          "gen": 3,
+          "root": "chipset",
+          "root_port": null,
+          "shares_with": [],
+          "notes": "",
+          "conditional": [],
+          "atx_position": 6,
+          "layout_offset_from_bottom_edge_mm": 41.1
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf p.14); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G3)_2",
+          "mechanical": 16,
+          "electrical_lanes": 4,
+          "gen": 3,
+          "root": "chipset",
+          "root_port": null,
+          "shares_with": [],
+          "notes": "",
+          "conditional": [],
+          "atx_position": 7,
+          "layout_offset_from_bottom_edge_mm": 20.5
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf p.14); inferred"
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2_1",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2242/2260/2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_2",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2242/2260/2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_3",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2242/2260/2280/22110",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": [
+        "Single VGA x16; dual x8/x8; triple/quad add PCIEX16(G3)_1/_2 at x4 (chipset)"
+      ],
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+      "locator": "p.20",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": "PCIEX16(G5)_1: x16, x8+x8, or x8; PCIEX16(G5)_2: x8; PCIEX16(G3)_1/_2: x4",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+      "locator": "p.20",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "SlimSAS",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "notes": "PCIe 4.0 x4 NVMe or up to 4 SATA via cable"
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+        "locator": "p.7",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "positions": {
+          "PCIEX16(G5)_1": 2,
+          "PCIEX16(G5)_2": 4,
+          "PCIEX16(G3)_1": 6,
+          "PCIEX16(G3)_2": 7
+        },
+        "gpu_slot_gap_positions": {
+          "PCIEX16(G5)_1->PCIEX16(G5)_2": 2,
+          "PCIEX16(G5)_2->PCIEX16(G3)_1": 2,
+          "PCIEX16(G3)_1->PCIEX16(G3)_2": 1
+        },
+        "gap_mm": {
+          "PCIEX16(G5)_1->PCIEX16(G5)_2": 40.6,
+          "PCIEX16(G5)_2->PCIEX16(G3)_1": 40.6,
+          "PCIEX16(G3)_1->PCIEX16(G3)_2": 20.3
+        }
+      },
+      "unit": "mm",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+      "locator": "p.14",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "slot positions counted on the manual's to-scale layout drawing; ATX pitch 0.8 in = 20.32 mm; a card of N slots fits above the next slot if gap >= N"
+    },
+    "max_gpus_double_width": {
+      "value": 3,
+      "unit": "count",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+      "locator": "p.14",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "x16-mechanical slots with >=2-position spacing: PCIEX16(G5)_1@pos2(CPU x16 max), PCIEX16(G5)_2@pos4(CPU x8 max), PCIEX16(G3)_1@pos6(chipset x4 max); 2 of them CPU-attached; a dual-slot card in position 7 needs an 8-slot case; electrical width per slot_conditional table"
+    },
+    "networking": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not transcribed"
+    },
+    "bmc": {
+      "value": null,
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+      "locator": "p.7",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "no BMC listed in the specifications summary"
+    },
+    "power_connectors": {
+      "value": {
+        "atx_24pin": 1,
+        "eps_8pin": 1,
+        "eps_4pin": 1,
+        "pcie_aux": 1
+      },
+      "unit": "count",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+      "locator": "p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "1 x 8-pin + 1 x 4-pin +12V CPU; 1 x 6-pin PCIe power"
+    },
+    "price": {
+      "value": 363.99,
+      "unit": "USD",
+      "source_uri": "https://www.asus.com/us/motherboards-components/motherboards/workstation/pro-ws-w680-ace/",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "ASUS US store schema.org offer price on 2026-12-03 (InStock); not an MSRP"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Pro_WS_W680-ACE/E21247_Pro_WS_W680-ACE_UM_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 30 fact(s). Record sampled in the 2026-12-03 spot check (SPOTCHECKS.md)."
+    },
+    {
+      "source_uri": "https://www.asus.com/us/motherboards-components/motherboards/workstation/pro-ws-w680-ace/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 1 fact(s). Record sampled in the 2026-12-03 spot check (SPOTCHECKS.md)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

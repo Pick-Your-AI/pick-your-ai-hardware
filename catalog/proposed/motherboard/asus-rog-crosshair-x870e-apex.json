@@ -1,0 +1,483 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asus-rog-crosshair-x870e-apex",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "ASUS ROG CROSSHAIR X870E APEX",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASUS",
+    "model": "ROG CROSSHAIR X870E APEX",
+    "revision": "unspecified",
+    "segment": "consumer-desktop",
+    "manual": {
+      "value": "E27695 ROG CROSSHAIR X870E APEX User's Manual, Revised Edition V3 (February 2026)",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor user manual used as primary source"
+    },
+    "socket": {
+      "value": "AM5",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+      "locator": "p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "unit": "count",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+      "locator": "p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "AMD X870E",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+      "locator": "p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": "AMD Ryzen 9000/8000/7000 series desktop (Socket AM5)",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+      "locator": "p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "ATX",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+      "locator": "p.14",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 244
+      },
+      "unit": "mm",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+      "locator": "p.14",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "12 in x 9.6 in"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 UDIMM",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 1,
+        "unit": "count",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "DIMM slots / channels as stated in the manual"
+      },
+      "max_capacity": {
+        "value": 128,
+        "unit": "GB",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "dimms": null,
+            "dpc": 1,
+            "ranks": null,
+            "mt_s": 8200,
+            "oc": true,
+            "cpu": "Ryzen 9000"
+          },
+          {
+            "dimms": null,
+            "dpc": 1,
+            "ranks": null,
+            "mt_s": 9600,
+            "oc": true,
+            "cpu": "Ryzen 8000"
+          },
+          {
+            "dimms": null,
+            "dpc": 1,
+            "ranks": null,
+            "mt_s": 8000,
+            "oc": true,
+            "cpu": "Ryzen 7000"
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "ASUS states only maximum overclocked (OC) data rates per CPU family, without DIMM count/rank; no 1DPC/2DPC table is published by the board vendor. Guaranteed rates come from the CPU vendor's population table. Board is 1DPC (2 slots)."
+      },
+      "ecc": {
+        "value": "ECC and non-ECC unbuffered DDR5 UDIMM listed",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "vendor lists ECC UDIMM support; end-to-end ECC also needs a CPU/BIOS that enables it (not verified here). On-die ECC of non-ECC DDR5 is not system ECC."
+      },
+      "population_rules": {
+        "value": null,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "no population order found in the manual pages read"
+      }
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIEX4(G4)_1",
+          "mechanical": 4,
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "chipset",
+          "root_port": null,
+          "shares_with": [],
+          "notes": "",
+          "conditional": [],
+          "atx_position": 2,
+          "layout_offset_from_bottom_edge_mm": 122.2
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf p.18); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_1",
+          "mechanical": 16,
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCIEX16(G5)_2",
+            "M.2_2",
+            "M.2_3"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "PCIEX16(G5)_2 in use",
+              "lanes": 8
+            },
+            {
+              "when": "M.2_2 or M.2_3 enabled",
+              "lanes": 8
+            },
+            {
+              "when": "Ryzen 8700/8600/8400",
+              "lanes": 8,
+              "gen": 4
+            },
+            {
+              "when": "Ryzen 8500/8300",
+              "lanes": 4,
+              "gen": 4
+            }
+          ],
+          "atx_position": 3,
+          "layout_offset_from_bottom_edge_mm": 102.1
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf p.18); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIEX1(G3)",
+          "mechanical": 1,
+          "electrical_lanes": 1,
+          "gen": 3,
+          "root": "chipset",
+          "root_port": null,
+          "shares_with": [],
+          "notes": "",
+          "conditional": [],
+          "atx_position": 5,
+          "layout_offset_from_bottom_edge_mm": 61.5
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf p.18); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_2",
+          "mechanical": 16,
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCIEX16(G5)_1",
+            "M.2_2",
+            "M.2_3"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "M.2_2 enabled (M.2_3 empty)",
+              "lanes": 0,
+              "state": "disabled"
+            },
+            {
+              "when": "M.2_3 enabled (M.2_2 empty)",
+              "lanes": 4
+            },
+            {
+              "when": "M.2_2 and M.2_3 enabled",
+              "lanes": 0,
+              "state": "disabled"
+            },
+            {
+              "when": "Ryzen 8000 series",
+              "lanes": 0,
+              "state": "disabled"
+            }
+          ],
+          "atx_position": 7,
+          "layout_offset_from_bottom_edge_mm": 20.9
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf p.18); inferred"
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2_1",
+          "gen": 5,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2242/2260/2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_2",
+          "gen": 5,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2242/2260/2280",
+          "shares_with": [
+            "PCIEX16(G5)_1",
+            "PCIEX16(G5)_2"
+          ],
+          "notes": "not supported with Ryzen 8000"
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_3",
+          "gen": 5,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2242/2260/2280",
+          "shares_with": [
+            "PCIEX16(G5)_1",
+            "PCIEX16(G5)_2"
+          ],
+          "notes": "not supported with Ryzen 8000"
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "DIMM.2_1",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2230-22110",
+          "shares_with": [],
+          "notes": "on bundled ROG DIMM.2 card"
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "DIMM.2_2",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2230-22110",
+          "shares_with": [],
+          "notes": "on bundled ROG DIMM.2 card"
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+        "locator": "p.10",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": [
+        "PCIEX16(G5)_1 + _2 both used: x8/x8",
+        "M.2_2 enabled, M.2_3 empty: slot 1 x8, slot 2 disabled",
+        "M.2_3 enabled, M.2_2 empty: slot 1 x8, slot 2 x4",
+        "M.2_2 and M.2_3 enabled: slot 1 x8, slot 2 disabled"
+      ],
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+      "locator": "p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": "PCIEX16(G5)_1: x4+x4+x4+x4 or x8; PCIEX16(G5)_2: x8 or x4; PCIEX4(G4)_1: x4",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+      "locator": "p.23",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "positions": {
+          "PCIEX16(G5)_1": 3,
+          "PCIEX16(G5)_2": 7
+        },
+        "gpu_slot_gap_positions": {
+          "PCIEX16(G5)_1->PCIEX16(G5)_2": 4
+        },
+        "gap_mm": {
+          "PCIEX16(G5)_1->PCIEX16(G5)_2": 81.3
+        }
+      },
+      "unit": "mm",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+      "locator": "p.18",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "slot positions counted on the manual's to-scale layout drawing; ATX pitch 0.8 in = 20.32 mm; a card of N slots fits above the next slot if gap >= N"
+    },
+    "max_gpus_double_width": {
+      "value": 2,
+      "unit": "count",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+      "locator": "p.18",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "x16-mechanical slots with >=2-position spacing: PCIEX16(G5)_1@pos3(CPU x16 max), PCIEX16(G5)_2@pos7(CPU x8 max); 2 of them CPU-attached; a dual-slot card in position 7 needs an 8-slot case; electrical width per slot_conditional table"
+    },
+    "networking": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not transcribed"
+    },
+    "bmc": {
+      "value": null,
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+      "locator": "p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "no BMC listed in the specifications summary"
+    },
+    "power_connectors": {
+      "value": {
+        "atx_24pin": 1,
+        "eps_8pin": 2,
+        "eps_4pin": 0,
+        "pcie_aux": 1
+      },
+      "unit": "count",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+      "locator": "p.12",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "2 x 8-pin +12V CPU; 1 x 8-pin PCIe power"
+    },
+    "price": {
+      "value": 599.99,
+      "unit": "USD",
+      "source_uri": "https://rog.asus.com/us/motherboards/rog-crosshair/rog-crosshair-x870e-apex/spec/",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "ASUS US store price on 2026-12-03; not an MSRP"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_APEX/E27695_ROG_CROSSHAIR_X870E_APEX_EM_V3_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 30 fact(s)."
+    },
+    {
+      "source_uri": "https://rog.asus.com/us/motherboards/rog-crosshair/rog-crosshair-x870e-apex/spec/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

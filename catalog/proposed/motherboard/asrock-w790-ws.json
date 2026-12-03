@@ -1,0 +1,454 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asrock-w790-ws",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "ASRock W790 WS",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASRock",
+    "model": "W790 WS",
+    "revision": null,
+    "segment": "workstation",
+    "platform": {
+      "value": "Intel Xeon W-3400/W-2400 LGA4677 / W790",
+      "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "LGA4677",
+      "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "Intel W790",
+      "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "Xeon W-3400",
+        "Xeon W-2400"
+      ],
+      "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Spec page lists 4th Gen W-3400/W-2400 only (R2.0 board revision for W-3500 not covered here)."
+    },
+    "cpu_tdp_max": {
+      "value": null,
+      "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated."
+    },
+    "form_factor": {
+      "value": "EATX",
+      "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 277
+      },
+      "unit": "mm",
+      "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "12.0 x 10.9 in."
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 ECC RDIMM / RDIMM-3DS / RDIMM-9x4",
+        "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 8,
+        "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 4,
+        "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Quad channel board (even with 8-channel W-3400)."
+      },
+      "dimms_per_channel": {
+        "value": 2,
+        "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "1DPC/2DPC speeds listed."
+      },
+      "max_capacity": {
+        "value": "2TB",
+        "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "Xeon W9/W7/W5 (native)",
+            "dpc": 1,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 4800,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "Xeon W9/W7/W5 (native)",
+            "dpc": 2,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 4400,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "Xeon W X-series",
+            "dpc": 1,
+            "module": "RDIMM (OC)",
+            "ranks": "any",
+            "mt_s": 6800,
+            "dimms": null,
+            "oc": true,
+            "board_rev": null
+          },
+          {
+            "cpu": "Xeon W X-series",
+            "dpc": 2,
+            "module": "RDIMM (OC)",
+            "ranks": "any",
+            "mt_s": 6200,
+            "dimms": null,
+            "oc": true,
+            "board_rev": null
+          },
+          {
+            "cpu": "Xeon W3, W5-3423, W5-3433",
+            "dpc": null,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 4400,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "'Actual support may vary by CPU'. OC figures are not guaranteed."
+      },
+      "mrdimm": {
+        "value": null,
+        "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not listed."
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "population_rules": {
+        "value": "S3 sleep only with 1/2/4 DIMMs; slot order not transcribed",
+        "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/W790%20WS.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not described."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIE1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 1,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "PCIE2",
+          "mechanical": "x16",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 3,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "PCIE3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 4,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "PCIE4",
+          "mechanical": "x16",
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "chipset",
+          "cpu_socket": null,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 5,
+          "conditional": [],
+          "notes": "x4 mode, chipset"
+        },
+        "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "PCIE5",
+          "mechanical": "x16",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 6,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M2_1",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2230-2280",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_2",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2260/2280",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_3",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2260/2280",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_4",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2260/2280",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "U.2",
+          "connector": "U.2 (SFF-8643)",
+          "count": 1,
+          "lanes_each": 4,
+          "gen": 4,
+          "root": "chipset",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": null
+        },
+        "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": null,
+      "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No sharing footnotes; lane availability with 64-lane W-2400 CPUs not stated."
+    },
+    "bifurcation": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/W790%20WS.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated in chapters checked."
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated by ASRock. From layout positions 1,3,4,5,6: double-width cards fit in PCIE1+PCIE3+PCIE5 (x16/x16/x8) = 3 physically [inference, needs 7th-slot-capable case]."
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "gpu_slot_gap_positions": {
+          "PCIE1->PCIE2": 2,
+          "PCIE2->PCIE3": 1,
+          "PCIE3->PCIE4": 1,
+          "PCIE4->PCIE5": 1
+        }
+      },
+      "source_uri": "https://download.asrock.com/Manual/W790%20WS.pdf",
+      "locator": "PDF p.11, layout label coordinates",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "networking": {
+      "value": [
+        "2x 10GbE Marvell AQC113CS",
+        "Intel I225LM 2.5GbE (vPro)",
+        "Wi-Fi 6E 2x2"
+      ],
+      "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "None",
+      "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "Graphics n/a; no BMC listed."
+    },
+    "power_connectors": {
+      "value": [
+        "1x 24-pin ATX",
+        "2x 8-pin 12V (board)",
+        "1x 6-pin 12V (board)",
+        "2x 8-pin 12V (for PCIe cards)"
+      ],
+      "source_uri": "https://download.asrock.com/Manual/W790%20WS.pdf",
+      "locator": "PDF p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+      "https://download.asrock.com/Manual/W790%20WS.pdf"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.asrock.com/mb/Intel/W790%20WS/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 31 fact(s)."
+    },
+    {
+      "source_uri": "https://download.asrock.com/Manual/W790%20WS.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 4 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

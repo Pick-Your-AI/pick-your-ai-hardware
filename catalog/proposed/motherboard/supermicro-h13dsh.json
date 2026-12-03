@@ -1,0 +1,351 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "supermicro-h13dsh",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "Supermicro H13DSH",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Supermicro",
+    "model": "H13DSH",
+    "revision": null,
+    "segment": "server",
+    "platform": {
+      "value": "AMD EPYC SP5 dual-socket",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "SP5 (LGA6096)",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 2,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "System on Chip",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "AMD EPYC 9005",
+        "AMD EPYC 9004"
+      ],
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "9005 requires MB R2.x per memory notes."
+    },
+    "cpu_tdp_max": {
+      "value": 400,
+      "unit": "W",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "Proprietary",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 431.8,
+        "d": 292.1
+      },
+      "unit": "mm",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "17 x 11.5 in"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 ECC RDIMM",
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 24,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "12 per socket"
+      },
+      "channels_per_socket": {
+        "value": 12,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "24 slots at 1DPC on 2x 12-channel SP5."
+      },
+      "dimms_per_channel": {
+        "value": 1,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "max_capacity": {
+        "value": "6TB",
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "EPYC 9004",
+            "dpc": 1,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 4800,
+            "dimms": null,
+            "oc": false,
+            "board_rev": "R1.x/R2.0/R2.01"
+          },
+          {
+            "cpu": "EPYC 9005",
+            "dpc": 1,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 6000,
+            "dimms": null,
+            "oc": false,
+            "board_rev": "R2.0"
+          },
+          {
+            "cpu": "EPYC 9005",
+            "dpc": 1,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 6400,
+            "dimms": null,
+            "oc": false,
+            "board_rev": "R2.01"
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "mrdimm": {
+        "value": null,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not listed."
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "population_rules": {
+        "value": null,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Manual not retrieved."
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "2-socket board; per-socket attachment of risers/MCIO not on spec page."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "Right riser slot",
+          "mechanical": "riser x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "1x PCIe 5.0 x16 right riser; socket not stated."
+      },
+      {
+        "value": {
+          "id": "Left riser slot",
+          "mechanical": "riser x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "1x PCIe 5.0 x16 left riser; socket not stated."
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2 #1",
+          "electrical_lanes": 4,
+          "gen": 3,
+          "root": null,
+          "cpu_socket": null,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "PCIe 3.0 x4; root not stated."
+      },
+      {
+        "value": {
+          "id": "M.2 #2",
+          "electrical_lanes": 4,
+          "gen": 3,
+          "root": null,
+          "cpu_socket": null,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "PCIe 3.0 x4; root not stated."
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "MCIO",
+          "connector": "MCIO x8",
+          "count": 6,
+          "lanes_each": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Root inferred (SoC)."
+      },
+      {
+        "value": {
+          "id": "MCIO hybrid",
+          "connector": "MCIO x8",
+          "count": 4,
+          "lanes_each": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": [
+            "SATA3"
+          ],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Root inferred."
+      }
+    ],
+    "lane_sharing": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated."
+    },
+    "bifurcation": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not retrieved."
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Board has no standard slots beyond two x16 riser slots; GPU count depends on the Supermicro chassis/riser."
+    },
+    "slot_spacing": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Riser-based; not applicable."
+    },
+    "networking": {
+      "value": [
+        "1x dedicated IPMI LAN (no onboard data LAN listed)"
+      ],
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "ASPEED AST2600",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Proprietary chassis power; not retrieved."
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://www.supermicro.com/en/products/motherboard/h13dsh"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13dsh",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 31 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

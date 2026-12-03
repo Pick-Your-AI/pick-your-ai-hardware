@@ -1,0 +1,388 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asrock-z890-taichi",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "ASRock Z890 Taichi",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASRock",
+    "model": "Z890 Taichi",
+    "revision": "unspecified",
+    "segment": "consumer-desktop",
+    "manual": {
+      "value": "ASRock Z890 Taichi User Manual (English)",
+      "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor user manual used as primary source"
+    },
+    "socket": {
+      "value": "LGA1851",
+      "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "unit": "count",
+      "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "Intel Z890",
+      "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": "Intel Core Ultra processors (Series 2), LGA1851 (RL-ILM)",
+      "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "ATX",
+      "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 244
+      },
+      "unit": "mm",
+      "source_uri": "https://www.asrock.com/mb/Intel/Z890%20Taichi/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "12.0 in x 9.6 in, 30.5 cm x 24.4 cm"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 UDIMM",
+        "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 4,
+        "unit": "count",
+        "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "DIMM slots / channels as stated in the manual"
+      },
+      "max_capacity": {
+        "value": 256,
+        "unit": "GB",
+        "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 9600,
+            "oc": true,
+            "cpu": "Core Ultra (Series 2)"
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "ASRock states only the maximum overclocked rate; no DIMM-count/rank table in this manual"
+      },
+      "ecc": {
+        "value": "non-ECC unbuffered only",
+        "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "manual lists non-ECC un-buffered memory only"
+      },
+      "population_rules": {
+        "value": "Recommended Memory Configuration table for 1/2/4 DIMMs (graphic, slots A1/A2/B1/B2); dual channel needs identical pairs; dual channel cannot be activated with one or three modules",
+        "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+        "locator": "p.23",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIE1",
+          "mechanical": 16,
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [],
+          "notes": "riser cards can split to x8/x8 or x8/x4/x4",
+          "conditional": [],
+          "atx_position": 2,
+          "layout_offset_from_bottom_edge_mm": null
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "positions computed from label coordinates vs board outline on layout p.11 atx_position measured from manual layout drawing (https://download.asrock.com/Manual/Z890%20Taichi.pdf p.11); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIE2",
+          "mechanical": 16,
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "chipset",
+          "root_port": null,
+          "shares_with": [
+            "M2_4"
+          ],
+          "notes": "M2_4 disabled when PCIE2 occupied",
+          "conditional": [],
+          "atx_position": 6,
+          "layout_offset_from_bottom_edge_mm": null
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download.asrock.com/Manual/Z890%20Taichi.pdf p.11); inferred"
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M2_1",
+          "gen": 5,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_2",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2260/2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_3",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2230-2280",
+          "shares_with": [],
+          "notes": "PCIe or SATA"
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_4",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2260/2280",
+          "shares_with": [
+            "PCIE2"
+          ],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_5",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2260/2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_6",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2260/2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": [
+        "only one CPU x16 slot; dual-GPU CPU split only via x8/x8 riser",
+        "PCIE2 occupied: M2_4 disabled",
+        "DMI Gen4 x8 uplink (block diagram p.15)"
+      ],
+      "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": "PCIE1 supports riser cards x8/x8 or x8/x4/x4",
+      "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "positions": {
+          "PCIE1": 2,
+          "PCIE2": 6
+        },
+        "gpu_slot_gap_positions": {
+          "PCIE1->PCIE2": 4
+        },
+        "gap_mm": {
+          "PCIE1->PCIE2": 81.3
+        }
+      },
+      "unit": "mm",
+      "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+      "locator": "p.11",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "slot positions counted on the manual's to-scale layout drawing; ATX pitch 0.8 in = 20.32 mm; a card of N slots fits above the next slot if gap >= N"
+    },
+    "max_gpus_double_width": {
+      "value": 2,
+      "unit": "count",
+      "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+      "locator": "p.11",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "x16-mechanical slots with >=2-position spacing: PCIE1@pos2(CPU x16 max), PCIE2@pos6(chipset x4 max); 1 of them CPU-attached; a dual-slot card in position 7 needs an 8-slot case; electrical width per slot_conditional table"
+    },
+    "networking": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not transcribed"
+    },
+    "bmc": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "no BMC listed in the specifications summary"
+    },
+    "power_connectors": {
+      "value": {
+        "atx_24pin": 1,
+        "eps_8pin": 2,
+        "eps_4pin": 0,
+        "pcie_aux": 0
+      },
+      "unit": "count",
+      "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "2 x 8-pin 12V (Hi-Density)"
+    },
+    "price": {
+      "value": null,
+      "unit": "USD",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "ASRock has no direct store; no MSRP found"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://download.asrock.com/Manual/Z890%20Taichi.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 28 fact(s). Record sampled in the 2026-12-03 spot check (SPOTCHECKS.md)."
+    },
+    {
+      "source_uri": "https://www.asrock.com/mb/Intel/Z890%20Taichi/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 1 fact(s). Record sampled in the 2026-12-03 spot check (SPOTCHECKS.md)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

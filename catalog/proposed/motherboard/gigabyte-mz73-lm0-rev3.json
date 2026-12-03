@@ -1,0 +1,422 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "gigabyte-mz73-lm0-rev3",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "Gigabyte MZ73-LM0",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Gigabyte",
+    "model": "MZ73-LM0",
+    "revision": "3.x",
+    "segment": "server",
+    "platform": {
+      "value": "AMD EPYC SP5 dual-socket",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "SP5 (LGA6096)",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 2,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "System on Chip",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "AMD EPYC 9005",
+        "AMD EPYC 9004"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "With only 1 CPU installed some PCIe or memory functions might be unavailable."
+    },
+    "cpu_tdp_max": {
+      "value": 400,
+      "unit": "W",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "cTDP up to 400W"
+    },
+    "form_factor": {
+      "value": "E-ATX",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 304.8,
+        "d": 335.2
+      },
+      "unit": "mm",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 RDIMM",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 24,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "12 per socket"
+      },
+      "channels_per_socket": {
+        "value": 12,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 1,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "24 slots / (2 sockets x 12 channels)."
+      },
+      "max_capacity": {
+        "value": null,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not stated."
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "EPYC 9005",
+            "dpc": 1,
+            "module": "RDIMM/3DS, 6400-grade (QVL-specific DIMMs)",
+            "ranks": "1R/2R/3DS",
+            "mt_s": 6400,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "EPYC 9005",
+            "dpc": 1,
+            "module": "RDIMM/3DS, 5600-grade",
+            "ranks": "any",
+            "mt_s": 5600,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "EPYC 9004",
+            "dpc": 1,
+            "module": "RDIMM/3DS",
+            "ranks": "1R-16R",
+            "mt_s": 4800,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "EPYC 9005",
+            "dpc": 1,
+            "module": "MRDIMM 1:1 (post-PR, pending)",
+            "ranks": "4R",
+            "mt_s": 6400,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+        "locator": "PDF p.16, 1-4-4 Memory Population Table",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "6400 only with specific QVL DIMMs; MRDIMM 'evaluated as a post-PR feature, pending ecosystem readiness'."
+      },
+      "mrdimm": {
+        "value": "MRDIMM (1:1) 6400 listed as post-PR feature pending ecosystem readiness",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+        "locator": "PDF p.16",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "RDIMM-only."
+      },
+      "population_rules": {
+        "value": "When only one DIMM is used (per channel group) populate DIMM1; full matrix in manual 1-4-3.",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+        "locator": "PDF p.16",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "numa_notes": {
+      "value": "2 sockets: Slot_3/Slot_4 and M.2 + SlimSAS 4i on CPU_0; Slot_1/Slot_2 and the 8i storage connectors on CPU_1. A GPU in Slot_1/2 is remote to CPU_0 memory. Inter-socket link width not stated by Gigabyte.",
+      "source_uri": "https://www.gigabyte.com/Enterprise/Server-Motherboard/MZ73-LM0-rev-3x",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "Slot_4",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 0,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": "from CPU_0 (Gigabyte numbering CPU_0/CPU_1)"
+        },
+        "source_uri": "https://www.gigabyte.com/Enterprise/Server-Motherboard/MZ73-LM0-rev-3x",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Product page lists Gen5 x16; manual rev 3.0 p.10 lists Gen4 x16 for the same slots (manual title says 'PCIe Gen5') — product page used."
+      },
+      {
+        "value": {
+          "id": "Slot_3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 0,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": "from CPU_0 (Gigabyte numbering CPU_0/CPU_1)"
+        },
+        "source_uri": "https://www.gigabyte.com/Enterprise/Server-Motherboard/MZ73-LM0-rev-3x",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Product page lists Gen5 x16; manual rev 3.0 p.10 lists Gen4 x16 for the same slots (manual title says 'PCIe Gen5') — product page used."
+      },
+      {
+        "value": {
+          "id": "Slot_2",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": "from CPU_1 (Gigabyte numbering CPU_0/CPU_1)"
+        },
+        "source_uri": "https://www.gigabyte.com/Enterprise/Server-Motherboard/MZ73-LM0-rev-3x",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Product page lists Gen5 x16; manual rev 3.0 p.10 lists Gen4 x16 for the same slots (manual title says 'PCIe Gen5') — product page used."
+      },
+      {
+        "value": {
+          "id": "Slot_1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": "from CPU_1 (Gigabyte numbering CPU_0/CPU_1)"
+        },
+        "source_uri": "https://www.gigabyte.com/Enterprise/Server-Motherboard/MZ73-LM0-rev-3x",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Product page lists Gen5 x16; manual rev 3.0 p.10 lists Gen4 x16 for the same slots (manual title says 'PCIe Gen5') — product page used."
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2",
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": 0,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+        "locator": "PDF p.9, 1-2 Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "MCIO 8i",
+          "connector": "MCIO 8i",
+          "count": 2,
+          "lanes_each": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "alt_modes": [
+            "SATA (default; PCIe via BIOS)"
+          ],
+          "notes": "from CPU_1; 4x Gen5 NVMe or 16x SATA total"
+        },
+        "source_uri": "https://www.gigabyte.com/Enterprise/Server-Motherboard/MZ73-LM0-rev-3x",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "SlimSAS 4i",
+          "connector": "SlimSAS 4i (SATA)",
+          "count": 1,
+          "lanes_each": null,
+          "gen": null,
+          "root": "CPU",
+          "cpu_socket": 0,
+          "alt_modes": null,
+          "notes": "4x SATA from CPU_0"
+        },
+        "source_uri": "https://www.gigabyte.com/Enterprise/Server-Motherboard/MZ73-LM0-rev-3x",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+      "locator": "PDF p.10",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No sharing stated."
+    },
+    "bifurcation": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not transcribed."
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+      "locator": "PDF p.5, layout",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated by Gigabyte; 4 slots in consecutive positions in layout drawing → 2 double-width physically [inference]; 4 cards needs risers/single-slot cards."
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "gpu_slot_gap_positions": {
+          "Slot_1->Slot_2": 1,
+          "Slot_2->Slot_3": 1,
+          "Slot_3->Slot_4": 1
+        }
+      },
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+      "locator": "PDF p.5, layout",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "Four slots drawn at equal single pitch; numeric order assumed to be physical order."
+    },
+    "networking": {
+      "value": [
+        "2x 10GbE Broadcom BCM57416 (NCSI)",
+        "1x 1GbE management LAN"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "ASPEED AST2600",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+      "locator": "PDF p.9, 1-2 Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": [
+        "1x 24-pin ATX",
+        "2x 8-pin ATX 12V",
+        "3x 6-pin ATX 12V"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+      "locator": "PDF p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+      "https://www.gigabyte.com/Enterprise/Server-Motherboard/MZ73-LM0-rev-3x"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_e_mz73lm0_e_v3.0.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 25 fact(s). Record sampled in the 2026-12-03 spot check (SPOTCHECKS.md)."
+    },
+    {
+      "source_uri": "https://www.gigabyte.com/Enterprise/Server-Motherboard/MZ73-LM0-rev-3x",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 7 fact(s). Record sampled in the 2026-12-03 spot check (SPOTCHECKS.md)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

@@ -1,0 +1,385 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asus-rog-strix-b850-e-gaming-wifi",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "ASUS ROG STRIX B850-E GAMING WIFI",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASUS",
+    "model": "ROG STRIX B850-E GAMING WIFI",
+    "revision": "unspecified",
+    "segment": "consumer-desktop",
+    "manual": {
+      "value": "E27869 ROG STRIX B850-E GAMING WIFI User's Manual, Revised Edition V4",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor user manual used as primary source"
+    },
+    "socket": {
+      "value": "AM5",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+      "locator": "p.8",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "unit": "count",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+      "locator": "p.8",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "AMD B850",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+      "locator": "p.8",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": "AMD Ryzen 9000/8000/7000 series desktop (Socket AM5)",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+      "locator": "p.8",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "ATX",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+      "locator": "p.12",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 244
+      },
+      "unit": "mm",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+      "locator": "p.12",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "12 in x 9.6 in"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 UDIMM",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 4,
+        "unit": "count",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "DIMM slots / channels as stated in the manual"
+      },
+      "max_capacity": {
+        "value": 256,
+        "unit": "GB",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 8000,
+            "oc": true,
+            "cpu": "Ryzen 9000/8000/7000"
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "ASUS states only maximum overclocked (OC) data rates per CPU family, without DIMM count/rank; no 1DPC/2DPC table is published by the board vendor. Guaranteed rates come from the CPU vendor's population table."
+      },
+      "ecc": {
+        "value": "ECC and non-ECC unbuffered DDR5 UDIMM listed",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "vendor lists ECC UDIMM support; end-to-end ECC also needs a CPU/BIOS that enables it (not verified here). On-die ECC of non-ECC DDR5 is not system ECC."
+      },
+      "population_rules": {
+        "value": null,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "no population order found in the manual pages read"
+      }
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIEX16(G5)",
+          "mechanical": 16,
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "M.2_2",
+            "M.2_3"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "M.2_2 or M.2_3 enabled",
+              "lanes": 8
+            },
+            {
+              "when": "Ryzen 8000 series",
+              "lanes": 8,
+              "gen": 4,
+              "note": "x8 or x4 by SKU"
+            }
+          ],
+          "atx_position": 2,
+          "layout_offset_from_bottom_edge_mm": 122.5
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf p.16); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G4)",
+          "mechanical": 16,
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "chipset",
+          "root_port": null,
+          "shares_with": [
+            "M.2_4"
+          ],
+          "notes": "M.2_4 disabled while this slot operates",
+          "conditional": [],
+          "atx_position": 7,
+          "layout_offset_from_bottom_edge_mm": 20.3
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf p.16); inferred"
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2_1",
+          "gen": 5,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2242/2260/2280",
+          "shares_with": [],
+          "notes": "Ryzen 8000: PCIe 4.0 x4"
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_2",
+          "gen": 5,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2242/2260/2280/22110",
+          "shares_with": [
+            "PCIEX16(G5)"
+          ],
+          "notes": "disabled with Ryzen 8000"
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_3",
+          "gen": 5,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2280",
+          "shares_with": [
+            "PCIEX16(G5)"
+          ],
+          "notes": "disabled with Ryzen 8000"
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_4",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2280",
+          "shares_with": [
+            "PCIEX16(G4)"
+          ],
+          "notes": "disabled while PCIEX16(G4) operates"
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_5",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": [
+        "M.2_2 or M.2_3 operating: PCIEX16(G5) x8",
+        "PCIEX16(G4) operating: M.2_4 disabled"
+      ],
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+      "locator": "p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": "PCIEX16(G5): x16, or x8 with M.2_2/M.2_3 at x4 (Ryzen 9000/7000); Ryzen 8000 x8 or x4. Recommended dual VGA: PCIEX16(G5) + PCIEX16(G4) at x4",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+      "locator": "p.21",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "positions": {
+          "PCIEX16(G5)": 2,
+          "PCIEX16(G4)": 7
+        },
+        "gpu_slot_gap_positions": {
+          "PCIEX16(G5)->PCIEX16(G4)": 5
+        },
+        "gap_mm": {
+          "PCIEX16(G5)->PCIEX16(G4)": 101.6
+        }
+      },
+      "unit": "mm",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+      "locator": "p.16",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "slot positions counted on the manual's to-scale layout drawing; ATX pitch 0.8 in = 20.32 mm; a card of N slots fits above the next slot if gap >= N"
+    },
+    "max_gpus_double_width": {
+      "value": 2,
+      "unit": "count",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+      "locator": "p.16",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "x16-mechanical slots with >=2-position spacing: PCIEX16(G5)@pos2(CPU x16 max), PCIEX16(G4)@pos7(chipset x4 max); 1 of them CPU-attached; a dual-slot card in position 7 needs an 8-slot case; electrical width per slot_conditional table"
+    },
+    "networking": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not transcribed"
+    },
+    "bmc": {
+      "value": null,
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+      "locator": "p.8",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "no BMC listed in the specifications summary"
+    },
+    "power_connectors": {
+      "value": {
+        "atx_24pin": 1,
+        "eps_8pin": 2,
+        "eps_4pin": 0,
+        "pcie_aux": 0
+      },
+      "unit": "count",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "2 x 8-pin +12V CPU"
+    },
+    "price": {
+      "value": null,
+      "unit": "USD",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "ASUS US store page returned no price on 2026-12-03"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_B850-E_GAMING_WIFI/E27869_ROG_STRIX_B850-E_GAMING_WIFI_EM_V4_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 28 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

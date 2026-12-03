@@ -1,0 +1,452 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asus-pro-ws-trx50-sage-wifi-a",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "ASUS Pro WS TRX50-SAGE WIFI A",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASUS",
+    "model": "Pro WS TRX50-SAGE WIFI A",
+    "revision": null,
+    "segment": "workstation",
+    "platform": {
+      "value": "AMD Threadripper sTR5 / TRX50",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+      "locator": "PDF p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "sTR5",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+      "locator": "PDF p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+      "locator": "PDF p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "AMD TRX50",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+      "locator": "PDF p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "Ryzen Threadripper PRO 9000 WX",
+        "Ryzen Threadripper PRO 7000 WX",
+        "Ryzen Threadripper 9000",
+        "Ryzen Threadripper 7000"
+      ],
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+      "locator": "PDF p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "TR 9000 boot may take longer (memory calibration)."
+    },
+    "cpu_tdp_max": {
+      "value": null,
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+      "locator": "PDF p.9",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated."
+    },
+    "form_factor": {
+      "value": "SSI CEB",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+      "locator": "PDF p.13",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 280
+      },
+      "unit": "mm",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+      "locator": "PDF p.13",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "12 x 11 inch."
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 ECC Registered (RDIMM)",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+        "locator": "PDF p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 4,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+        "locator": "PDF p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 4,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+        "locator": "PDF p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Block diagram channels A,C,E,G."
+      },
+      "dimms_per_channel": {
+        "value": 1,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+        "locator": "PDF p.67, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "max_capacity": {
+        "value": null,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+        "locator": "PDF p.9",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not stated; depends on CPU/QVL."
+      },
+      "speed_by_population": {
+        "value": null,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+        "locator": "PDF p.9",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "ASUS defers speed/DIMM count to the CPU/Memory support list."
+      },
+      "mrdimm": {
+        "value": null,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+        "locator": "PDF p.9",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not listed."
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+        "locator": "PDF p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "population_rules": {
+        "value": {
+          "1": [
+            "A"
+          ],
+          "2": [
+            "A",
+            "E"
+          ],
+          "4": [
+            "A",
+            "C",
+            "G",
+            "E"
+          ]
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+        "locator": "PDF p.21, Memory configurations",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Manual does not describe NUMA/NPS options."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIEX16(G5)_1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 1,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+        "locator": "PDF p.67, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_2",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 3,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+        "locator": "PDF p.67, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 5,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+        "locator": "PDF p.67, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G4)_1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 7,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+        "locator": "PDF p.67, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2_1",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2242/2260/2280",
+          "shares_with": null,
+          "notes": "PCIe 4.0 x4 only with non-PRO Threadripper 7000"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+        "locator": "PDF p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_2",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2242/2260/2280",
+          "shares_with": null,
+          "notes": "PCIe 4.0 x4 only with non-PRO Threadripper 7000"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+        "locator": "PDF p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_3",
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "chipset",
+          "cpu_socket": null,
+          "size": "2280",
+          "shares_with": "SlimSAS_2",
+          "notes": "MUX (Q-SW) with SlimSAS_2"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+        "locator": "PDF p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_4",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2242/2260/2280",
+          "shares_with": null,
+          "notes": "Listed under Threadripper PRO 9000/7000 WX only"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+        "locator": "PDF p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "SlimSAS_1",
+          "connector": "SlimSAS x4",
+          "count": 1,
+          "lanes_each": 4,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": "Listed under TR PRO WX CPUs; block diagram PCIe 4.0 x4 from CPU side"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+        "locator": "PDF p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "SlimSAS_2",
+          "connector": "SlimSAS x4",
+          "count": 1,
+          "lanes_each": 4,
+          "gen": 4,
+          "root": "chipset",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": "shares bandwidth with M.2_3"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+        "locator": "PDF p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": "M.2_3 and SlimSAS_2 share chipset bandwidth (MUX). 'Connectors with shared bandwidth' page shows Configuration 1 (default): all four x16 slots at x16. M.2_1/M.2_2 drop to Gen4 with non-PRO TR 7000. M.2_4 and SlimSAS_1 listed for PRO WX CPUs.",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+      "locator": "PDF p.15); https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf (PDF p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": {
+        "PCIEX16(G5)_1": "x4+x4+x4+x4",
+        "PCIEX16(G5)_2": "x4+x4+x4+x4",
+        "PCIEX16(G5)_3": "x4+x4+x4+x4",
+        "PCIEX16(G4)_1": "x4+x4+x4+x4"
+      },
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+      "locator": "PDF p.23",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+      "locator": "PDF p.22",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Manual has no 'Recommended VGA configuration' table (unlike the earlier revision). Four x16 slots at two-slot spacing in layout."
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "gpu_slot_gap_positions": {
+          "1->2": 2,
+          "2->3": 2,
+          "3->4": 2
+        }
+      },
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+      "locator": "PDF p.22, expansion slot drawing",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "Evenly spaced every second position in drawing; ATX pitch assumed."
+    },
+    "networking": {
+      "value": [
+        "Marvell AQtion 10GbE (PCIe 3.0 x2)",
+        "Intel I226-LM 2.5GbE",
+        "Wi-Fi 7 Realtek RTL8922AE + BT 5.4"
+      ],
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+      "locator": "PDF p.9); https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf (PDF p.67, Appendix block diagram",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "None onboard; BMC_HEADER for optional ASUS IPMI card",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+      "locator": "PDF p.15",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": [
+        "1x 24-pin main",
+        "1x 4-pin to 24-pin main",
+        "2x 8-pin +12V CPU",
+        "2x 8-pin PCIe-to-CPU",
+        "1x 6-pin PCIe",
+        "1x 8-pin PCIe"
+      ],
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+      "locator": "PDF p.11",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+      "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-trx50-sage-wifi-a/techspec/"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_TRX50-SAGE_WIFI_A/E26245_Pro_WS_TRX50-SAGE_WIFI_A_EM_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 35 fact(s)."
+    },
+    {
+      "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-trx50-sage-wifi-a/techspec/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Listed as a record source on 2026-12-03; no single fact cites it."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}
