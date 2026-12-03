@@ -1,0 +1,144 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "nvidia-rtx-5090-fe",
+  "kind": "gpu",
+  "tier": "T2",
+  "name": "NVIDIA GeForce RTX 5090 Founders Edition",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "NVIDIA",
+    "model": "GeForce RTX 5090 Founders Edition",
+    "vram_gb": {
+      "value": 32,
+      "unit": "GB",
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+      "locator": "specs table 'Standard Memory Config'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "32 GB GDDR7, 512-bit"
+    },
+    "memory_bandwidth_gbs": {
+      "value": null,
+      "unit": "GB/s",
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "spec table gives bus width only, no data rate or GB/s"
+    },
+    "pcie": {
+      "value": {
+        "gen": 5,
+        "lanes": 16
+      },
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+      "locator": "specs table 'PCI Express Gen 5: Yes'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "x16 width is the card edge connector [inferred from FE design]"
+    },
+    "board_power_w": {
+      "value": 575,
+      "unit": "W",
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+      "locator": "specs table 'Total Graphics Power (W)'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "required_system_power_w": {
+      "value": 1000,
+      "unit": "W",
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+      "locator": "specs table 'Required System Power (W)', footnote 5",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "single-card system with a Ryzen 9 9950X per footnote. The same page's 'Prepare your system' section says '850W Minimum' and '3x PCIe 8-pin or 1x 450W cable', which conflicts with the spec table; the stricter spec-table values (also in the FE user guide cited by BUILD_MODEL.md) are used"
+    },
+    "power_options": {
+      "value": [
+        {
+          "v12x6": 1,
+          "min_cable_w": 600
+        },
+        {
+          "pcie8_cables": 4
+        }
+      ],
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+      "locator": "specs table 'Supplementary Power Connectors'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "'4x PCIe 8-pin cables (adapter in box) OR 1x 600 W PCIe Gen 5 cable'"
+    },
+    "length_mm": {
+      "value": 304,
+      "unit": "mm",
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+      "locator": "specs table 'Card Dimensions'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "width (height above slot) 137 mm"
+    },
+    "height_mm": {
+      "value": 137,
+      "unit": "mm",
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+      "locator": "specs table 'Card Dimensions'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "plan 36 mm extra for power cables per the same page"
+    },
+    "thickness_slots": {
+      "value": 2,
+      "unit": "slots",
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+      "locator": "specs table 'Slot: 2-Slot'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "clearance_slots": {
+      "value": 3,
+      "unit": "slots",
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+      "locator": "'Check your case: Three unused expansion slots ... 3-slot card (61mm)'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "installation clearance, not marketed thickness"
+    },
+    "thermal": {
+      "value": "active (double flow-through)",
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+      "locator": "'Double Flow Through Founders Edition Design'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": {
+        "amount": 1999.0,
+        "currency": "USD",
+        "price_type": "launch_msrp",
+        "availability": null
+      },
+      "source_uri": "https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics",
+      "locator": "'available on Jan. 30 at $1,999'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "launch price announced 2025-01-06; the NVIDIA page's shop block shows a placeholder and marketplace.nvidia.com returned HTTP 403, so no current offer was observed"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 11 fact(s)."
+    },
+    {
+      "source_uri": "https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "kingston-ksm64r52bd4-64md",
+  "kind": "memory_module",
+  "tier": "T2",
+  "name": "Kingston Server Premier KSM64R52BD4-64MD",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Kingston",
+    "model": "Server Premier KSM64R52BD4-64MD",
+    "module_type": {
+      "value": "RDIMM",
+      "source_uri": "https://www.kingston.com/Datasheets/KSM64R52BD4-64MD.pdf",
+      "locator": "p.1 ('PC5-6400 CL52 Registered EC8 288-Pin DIMM')",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "ddr": {
+      "value": "DDR5",
+      "source_uri": "https://www.kingston.com/Datasheets/KSM64R52BD4-64MD.pdf",
+      "locator": "p.1",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "capacity_gb": {
+      "value": 64,
+      "unit": "GB",
+      "source_uri": "https://www.kingston.com/Datasheets/KSM64R52BD4-64MD.pdf",
+      "locator": "p.1 ('64GB 2Rx4 8G x 80-Bit')",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "ranks": {
+      "value": 2,
+      "unit": "count",
+      "source_uri": "https://www.kingston.com/Datasheets/KSM64R52BD4-64MD.pdf",
+      "locator": "p.1 ('2Rx4')",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "rated_mts": {
+      "value": 6400,
+      "unit": "MT/s",
+      "source_uri": "https://www.kingston.com/Datasheets/KSM64R52BD4-64MD.pdf",
+      "locator": "p.1 ('DDR5-6400 CL52')",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "payload_bits": {
+      "value": 64,
+      "unit": "bit",
+      "source_uri": "https://www.kingston.com/Datasheets/KSM64R52BD4-64MD.pdf",
+      "locator": "p.1 ('8G x 80-Bit', EC8)",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "80 bits = 64 payload + 16 ECC bits; ECC bits carry no payload"
+    },
+    "ecc": {
+      "value": true,
+      "source_uri": "https://www.kingston.com/Datasheets/KSM64R52BD4-64MD.pdf",
+      "locator": "p.1 ('ECC')",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": {
+        "amount": 3066.99,
+        "currency": "USD",
+        "price_type": "offer",
+        "availability": null
+      },
+      "source_uri": "https://www.cdw.com/product/p/8229342",
+      "locator": "Mfg # KSM64R52BD4-64MD",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "CDW advertised price per module (list $4,290.00); 'Sign in for your price'"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.kingston.com/Datasheets/KSM64R52BD4-64MD.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 7 fact(s)."
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/8229342",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

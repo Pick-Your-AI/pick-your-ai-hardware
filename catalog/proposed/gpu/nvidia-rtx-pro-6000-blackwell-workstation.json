@@ -1,0 +1,145 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "nvidia-rtx-pro-6000-blackwell-workstation",
+  "kind": "gpu",
+  "tier": "T2",
+  "name": "NVIDIA (PNY channel SKU VCNRTXPRO6000B-PB) RTX PRO 6000 Blackwell Workstation Edition",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "NVIDIA (PNY channel SKU VCNRTXPRO6000B-PB)",
+    "model": "RTX PRO 6000 Blackwell Workstation Edition",
+    "vram_gb": {
+      "value": 96,
+      "unit": "GB",
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/rtx-pro-6000-blackwell-workstation-edition/workstation-blackwell-rtx-pro-6000-workstation-edition-nvidia-us-3519208-web.pdf",
+      "locator": "p.3",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "96 GB GDDR7 with ECC"
+    },
+    "memory_bandwidth_gbs": {
+      "value": 1792,
+      "unit": "GB/s",
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/rtx-pro-6000-blackwell-workstation-edition/workstation-blackwell-rtx-pro-6000-workstation-edition-nvidia-us-3519208-web.pdf",
+      "locator": "p.3",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "pcie": {
+      "value": {
+        "gen": 5,
+        "lanes": 16
+      },
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/rtx-pro-6000-blackwell-workstation-edition/workstation-blackwell-rtx-pro-6000-workstation-edition-nvidia-us-3519208-web.pdf",
+      "locator": "p.3 ('System Interface PCIe 5.0 x16')",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "board_power_w": {
+      "value": 600,
+      "unit": "W",
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/rtx-pro-6000-blackwell-workstation-edition/workstation-blackwell-rtx-pro-6000-workstation-edition-nvidia-us-3519208-web.pdf",
+      "locator": "p.3 ('Total board power: 600 W')",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "required_system_power_w": {
+      "value": null,
+      "unit": "W",
+      "source_uri": "https://www.pny.com/nvidia-rtx-pro-6000-blackwell-ws",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "no minimum system PSU found on the datasheet or PNY page"
+    },
+    "power_options": {
+      "value": [
+        {
+          "v12x6": 1,
+          "min_cable_w": 600
+        }
+      ],
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/rtx-pro-6000-blackwell-workstation-edition/workstation-blackwell-rtx-pro-6000-workstation-edition-nvidia-us-3519208-web.pdf",
+      "locator": "p.3 ('Power Connector 1x PCIe CEM5 16-pin'); https://www.pny.com/nvidia-rtx-pro-6000-blackwell-ws",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "no in-box 8-pin adapter is stated on either page, so only a PSU-native 12V-2x6 cable is accepted; min_cable_w = board power [inferred]"
+    },
+    "length_mm": {
+      "value": 304.8,
+      "unit": "mm",
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/rtx-pro-6000-blackwell-workstation-edition/workstation-blackwell-rtx-pro-6000-workstation-edition-nvidia-us-3519208-web.pdf",
+      "locator": "p.3 ('5.4\" H x 12\" L, dual slot, extended height')",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "12 in converted"
+    },
+    "height_mm": {
+      "value": 137.2,
+      "unit": "mm",
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/rtx-pro-6000-blackwell-workstation-edition/workstation-blackwell-rtx-pro-6000-workstation-edition-nvidia-us-3519208-web.pdf",
+      "locator": "p.3",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "5.4 in converted"
+    },
+    "thickness_slots": {
+      "value": 2,
+      "unit": "slots",
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/rtx-pro-6000-blackwell-workstation-edition/workstation-blackwell-rtx-pro-6000-workstation-edition-nvidia-us-3519208-web.pdf",
+      "locator": "p.3 ('dual slot')",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "clearance_slots": {
+      "value": 2,
+      "unit": "slots",
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/rtx-pro-6000-blackwell-workstation-edition/workstation-blackwell-rtx-pro-6000-workstation-edition-nvidia-us-3519208-web.pdf",
+      "locator": "p.3",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "no extra clearance slot stated; marketed thickness used"
+    },
+    "thermal": {
+      "value": "active (double flow-through)",
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/rtx-pro-6000-blackwell-workstation-edition/workstation-blackwell-rtx-pro-6000-workstation-edition-nvidia-us-3519208-web.pdf",
+      "locator": "p.3 ('Thermal Solution Double-flow-through')",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": {
+        "amount": 17135.99,
+        "currency": "USD",
+        "price_type": "offer",
+        "availability": null
+      },
+      "source_uri": "https://www.cdw.com/product/p/8326705",
+      "locator": "Mfg # VCNRTXPRO6000B-PB",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "CDW advertised price (list $19,999.00); 'Sign in for your price'"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/rtx-pro-6000-blackwell-workstation-edition/workstation-blackwell-rtx-pro-6000-workstation-edition-nvidia-us-3519208-web.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 10 fact(s)."
+    },
+    {
+      "source_uri": "https://www.pny.com/nvidia-rtx-pro-6000-blackwell-ws",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 1 fact(s)."
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/8326705",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

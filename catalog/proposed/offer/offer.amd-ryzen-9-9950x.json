@@ -1,0 +1,34 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "offer.amd-ryzen-9-9950x",
+  "kind": "offer",
+  "tier": "T2",
+  "name": "Price observation: AMD Ryzen 9 9950X",
+  "version": "2026-12-03",
+  "spec": {
+    "item_ref": "amd-ryzen-9-9950x",
+    "price": {
+      "value": {
+        "amount": 697.99,
+        "currency": "USD",
+        "price_type": "offer",
+        "availability": null
+      },
+      "source_uri": "https://www.cdw.com/product/p/8067000",
+      "locator": "Mfg # 100-100001277WOF, boxed without cooler",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "CDW advertised price"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.cdw.com/product/p/8067000",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

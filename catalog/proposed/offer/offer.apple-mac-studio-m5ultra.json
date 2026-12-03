@@ -1,0 +1,33 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "offer.apple-mac-studio-m5ultra",
+  "kind": "offer",
+  "tier": "T2",
+  "name": "Price observation: Mac Studio (M5 Ultra 30c CPU/64c GPU, 96GB, 1TB)",
+  "version": "2026-12-03",
+  "spec": {
+    "item_ref": "apple-mac-studio-m5ultra",
+    "price": {
+      "value": {
+        "amount": 5499.0,
+        "currency": "USD",
+        "price_type": "offer",
+        "availability": null
+      },
+      "source_uri": "https://www.apple.com/shop/buy-mac/mac-studio",
+      "checked_at": "2026-12-02",
+      "basis": "inferred",
+      "note": "lowest listed configuration price (\"from\"); Apple US online store; copied from the linked onprem.json record (apple-mac-studio-m5ultra); [INFERENCE] the two M5 Ultra prices on the page; base listed config is 'M5 Ultra 30-core CPU, 64-core GPU, 96GB, 1TB'; 512GB memory BTO price not captured"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.apple.com/shop/buy-mac/mac-studio",
+      "checked_at": "2026-12-02",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}
