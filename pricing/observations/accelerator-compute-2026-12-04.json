@@ -2,8 +2,8 @@
   "schema_version": "proposed-0.1",
   "contract_status": "proposed",
   "id": "hw-price-observations-2026-12-04",
-  "captured_at": "2026-12-04T00:34:00Z",
-  "notes": "Additive to research PR #532 (t2-accelerator-retail-2026-12-03, t2-compute-gpu-hour-2026-12-03) and hardware PR #2 (catalog/proposed gpu price facts). Observations those PRs already hold are referenced from pricing/coverage.json, not repeated here. Times are UTC; retailer and newsroom page reads are recorded to the minute.",
+  "captured_at": "2026-12-04T00:44:29Z",
+  "notes": "Additive to research PR #532 (t2-accelerator-retail-2026-12-03, t2-compute-gpu-hour-2026-12-03) and hardware PR #2 (catalog/proposed gpu price facts). Observations those PRs already hold are referenced from pricing/coverage.json, not repeated here. Times are UTC; retailer and newsroom page reads are recorded to the minute. Retail offers record seller type, seller SKU and condition as shown; an advertised offer is not a completed sale.",
   "observations": [
     {
       "id": "unavailable.nvidia-a100-80gb.central-computer.2026-12-04",
@@ -13,7 +13,10 @@
       "price": null,
       "unit": "card",
       "region": "US",
-      "seller": {"name": "Central Computer", "domain": "centralcomputer.com"},
+      "seller": {
+        "name": "Central Computer",
+        "domain": "centralcomputer.com"
+      },
       "product_observed": "PNY NVA100TCGPU80-KIT, NVIDIA A100 80GB PCIe 4.0 dual slot 250W",
       "availability": "call_for_price",
       "observed_at": "2026-12-04T00:33:00Z",
@@ -33,7 +36,10 @@
       "price": null,
       "unit": "card",
       "region": "US",
-      "seller": {"name": "CDW", "domain": "cdw.com"},
+      "seller": {
+        "name": "CDW",
+        "domain": "cdw.com"
+      },
       "product_observed": null,
       "availability": "not_listed",
       "observed_at": "2026-12-04T00:33:00Z",
@@ -44,6 +50,36 @@
       ]
     },
     {
+      "id": "retail.nvidia-a100-80gb.sabrepc.2026-12-04",
+      "catalog_item_id": "nvidia-a100-80gb",
+      "catalog_item_version": "2026-10-18",
+      "kind": "retail_offer",
+      "price": {
+        "amount": "16535.00",
+        "currency": "USD"
+      },
+      "unit": "card",
+      "region": "US",
+      "seller": {
+        "name": "SabrePC",
+        "domain": "sabrepc.com"
+      },
+      "seller_type": "retailer_first_party",
+      "seller_sku": "NVD-900-21001-0020-100-00",
+      "condition": "not_stated",
+      "product_observed": "NVIDIA 900-21001-0020-100 A100 Graphic Card, 2x slot, 80 GB, PCIe 4.0 x16 (add-in board, not the SXM4 module used in p4de)",
+      "availability": "out_of_stock",
+      "observed_at": "2026-12-04T00:43:00Z",
+      "source_uri": "https://www.sabrepc.com/900-21001-0020-100-NVIDIA-S5216783",
+      "locator": "product header 'MPN: 900-21001-0020-100 Out of Stock ... $16,535.00'; page meta price 16535, availability false",
+      "conditions": [
+        "Advertised price on an out-of-stock listing; not a completed sale and not proof the card can be bought at this price.",
+        "The page states no condition (new/used/refurbished) and no explicit currency code; '$' on the US storefront is read as USD.",
+        "Page text: 'Non-cancelable and non-returnable'; 'B2B pricing options' offered separately (not recorded).",
+        "One seller only; does not establish general availability or the lowest price."
+      ]
+    },
+    {
       "id": "unavailable.nvidia-geforce-rtx-4090.central-computer.2026-12-04",
       "catalog_item_id": "nvidia-geforce-rtx-4090",
       "catalog_item_version": "2026-10-18",
@@ -51,7 +87,10 @@
       "price": null,
       "unit": "card",
       "region": "US",
-      "seller": {"name": "Central Computer", "domain": "centralcomputer.com"},
+      "seller": {
+        "name": "Central Computer",
+        "domain": "centralcomputer.com"
+      },
       "product_observed": null,
       "availability": "not_listed",
       "observed_at": "2026-12-04T00:33:00Z",
@@ -70,7 +109,10 @@
       "price": null,
       "unit": "card",
       "region": "US",
-      "seller": {"name": "CDW", "domain": "cdw.com"},
+      "seller": {
+        "name": "CDW",
+        "domain": "cdw.com"
+      },
       "product_observed": null,
       "availability": "not_listed",
       "observed_at": "2026-12-04T00:33:00Z",
@@ -81,14 +123,41 @@
       ]
     },
     {
+      "id": "unavailable.nvidia-geforce-rtx-4090.dell.2026-12-04",
+      "catalog_item_id": "nvidia-geforce-rtx-4090",
+      "catalog_item_version": "2026-10-18",
+      "kind": "unavailable",
+      "price": null,
+      "unit": "card",
+      "region": "US",
+      "seller": {
+        "name": "Dell",
+        "domain": "dell.com"
+      },
+      "product_observed": "PNY NVIDIA GeForce RTX 4090 24 GB GDDR6X (Dell item AC405859)",
+      "availability": "not_listed",
+      "observed_at": "2026-12-04T00:44:00Z",
+      "source_uri": "https://dell.com/en-us/shop/pny-nvidia-geforce-rtx-4090-graphic-card-24-gb-gddr6x/apd/ac405859/graphic-video-cards",
+      "locator": "product URL redirects (2 hops) to https://www.dell.com/en-us/shop/accessories?showMessage=1",
+      "conditions": [
+        "The product page no longer resolves; Dell shows its generic accessories page instead."
+      ]
+    },
+    {
       "id": "msrp.nvidia-geforce-rtx-4090.nvidia-newsroom.2022-09-20",
       "catalog_item_id": "nvidia-geforce-rtx-4090",
       "catalog_item_version": "2026-10-18",
       "kind": "launch_msrp",
-      "price": {"amount": "1599", "currency": "USD"},
+      "price": {
+        "amount": "1599",
+        "currency": "USD"
+      },
       "unit": "card",
       "region": "US",
-      "seller": {"name": "NVIDIA (manufacturer announcement)", "domain": "nvidianews.nvidia.com"},
+      "seller": {
+        "name": "NVIDIA (manufacturer announcement)",
+        "domain": "nvidianews.nvidia.com"
+      },
       "product_observed": "GeForce RTX 4090, launch starting price",
       "availability": "announced",
       "announced_on": "2022-09-20",
@@ -105,10 +174,16 @@
       "catalog_item_id": "nvidia-geforce-rtx-5080",
       "catalog_item_version": "2026-10-18",
       "kind": "launch_msrp",
-      "price": {"amount": "999", "currency": "USD"},
+      "price": {
+        "amount": "999",
+        "currency": "USD"
+      },
       "unit": "card",
       "region": "US",
-      "seller": {"name": "NVIDIA (manufacturer announcement)", "domain": "nvidianews.nvidia.com"},
+      "seller": {
+        "name": "NVIDIA (manufacturer announcement)",
+        "domain": "nvidianews.nvidia.com"
+      },
       "product_observed": "GeForce RTX 5080, launch price",
       "availability": "announced",
       "announced_on": "2025-01-06",
@@ -124,10 +199,16 @@
       "catalog_item_id": "nvidia-geforce-rtx-5070-ti",
       "catalog_item_version": "2026-10-18",
       "kind": "launch_msrp",
-      "price": {"amount": "749", "currency": "USD"},
+      "price": {
+        "amount": "749",
+        "currency": "USD"
+      },
       "unit": "card",
       "region": "US",
-      "seller": {"name": "NVIDIA (manufacturer announcement)", "domain": "nvidianews.nvidia.com"},
+      "seller": {
+        "name": "NVIDIA (manufacturer announcement)",
+        "domain": "nvidianews.nvidia.com"
+      },
       "product_observed": "GeForce RTX 5070 Ti, launch price",
       "availability": "announced",
       "announced_on": "2025-01-06",
@@ -143,10 +224,16 @@
       "catalog_item_id": "nvidia-geforce-rtx-5070",
       "catalog_item_version": "2026-10-18",
       "kind": "launch_msrp",
-      "price": {"amount": "549", "currency": "USD"},
+      "price": {
+        "amount": "549",
+        "currency": "USD"
+      },
       "unit": "card",
       "region": "US",
-      "seller": {"name": "NVIDIA (manufacturer announcement)", "domain": "nvidianews.nvidia.com"},
+      "seller": {
+        "name": "NVIDIA (manufacturer announcement)",
+        "domain": "nvidianews.nvidia.com"
+      },
       "product_observed": "GeForce RTX 5070, launch price",
       "availability": "announced",
       "announced_on": "2025-01-06",
@@ -162,10 +249,16 @@
       "catalog_item_id": "nvidia-geforce-rtx-5060-ti-16gb",
       "catalog_item_version": "2026-10-18",
       "kind": "launch_msrp",
-      "price": {"amount": "429", "currency": "USD"},
+      "price": {
+        "amount": "429",
+        "currency": "USD"
+      },
       "unit": "card",
       "region": "US",
-      "seller": {"name": "NVIDIA (manufacturer announcement)", "domain": "nvidianews.nvidia.com"},
+      "seller": {
+        "name": "NVIDIA (manufacturer announcement)",
+        "domain": "nvidianews.nvidia.com"
+      },
       "product_observed": "GeForce RTX 5060 Ti 16GB, launch price",
       "availability": "announced",
       "announced_on": "2025-04-15",
@@ -181,10 +274,16 @@
       "catalog_item_id": "nvidia-geforce-rtx-5060-ti-8gb",
       "catalog_item_version": "2026-10-18",
       "kind": "launch_msrp",
-      "price": {"amount": "379", "currency": "USD"},
+      "price": {
+        "amount": "379",
+        "currency": "USD"
+      },
       "unit": "card",
       "region": "US",
-      "seller": {"name": "NVIDIA (manufacturer announcement)", "domain": "nvidianews.nvidia.com"},
+      "seller": {
+        "name": "NVIDIA (manufacturer announcement)",
+        "domain": "nvidianews.nvidia.com"
+      },
       "product_observed": "GeForce RTX 5060 Ti 8GB, launch price",
       "availability": "announced",
       "announced_on": "2025-04-15",
@@ -200,10 +299,16 @@
       "catalog_item_id": "nvidia-geforce-rtx-5060",
       "catalog_item_version": "2026-10-18",
       "kind": "launch_msrp",
-      "price": {"amount": "299", "currency": "USD"},
+      "price": {
+        "amount": "299",
+        "currency": "USD"
+      },
       "unit": "card",
       "region": "US",
-      "seller": {"name": "NVIDIA (manufacturer announcement)", "domain": "nvidianews.nvidia.com"},
+      "seller": {
+        "name": "NVIDIA (manufacturer announcement)",
+        "domain": "nvidianews.nvidia.com"
+      },
       "product_observed": "GeForce RTX 5060, launch price",
       "availability": "announced",
       "announced_on": "2025-04-15",
@@ -219,18 +324,25 @@
       "catalog_item_id": "aws-ec2-g6e-xlarge-us-east-1",
       "catalog_item_version": "2026-10-16",
       "kind": "instance_hour",
-      "price": {"amount": "1.861", "currency": "USD"},
+      "price": {
+        "amount": "1.861",
+        "currency": "USD"
+      },
       "unit": "instance_hour",
       "region": "us-east-1",
-      "seller": {"name": "Amazon Web Services", "domain": "aws.amazon.com"},
+      "seller": {
+        "name": "Amazon Web Services",
+        "domain": "aws.amazon.com"
+      },
       "product_observed": "EC2 g6e.xlarge, On-Demand, Linux, shared tenancy, no pre-installed software",
       "availability": "on_demand_published",
       "gpus_per_instance": 1,
-      "observed_at": "2026-12-04T00:33:23Z",
-      "source_uri": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/us-east-1/index.csv",
-      "locator": "offer version 20261203190139 (published 2026-12-03T19:01:39Z); SKU HEU7PA78QPB8SDYY; rate code HEU7PA78QPB8SDYY.JRTCKXETXF.6YS6EN2CT7; 'Hrs' unit; GPU column 1",
+      "observed_at": "2026-12-04T00:43:28Z",
+      "source_uri": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/20261203190139/us-east-1/index.csv",
+      "locator": "immutable offer version 20261203190139 (published 2026-12-03T19:01:39Z); SKU HEU7PA78QPB8SDYY; rate code HEU7PA78QPB8SDYY.JRTCKXETXF.6YS6EN2CT7; 'Hrs' unit; GPU column 1",
       "vendor_effective_date": "2026-12-01",
       "conditions": [
+        "Version index https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/index.json lists 20261203190139 as currentVersion, versionEffectiveBeginDate 2026-12-01T00:00:00Z; the same rate was first read from the current/ alias at 2026-12-04T00:33:23Z.",
         "Published list rate, not a quote: excludes EBS, data transfer, tax and Savings Plan or Reserved discounts.",
         "Capacity availability in any zone is not established by the price list.",
         "Same amount as research PR #532 rate aws-ec2-g6e-xlarge-us-east-1-ondemand-2026-12-03 (offer version 20261201195509)."
@@ -241,18 +353,25 @@
       "catalog_item_id": "aws-ec2-p4de-24xlarge-us-east-1",
       "catalog_item_version": "2026-10-18",
       "kind": "instance_hour",
-      "price": {"amount": "27.44705", "currency": "USD"},
+      "price": {
+        "amount": "27.44705",
+        "currency": "USD"
+      },
       "unit": "instance_hour",
       "region": "us-east-1",
-      "seller": {"name": "Amazon Web Services", "domain": "aws.amazon.com"},
+      "seller": {
+        "name": "Amazon Web Services",
+        "domain": "aws.amazon.com"
+      },
       "product_observed": "EC2 p4de.24xlarge, On-Demand, Linux, shared tenancy, no pre-installed software",
       "availability": "on_demand_published",
       "gpus_per_instance": 8,
-      "observed_at": "2026-12-04T00:33:23Z",
-      "source_uri": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/us-east-1/index.csv",
-      "locator": "offer version 20261203190139 (published 2026-12-03T19:01:39Z); SKU 9YGSXBKY3DFY79G8; rate code 9YGSXBKY3DFY79G8.JRTCKXETXF.6YS6EN2CT7; 'Hrs' unit; GPU column 8",
+      "observed_at": "2026-12-04T00:43:28Z",
+      "source_uri": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/20261203190139/us-east-1/index.csv",
+      "locator": "immutable offer version 20261203190139 (published 2026-12-03T19:01:39Z); SKU 9YGSXBKY3DFY79G8; rate code 9YGSXBKY3DFY79G8.JRTCKXETXF.6YS6EN2CT7; 'Hrs' unit; GPU column 8",
       "vendor_effective_date": "2026-12-01",
       "conditions": [
+        "Version index https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/index.json lists 20261203190139 as currentVersion, versionEffectiveBeginDate 2026-12-01T00:00:00Z; the same rate was first read from the current/ alias at 2026-12-04T00:33:23Z.",
         "Published list rate, not a quote: excludes EBS, data transfer, tax and Savings Plan, Reserved or Capacity Block pricing.",
         "Billed per instance: the 8 GPUs cannot be rented one at a time, so a per-GPU-hour figure is derived, never a purchasable unit.",
         "Capacity availability in any zone is not established by the price list.",

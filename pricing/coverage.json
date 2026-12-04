@@ -334,5 +334,21 @@
       "currency": "USD",
       "availability": "on_demand_published"
     }
+  ],
+  "unverified_leads": [
+    {
+      "catalog_item_id": "nvidia-a100-80gb",
+      "reported_by": "lead review of #48 (2026-12-04)",
+      "source_uri": "https://www.serversupply.com/GPU/EXPANSION%20MODULE/APPLICATION%20ACCELERATOR/NVIDIA/900-21001-0020-100_395853.htm",
+      "reported": "USD 25,775.00, 'brand new', NVIDIA part 900-21001-0020-100 (PCIe add-in board), US seller",
+      "why_unverified": "HTTP 403 to a plain request at 2026-12-04T00:42:57Z and the automated fetch was refused; not worked around. Not counted as coverage until read and recorded as an observation."
+    },
+    {
+      "catalog_item_id": "nvidia-geforce-rtx-4090",
+      "reported_by": "lead review of #48 (2026-12-04)",
+      "source_uri": "https://www.newegg.com/pny-technologies-inc-verto-vcg409024tfxpb1-geforce-rtx-4090-24gb-graphics-card-triple-fans/p/N82E16814133849",
+      "reported": "USD 4,999.00 for PNY VCG409024TFXPB1 (add-in board), sold and shipped by marketplace seller Alliance Group (USA), not by Newegg",
+      "why_unverified": "HTTP 403 to a plain request at 2026-12-04T00:42:57Z and the automated fetch was refused; not worked around. A marketplace advertised offer, not a Newegg first-party price or a completed sale. Not counted as coverage until read and recorded as an observation."
+    }
   ]
 }
