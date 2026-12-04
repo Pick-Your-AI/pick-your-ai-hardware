@@ -17,7 +17,7 @@ Tracked in internal-discussion:
 - #45 Add PC build component types
 - #46 Add the missing accelerator spec fields
 - #47 Add non-NVIDIA accelerator records
-- #48 Record retail prices and GPU-hour rates
+- #48 Record retail prices and GPU-hour rates: [`pricing/`](pricing/README.md)
 - #49 Link benchmark measurements to catalog items
 - #24 Hardware vendor research (CES)
 
