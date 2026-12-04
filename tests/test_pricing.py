@@ -66,7 +66,7 @@ class RepositoryData(unittest.TestCase):
         self.assertEqual(pricing.check_v1_pricebook(pb), [])
         ids = {r["id"] for r in rates}
         self.assertFalse(any(i.startswith("unavailable.") for i in ids))
-        self.assertEqual(sum(s.endswith("(never exported as zero)") for s in skipped), 4)
+        self.assertEqual(sum(s.endswith("(never exported as zero)") for s in skipped), 5)
         self.assertTrue(all(r["unit_price"]["amount"] != "0" for r in rates))
 
     def test_p4de_per_gpu_hour_is_derived_and_labelled(self):
@@ -89,6 +89,28 @@ class RepositoryData(unittest.TestCase):
         self.assertEqual(len(msrp), 7)
         for r in msrp:
             self.assertTrue(any("NOT an observed retail price" in c for c in r["conditions"]), r["id"])
+
+    def test_retail_offer_export_states_basis_seller_and_condition(self):
+        rates, _ = pricing.to_v1_rates(self.obs)
+        r = next(r for r in rates if r["id"] == "retail.nvidia-a100-80gb.sabrepc.2026-12-04")
+        label = next(c for c in r["conditions"] if c.startswith("Price observation kind"))
+        for fragment in ("not a completed sale", "retailer selling directly", "NVD-900-21001-0020-100-00",
+                         "condition: not stated", "out_of_stock"):
+            self.assertIn(fragment, label)
+        self.assertEqual(r["unit_price"], {"amount": "16535.00", "currency": "USD"})
+
+    def test_unverified_leads_never_count_as_coverage(self):
+        rows = {r["catalog_item_id"]: r for r in pricing.coverage_report(self.cov, self.obs)}
+        r4090 = rows["nvidia-geforce-rtx-4090"]
+        self.assertEqual(len(r4090["unverified_leads"]), 1)
+        self.assertEqual(r4090["retail"], [])  # the reported Newegg marketplace offer is not an observation
+        self.assertFalse(any("newegg" in o["source_uri"] or "serversupply" in o["source_uri"] for o in self.obs))
+
+    def test_aws_rates_cite_the_immutable_offer_version(self):
+        for o in self.obs:
+            if o["kind"] == "instance_hour":
+                self.assertIn("/AmazonEC2/20261203190139/us-east-1/", o["source_uri"])
+                self.assertNotIn("/current/", o["source_uri"])
 
     def test_external_gpu_hour_references_match_derivation(self):
         inst = {o["catalog_item_id"]: o for o in self.obs if o["kind"] == "instance_hour"}
@@ -149,6 +171,29 @@ class Rejections(unittest.TestCase):
     def test_observed_after_capture_rejected(self):
         obs_by_id(self.s.ledger, "msrp.nvidia-geforce-rtx-5070.")["observed_at"] = "2026-12-05T00:00:00Z"
         self.assertProblem("after the ledger's captured_at")
+
+    def test_retail_offer_needs_seller_type_and_condition(self):
+        o = obs_by_id(self.s.ledger, "retail.nvidia-a100-80gb.sabrepc")
+        del o["seller_type"], o["condition"]
+        _, _, probs = self.s.load()
+        self.assertTrue(any("needs seller_type" in p for p in probs))
+        self.assertTrue(any("needs condition" in p for p in probs))
+
+    def test_used_offer_rejected(self):
+        obs_by_id(self.s.ledger, "retail.nvidia-a100-80gb.sabrepc")["condition"] = "used"
+        self.assertProblem("only new or unstated-condition offers are in scope")
+
+    def test_retail_only_fields_rejected_elsewhere(self):
+        obs_by_id(self.s.ledger, "msrp.nvidia-geforce-rtx-5060.")["condition"] = "new"
+        self.assertProblem("condition applies to retail_offer only")
+
+    def test_lead_needs_reason_and_known_target(self):
+        lead = self.s.coverage["unverified_leads"][0]
+        lead["why_unverified"] = ""
+        lead["catalog_item_id"] = "nvidia-h100-sxm"
+        _, _, probs = self.s.load()
+        self.assertTrue(any("why_unverified required" in p for p in probs))
+        self.assertTrue(any("unverified_leads[0]: catalog_item_id" in p for p in probs))
 
     def test_duplicate_json_keys_rejected(self):
         p = self.s.dir / "dup.json"

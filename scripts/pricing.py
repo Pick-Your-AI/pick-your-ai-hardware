@@ -63,9 +63,14 @@ AVAILABILITY = {
 OBS_KEYS = {
     "id", "catalog_item_id", "catalog_item_version", "kind", "price", "unit", "region", "seller",
     "product_observed", "availability", "observed_at", "source_uri", "locator", "conditions",
-    "announced_on", "gpus_per_instance", "vendor_effective_date",
+    "announced_on", "gpus_per_instance", "vendor_effective_date", "seller_type", "seller_sku", "condition",
 }
-OBS_REQUIRED = OBS_KEYS - {"announced_on", "gpus_per_instance", "vendor_effective_date", "product_observed"}
+OBS_REQUIRED = OBS_KEYS - {"announced_on", "gpus_per_instance", "vendor_effective_date", "product_observed",
+                           "seller_type", "seller_sku", "condition"}
+# retail_offer only: who is selling, and the condition the page states
+SELLER_TYPES = {"retailer_first_party", "marketplace_third_party"}
+CONDITIONS = {"new", "not_stated", "open_box", "refurbished", "used"}
+LEAD_KEYS = {"catalog_item_id", "reported_by", "source_uri", "reported", "why_unverified"}
 EXTERNAL_KINDS = {"retail_offer", "launch_msrp", "unavailable", "derived_gpu_hour"}
 PER_GPU_PLACES = Decimal("1e-12")  # v1 decimal allows 12 fractional digits
 
@@ -149,6 +154,16 @@ def load_coverage(path: pathlib.Path, probs: Problems) -> dict:
         seen.add(key)
         if e.get("kind") != "unavailable":
             parse_amount({"amount": e.get("amount"), "currency": e.get("currency")}, where, probs)
+    for i, lead in enumerate(cov.get("unverified_leads", [])):
+        where = f"{path.name} unverified_leads[{i}]"
+        if set(lead) != LEAD_KEYS:
+            probs.add(where, f"keys must be {sorted(LEAD_KEYS)}")
+        if lead.get("catalog_item_id") not in targets:
+            probs.add(where, f"catalog_item_id {lead.get('catalog_item_id')!r} is not a target")
+        if not is_public_https(lead.get("source_uri")):
+            probs.add(where, "source_uri must be a public https URL")
+        if not lead.get("why_unverified"):
+            probs.add(where, "why_unverified required")
     cov["_targets"] = targets
     return cov
 
@@ -208,6 +223,17 @@ def check_observation(o: dict, where: str, targets: dict, probs: Problems) -> No
             probs.add(where, f"gpus_per_instance {o.get('gpus_per_instance')!r} != profile accelerator_count {target.get('accelerator_count')!r}")
     if kind == "launch_msrp" and not DATE_RE.match(str(o.get("announced_on", ""))):
         probs.add(where, "launch_msrp needs announced_on YYYY-MM-DD")
+    if kind == "retail_offer":
+        if o.get("seller_type") not in SELLER_TYPES:
+            probs.add(where, f"retail_offer needs seller_type in {sorted(SELLER_TYPES)}")
+        if o.get("condition") not in CONDITIONS:
+            probs.add(where, f"retail_offer needs condition in {sorted(CONDITIONS)} (not_stated when the page says nothing)")
+        if o.get("condition") in {"used", "refurbished", "open_box"}:
+            probs.add(where, "only new or unstated-condition offers are in scope")
+    else:
+        for k in ("seller_type", "seller_sku", "condition"):
+            if k in o:
+                probs.add(where, f"{k} applies to retail_offer only")
     if kind != "instance_hour" and "gpus_per_instance" in o:
         probs.add(where, "gpus_per_instance applies to instance_hour only")
     if not UTC_RE.match(str(o["observed_at"])):
@@ -242,7 +268,9 @@ def coverage_report(cov: dict, observations: list[dict]) -> list[dict]:
     for cid, t in cov["_targets"].items():
         local = [o for o in observations if o["catalog_item_id"] == cid]
         ext = [e for e in cov.get("external_observations", []) if e["catalog_item_id"] == cid]
-        row = {"catalog_item_id": cid, "kind": t["kind"], "gaps": []}
+        # unverified leads are listed for follow-up and never count as coverage
+        leads = [lead["source_uri"] for lead in cov.get("unverified_leads", []) if lead["catalog_item_id"] == cid]
+        row = {"catalog_item_id": cid, "kind": t["kind"], "gaps": [], "unverified_leads": leads}
         if t["kind"] == "accelerator":
             retail = [f"{e['source']}:{e['rate_id']} {e['amount']} {e['currency']}" for e in ext if e["kind"] == "retail_offer"]
             retail += [f"local:{o['id']} {o['price']['amount']} {o['price']['currency']}" for o in local if o["kind"] == "retail_offer"]
@@ -305,7 +333,10 @@ def to_v1_rates(observations: list[dict]) -> tuple[list[dict], list[str]]:
                      "NOT an observed retail price and not a current price.")
             provenance["notes"] = "Manufacturer announcement; valid_from is when the announcement was read, not a vendor effective date."
         else:
-            label = f"Price observation kind: observed retailer price (not MSRP); availability at capture: {o['availability']}."
+            seller_type = "marketplace third-party seller (not the site operator)" if o["seller_type"] == "marketplace_third_party" else "retailer selling directly"
+            label = (f"Price observation kind: advertised retail offer as displayed (not MSRP, not a completed sale); "
+                     f"seller: {seller_type}; seller SKU: {o.get('seller_sku') or 'not recorded'}; "
+                     f"condition: {o['condition'].replace('_', ' ')}; availability at capture: {o['availability']}.")
             provenance["notes"] = "Observed on the retailer page; valid_from is observation time, not a vendor effective date."
         rates.append({"id": o["id"], "catalog_item_id": o["catalog_item_id"],
                       "catalog_item_version": o["catalog_item_version"], "meter": "one_time", "region": o["region"],
@@ -434,7 +465,8 @@ def main(argv=None) -> int:
                 status = "GAP " if r["gaps"] else "ok  "
                 if r["kind"] == "accelerator":
                     print(f"{status}{r['catalog_item_id']:44} retail={len(r['retail'])} unavailable={len(r['unavailable'])} "
-                          f"msrp={'yes' if r['msrp'] else 'gap: ' + (r['msrp_gap'] or 'none')[:40]}")
+                          f"msrp={'yes' if r['msrp'] else 'gap: ' + (r['msrp_gap'] or 'none')[:40]}"
+                          + (f" unverified_leads={len(r['unverified_leads'])}" if r["unverified_leads"] else ""))
                 else:
                     print(f"{status}{r['catalog_item_id']:44} {'; '.join(r['instance_hour'])} -> {'; '.join(r['derived_gpu_hour'])}")
                 for g in r["gaps"]:
