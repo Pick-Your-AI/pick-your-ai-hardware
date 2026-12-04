@@ -103,8 +103,15 @@ class RepositoryData(unittest.TestCase):
         rows = {r["catalog_item_id"]: r for r in pricing.coverage_report(self.cov, self.obs)}
         r4090 = rows["nvidia-geforce-rtx-4090"]
         self.assertEqual(len(r4090["unverified_leads"]), 1)
-        self.assertEqual(r4090["retail"], [])  # the reported Newegg marketplace offer is not an observation
+        self.assertEqual(r4090["retail"], ["local:retail.nvidia-geforce-rtx-4090.elitehubs-in.2026-12-04 286395.00 INR"])
         self.assertFalse(any("newegg" in o["source_uri"] or "serversupply" in o["source_uri"] for o in self.obs))
+
+    def test_indian_board_offer_keeps_region_currency_and_stock_condition(self):
+        rates, _ = pricing.to_v1_rates(self.obs)
+        rate = next(r for r in rates if r["id"] == "retail.nvidia-geforce-rtx-4090.elitehubs-in.2026-12-04")
+        self.assertEqual(rate["region"], "IN")
+        self.assertEqual(rate["unit_price"], {"amount": "286395.00", "currency": "INR"})
+        self.assertTrue(any("out_of_stock" in condition for condition in rate["conditions"]))
 
     def test_aws_rates_cite_the_immutable_offer_version(self):
         for o in self.obs:
