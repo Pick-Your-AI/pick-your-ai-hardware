@@ -1,6 +1,6 @@
 # PC compatibility: typed fields proposal
 
-**Status: proposal for internal-discussion #45. Not a contract change.** Component kinds and their fields belong to `contracts/v1` in [pick-your-ai-research](https://github.com/Pick-Your-AI/pick-your-ai-research), which is frozen; changes go through research #40. Nothing here edits `contracts/v1`.
+**Proposed PC build compatibility fields** Component kinds and their fields belong to `contracts/v1` in [pick-your-ai-research](https://github.com/Pick-Your-AI/pick-your-ai-research), which is frozen; changes go through research #40. Nothing here edits `contracts/v1`.
 
 This area does **not** add catalog records. The PC part catalog is proposed in [hardware PR #2](https://github.com/Pick-Your-AI/pick-your-ai-hardware/pull/2) (reviewed at `27969803ab491435f59d1fb87a26ff5d9edea21d`): 240 records across 11 proposed kinds, a build checker and 14 reference builds. This area reviews that proposal against the public schemas and adds the one thing it lacks: **typed, comparable values for socket, memory, wattage and form factor**, plus a reference check that uses only those values.
 

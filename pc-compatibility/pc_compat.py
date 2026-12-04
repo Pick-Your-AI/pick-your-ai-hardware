@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Typed PC compatibility: normalize proposed part records and check part combinations.
 
-Proposal for internal-discussion #45 (contract changes go through research #40).
+This checker evaluates the proposed PC component fields. Contract changes go through research #40.
 Standard library only, Python 3.11+.
 
 Two layers:

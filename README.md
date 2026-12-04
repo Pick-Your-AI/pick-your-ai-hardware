@@ -14,7 +14,7 @@ The hardware catalog behind Pick Your AI: GPUs and other accelerators, PC parts,
 
 Tracked in internal-discussion:
 
-- #45 Add PC build component types
+- #45 Add PC build component types. See the [typed compatibility fields and checker](pc-compatibility/README.md).
 - #46 Add the missing accelerator spec fields
 - #47 Add non-NVIDIA accelerator records
 - #48 Record retail prices and GPU-hour rates
@@ -22,5 +22,3 @@ Tracked in internal-discussion:
 - #24 Hardware vendor research (CES)
 
 Existing hardware research: research `research/T2-infrastructure/` (16 NVIDIA accelerator records, edge accelerators, measurements).
-
-Typed compatibility fields for PC parts (socket, memory, wattage, form factor): proposal and reference check in [`pc-compatibility/`](pc-compatibility/README.md) (#45; contract acceptance through research #40).
