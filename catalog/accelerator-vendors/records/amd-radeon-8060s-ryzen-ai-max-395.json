@@ -1,0 +1,177 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "amd-radeon-8060s-ryzen-ai-max-395",
+  "kind": "accelerator",
+  "tier": "T2",
+  "name": "AMD Radeon 8060S (integrated in Ryzen AI Max+ 395)",
+  "version": "2026-12-03",
+  "description": "GPU part of the Ryzen AI Max+ 395 SoC. Mini PCs such as the Minisforum MS-S1 MAX are systems that contain the SoC.",
+  "spec": {
+    "vendor": "AMD",
+    "model_name": "Radeon 8060S Graphics",
+    "accelerator_type": "gpu",
+    "physical_form": "soc_integrated",
+    "memory_kind": "unified",
+    "shared_pool": {
+      "owner": {
+        "repo": "pick-your-ai-hardware",
+        "kind": "cpu",
+        "id": "amd-ryzen-ai-max-395",
+        "pr": 2
+      },
+      "counted_in_owner": true,
+      "capacity_gb_options": {
+        "value": [
+          128
+        ],
+        "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-395.html",
+        "locator": "Connectivity, Max. Memory",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "maximum; actual capacity is set by the system (soldered LPDDR5x-8000, 256-bit)"
+      },
+      "gpu_allocatable_max_gb": {
+        "value": 96,
+        "source_uri": "https://www.amd.com/en/blogs/2025/faqs-amd-variable-graphics-memory-vram-ai-model-sizes-quantization-mcp-more.html",
+        "locator": "'What is AMD Variable Graphics Memory?'",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "96 GB VGM dedicated carve-out on a 128 GB system; AMD says the iGPU can access 112 GB total graphics memory with shared memory. Both are parts of the same pool, never added to it"
+      }
+    },
+    "gpu_compute_units": {
+      "value": 40,
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-395.html",
+      "locator": "Graphics Capabilities, Graphics Core Count",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "peak_compute": {
+      "value": [
+        {
+          "precision": "fp16",
+          "tflops": 60
+        }
+      ],
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-395.html",
+      "locator": "AI Engine Capabilities, 'FP16 AI Compute'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "npu_tops": {
+      "value": 50,
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-395.html",
+      "locator": "AI Engine Capabilities, NPU TOPS",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "the XDNA NPU is a separate engine on the same SoC and is not recorded here; 'Overall TOPS' 126 sums CPU, GPU and NPU"
+    },
+    "host_pcie": {
+      "value": "PCIe 4.0",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-395.html",
+      "locator": "Connectivity, PCI Express Version",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "hardware PR #2 cpu record infers Gen5 lanes from 'PCIe 5.0'; the page says 4.0"
+    },
+    "rocm_target": {
+      "value": "gfx1151",
+      "source_uri": "https://rocm.docs.amd.com/en/latest/compatibility/compatibility-matrix.html",
+      "locator": "GPU support rows, Ryzen AI Max 300 Series",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "backends": {
+      "value": [
+        "rocm"
+      ],
+      "source_uri": "https://rocm.docs.amd.com/en/latest/compatibility/compatibility-matrix.html",
+      "locator": "Ryzen AI Max 300 Series row",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "contributor runs in research PR #533 use llama.cpp on Vulkan; no AMD source for Vulkan was collected here"
+    },
+    "lifecycle": {
+      "value": "active",
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-395.html",
+      "locator": "current product page",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "precision_assessment": {
+      "fp32": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "AMD publishes only an FP16 figure; the ROCm precision page has no RDNA 3.5 table"
+      },
+      "tf32": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "AMD publishes only an FP16 figure; the ROCm precision page has no RDNA 3.5 table"
+      },
+      "bf16": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "AMD publishes only an FP16 figure; the ROCm precision page has no RDNA 3.5 table"
+      },
+      "fp16": {
+        "value": "supported",
+        "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-395.html",
+        "locator": "AI Engine Capabilities, 'FP16 AI Compute'",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "fp8": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "AMD publishes only an FP16 figure; the ROCm precision page has no RDNA 3.5 table"
+      },
+      "int8": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "AMD publishes only an FP16 figure; the ROCm precision page has no RDNA 3.5 table"
+      },
+      "int4": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "AMD publishes only an FP16 figure; the ROCm precision page has no RDNA 3.5 table"
+      }
+    },
+    "v1_projection": {
+      "eligible": false,
+      "blockers": [
+        "unified memory: v1 vram_gb means dedicated device memory and has no shared-pool field (#46)",
+        "precision list not settled by a published source: fp32, tf32, bf16, fp8, int8, int4 (frozen evaluator treats omission as unsupported)"
+      ],
+      "spec": null
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-395.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 7 fact(s)."
+    },
+    {
+      "source_uri": "https://www.amd.com/en/blogs/2025/faqs-amd-variable-graphics-memory-vram-ai-model-sizes-quantization-mcp-more.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 1 fact(s)."
+    },
+    {
+      "source_uri": "https://rocm.docs.amd.com/en/latest/compatibility/compatibility-matrix.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 2 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

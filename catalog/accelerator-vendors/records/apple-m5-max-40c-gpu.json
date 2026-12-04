@@ -1,0 +1,158 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "apple-m5-max-40c-gpu",
+  "kind": "accelerator",
+  "tier": "T2",
+  "name": "Apple M5 Max 40-core GPU (integrated)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Apple",
+    "model_name": "M5 Max 40-core GPU",
+    "accelerator_type": "gpu",
+    "physical_form": "soc_integrated",
+    "memory_kind": "unified",
+    "shared_pool": {
+      "owner": {
+        "repo": "pick-your-ai-hardware",
+        "kind": "cpu",
+        "id": "apple-m5-max-18c-40g",
+        "pr": 2
+      },
+      "counted_in_owner": true,
+      "capacity_gb_options": {
+        "value": [
+          48,
+          64,
+          128
+        ],
+        "unit": "GB",
+        "source_uri": "https://www.apple.com/mac-studio/specs/",
+        "locator": "Memory, 40-core GPU configurations",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "unified memory shared by CPU, GPU and Neural Engine; restated only to show the pool, never add it to system RAM or count it as VRAM"
+      },
+      "gpu_allocatable_max_gb": {
+        "value": null,
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Apple publishes no GPU allocation limit"
+      }
+    },
+    "gpu_cores": {
+      "value": 40,
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "locator": "Chip, 'Configurable to'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "neural_engine_cores": {
+      "value": 16,
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "locator": "Chip",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "neural_accelerators": {
+      "value": true,
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "locator": "Chip, 'Neural Accelerators' row",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "March 2026 newsroom: 'a Neural Accelerator in each GPU core'"
+    },
+    "memory_bandwidth_gbs": {
+      "value": 614,
+      "unit": "GB/s",
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "locator": "Chip, 'M5 Max with 18-core CPU and 40-core GPU (614GB/s memory bandwidth)'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "backends": {
+      "value": [
+        "metal"
+      ],
+      "source_uri": "https://www.apple.com/newsroom/2026/08/apple-introduces-m6-and-m5-ultra-for-a-big-leap-in-performance-and-ai-compute/",
+      "locator": "developer frameworks paragraph, 'Core AI, Core ML, Metal, and Xcode'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "lifecycle": {
+      "value": "active",
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "locator": "current tech specs page",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "precision_assessment": {
+      "fp32": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Apple publishes no precision or TOPS figure for the GPU or Neural Engine"
+      },
+      "tf32": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Apple publishes no precision or TOPS figure for the GPU or Neural Engine"
+      },
+      "bf16": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Apple publishes no precision or TOPS figure for the GPU or Neural Engine"
+      },
+      "fp16": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Apple publishes no precision or TOPS figure for the GPU or Neural Engine"
+      },
+      "fp8": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Apple publishes no precision or TOPS figure for the GPU or Neural Engine"
+      },
+      "int8": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Apple publishes no precision or TOPS figure for the GPU or Neural Engine"
+      },
+      "int4": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Apple publishes no precision or TOPS figure for the GPU or Neural Engine"
+      }
+    },
+    "v1_projection": {
+      "eligible": false,
+      "blockers": [
+        "unified memory: v1 vram_gb means dedicated device memory and has no shared-pool field (#46)",
+        "precision list not settled by a published source: fp32, tf32, bf16, fp16, fp8, int8, int4 (frozen evaluator treats omission as unsupported)",
+        "no positively sourced precision"
+      ],
+      "spec": null
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 6 fact(s)."
+    },
+    {
+      "source_uri": "https://www.apple.com/newsroom/2026/08/apple-introduces-m6-and-m5-ultra-for-a-big-leap-in-performance-and-ai-compute/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

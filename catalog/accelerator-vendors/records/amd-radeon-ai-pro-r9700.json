@@ -1,0 +1,255 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "amd-radeon-ai-pro-r9700",
+  "kind": "accelerator",
+  "tier": "T2",
+  "name": "AMD Radeon AI PRO R9700",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "AMD",
+    "model_name": "Radeon AI PRO R9700",
+    "accelerator_type": "gpu",
+    "physical_form": "pcie_card",
+    "memory_kind": "dedicated",
+    "memory_gb": {
+      "value": 32,
+      "unit": "GB",
+      "source_uri": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9700.html",
+      "locator": "GPU Memory, Dedicated Memory Size / Type",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "GDDR6, dedicated"
+    },
+    "memory_type": {
+      "value": "GDDR6",
+      "source_uri": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9700.html",
+      "locator": "GPU Memory, Dedicated Memory Size / Type",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_bus_bits": {
+      "value": 256,
+      "source_uri": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9700.html",
+      "locator": "GPU Memory, Memory Interface",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_bandwidth_gbs": {
+      "value": 640,
+      "unit": "GB/s",
+      "source_uri": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9700.html",
+      "locator": "GPU Memory, Peak Memory Bandwidth",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "host_interface": {
+      "value": {
+        "bus": "pcie",
+        "gen": 5,
+        "lanes": 16
+      },
+      "source_uri": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9700.html",
+      "locator": "Bus Type, 'PCIe 5.0 x16'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "board_power_w": {
+      "value": 300,
+      "unit": "W",
+      "source_uri": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9700.html",
+      "locator": "Total Board Power (TBP)",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "peak_compute": {
+      "value": [
+        {
+          "precision": "fp32",
+          "tflops": 47.8,
+          "engine": "vector"
+        },
+        {
+          "precision": "fp16",
+          "tflops": 191,
+          "engine": "matrix",
+          "sparse": false
+        },
+        {
+          "precision": "fp8",
+          "tflops": 383,
+          "engine": "matrix",
+          "sparse": false
+        },
+        {
+          "precision": "int8",
+          "tops": 383,
+          "engine": "matrix",
+          "sparse": false
+        },
+        {
+          "precision": "int4",
+          "tops": 766,
+          "engine": "matrix",
+          "sparse": false
+        }
+      ],
+      "source_uri": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9700.html",
+      "locator": "GPU specifications, peak compute rows",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "dense figures; AMD also lists sparse figures at 2x"
+    },
+    "rocm_target": {
+      "value": "gfx1201",
+      "source_uri": "https://rocm.docs.amd.com/projects/install-on-linux/en/latest/reference/system-requirements.html",
+      "locator": "supported GPUs table, RDNA 4 row, footnote 7",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Linux only, listed distributions; R2 header says ROCm 7.14.0 while the latest compatibility matrix is labelled 10.2.0"
+    },
+    "backends": {
+      "value": [
+        "rocm"
+      ],
+      "source_uri": "https://rocm.docs.amd.com/projects/install-on-linux/en/latest/reference/system-requirements.html",
+      "locator": "supported GPUs table, gfx1201",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "lifecycle": {
+      "value": "active",
+      "source_uri": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9700.html",
+      "locator": "current product page",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "precision_assessment": {
+      "fp32": {
+        "value": "supported",
+        "source_uri": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9700.html",
+        "locator": "GPU specifications, FP32 vector TFLOPs",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "tf32": {
+        "value": "excluded",
+        "source_uri": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+        "locator": "RDNA4 tables: tf32 not supported on compute units or matrix cores",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "R3 counts native or hardware-emulated support only"
+      },
+      "bf16": {
+        "value": "supported",
+        "source_uri": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+        "locator": "RDNA4 tables: bf16 supported on compute units and matrix cores",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "the product page lists no BF16 rate"
+      },
+      "fp16": {
+        "value": "supported",
+        "source_uri": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9700.html",
+        "locator": "GPU specifications, FP16 matrix TFLOPs",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "fp8": {
+        "value": "supported",
+        "source_uri": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9700.html",
+        "locator": "GPU specifications, FP8 (E5M2, E4M3) matrix TFLOPs",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "int8": {
+        "value": "supported",
+        "source_uri": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9700.html",
+        "locator": "GPU specifications, INT8 matrix TOPs",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "int4": {
+        "value": "supported",
+        "source_uri": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9700.html",
+        "locator": "GPU specifications, INT4 matrix TOPs",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "R3 has no int4 column; the product page rate is the positive statement"
+      }
+    },
+    "ecc": {
+      "value": "Linux only",
+      "source_uri": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9700.html",
+      "locator": "GPU Memory, ECC",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "architecture": {
+      "value": "RDNA 4, 64 CUs, 128 AI accelerators",
+      "source_uri": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9700.html",
+      "locator": "GPU Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "launch_price_usd": {
+      "value": 1299,
+      "unit": "USD",
+      "source_uri": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro.html",
+      "locator": "footnote RPW-506, 'As of October 1, 2025'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "v1_projection": {
+      "eligible": true,
+      "blockers": [],
+      "spec": {
+        "accelerator_type": "gpu",
+        "vendor": "AMD",
+        "model_name": "Radeon AI PRO R9700",
+        "vram_gb": 32,
+        "backends": [
+          "rocm"
+        ],
+        "precisions": [
+          "fp32",
+          "bf16",
+          "fp16",
+          "fp8",
+          "int8",
+          "int4"
+        ],
+        "rated_power_w": 300,
+        "interconnect": "pcie"
+      },
+      "status": "active"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9700.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 15 fact(s)."
+    },
+    {
+      "source_uri": "https://rocm.docs.amd.com/projects/install-on-linux/en/latest/reference/system-requirements.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 2 fact(s)."
+    },
+    {
+      "source_uri": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 2 fact(s)."
+    },
+    {
+      "source_uri": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

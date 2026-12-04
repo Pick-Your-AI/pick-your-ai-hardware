@@ -1,0 +1,178 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "nvidia-gb10-gpu",
+  "kind": "accelerator",
+  "tier": "T2",
+  "name": "NVIDIA GB10 Grace Blackwell Superchip GPU (integrated)",
+  "version": "2026-12-03",
+  "description": "Integrated GPU of GB10. DGX Spark and OEM GB10 systems contain this device; they are systems (#45), not accelerators.",
+  "spec": {
+    "vendor": "NVIDIA",
+    "model_name": "GB10 Blackwell GPU",
+    "accelerator_type": "gpu",
+    "physical_form": "soc_integrated",
+    "memory_kind": "unified",
+    "shared_pool": {
+      "owner": {
+        "repo": "pick-your-ai-hardware",
+        "kind": "accelerator",
+        "id": "nvidia-gb10-gpu"
+      },
+      "counted_in_owner": false,
+      "capacity_gb_options": {
+        "value": [
+          64,
+          128
+        ],
+        "source_uri": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+        "locator": "Specifications, System Memory",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "'64 GB LPDDR5X* or 128 GB LPDDR5x, coherent unified system memory'; 64 GB only through OEM partners. GB10 has no catalogued SoC record, so the pool is owned here; DGX Spark and OEM GB10 systems reference this record and must not add the pool again"
+      },
+      "gpu_allocatable_max_gb": {
+        "value": null,
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "NVIDIA publishes no GPU allocation limit separate from the coherent pool"
+      }
+    },
+    "memory_bus_bits": {
+      "value": 256,
+      "source_uri": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+      "locator": "Specifications, Memory Interface",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_bandwidth_gbs": {
+      "value": 273,
+      "unit": "GB/s",
+      "source_uri": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+      "locator": "Specifications, Memory Bandwidth",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "peak_compute": {
+      "value": [
+        {
+          "precision": "fp4",
+          "tflops": 1000,
+          "sparse": true
+        }
+      ],
+      "source_uri": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+      "locator": "Specifications, Tensor Performance, 'Up to 1 PFLOP FP4'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "theoretical, with sparsity; NVIDIA gives no dense FP4 figure"
+    },
+    "gpu_units": {
+      "value": {
+        "sm": 48,
+        "cuda_cores": 6144,
+        "tensor_cores": 48,
+        "tensor_core_gen": 5
+      },
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/dgx-spark/nvidia-gb10-superchip-whitepaper.pdf",
+      "locator": "Table 4",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chip_power_w": {
+      "value": 140,
+      "source_uri": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+      "locator": "Specifications, GB10 TDP",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "CPU and GPU together; DGX Spark power supply is 240 W"
+    },
+    "backends": {
+      "value": [
+        "cuda"
+      ],
+      "source_uri": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+      "locator": "Specifications, 'CUDA Cores: Blackwell Generation'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "lifecycle": {
+      "value": "active",
+      "source_uri": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+      "locator": "product page live",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "precision_assessment": {
+      "fp32": {
+        "value": "supported",
+        "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/dgx-spark/nvidia-gb10-superchip-whitepaper.pdf",
+        "locator": "Table 4 'Supported precisions', CUDA: FP16, FP32",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "tf32": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "not in the whitepaper's 'Supported precisions' row"
+      },
+      "bf16": {
+        "value": "supported",
+        "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/dgx-spark/nvidia-gb10-superchip-whitepaper.pdf",
+        "locator": "Table 4 'Supported precisions', Tensor: FP4, FP8, FP16, BF16",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "fp16": {
+        "value": "supported",
+        "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/dgx-spark/nvidia-gb10-superchip-whitepaper.pdf",
+        "locator": "Table 4 'Supported precisions', Tensor: FP4, FP8, FP16, BF16",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "fp8": {
+        "value": "supported",
+        "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/dgx-spark/nvidia-gb10-superchip-whitepaper.pdf",
+        "locator": "Table 4 'Supported precisions', Tensor: FP4, FP8, FP16, BF16",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "int8": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "not in the whitepaper's 'Supported precisions' row"
+      },
+      "int4": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "not in the whitepaper's 'Supported precisions' row"
+      }
+    },
+    "v1_projection": {
+      "eligible": false,
+      "blockers": [
+        "unified memory: v1 vram_gb means dedicated device memory and has no shared-pool field (#46)",
+        "precision list not settled by a published source: tf32, int8, int4 (frozen evaluator treats omission as unsupported)"
+      ],
+      "spec": null
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 7 fact(s)."
+    },
+    {
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/dgx-spark/nvidia-gb10-superchip-whitepaper.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 5 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

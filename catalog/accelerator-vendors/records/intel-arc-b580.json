@@ -1,0 +1,190 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "intel-arc-b580",
+  "kind": "accelerator",
+  "tier": "T2",
+  "name": "Intel Arc B580 (Intel reference card)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Intel",
+    "model_name": "Arc B580",
+    "accelerator_type": "gpu",
+    "physical_form": "pcie_card",
+    "memory_kind": "dedicated",
+    "memory_gb": {
+      "value": 12,
+      "unit": "GB",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+      "locator": "Memory Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "12 GB GDDR6, 19 Gbps"
+    },
+    "memory_type": {
+      "value": "GDDR6",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+      "locator": "Memory Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_bus_bits": {
+      "value": 192,
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+      "locator": "Graphics Memory Interface",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_bandwidth_gbs": {
+      "value": 456,
+      "unit": "GB/s",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+      "locator": "Memory Specifications, bandwidth",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "host_interface": {
+      "value": {
+        "bus": "pcie",
+        "gen": 4,
+        "lanes": 8
+      },
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+      "locator": "PCI Express Configurations",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "board_power_w": {
+      "value": 190,
+      "unit": "W",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+      "locator": "GPU Specifications, 'TBP 190 W'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "peak_compute": {
+      "value": [
+        {
+          "precision": "int8",
+          "tops": 233,
+          "sparse": false
+        }
+      ],
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+      "locator": "GPU Peak TOPS (Int8)",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "no FP32 TFLOPS row on ARK"
+    },
+    "architecture": {
+      "value": "Xe2 (Battlemage), 20 Xe-cores, 160 XMX engines",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+      "locator": "Essentials; GPU Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "backends": {
+      "value": [
+        "oneapi",
+        "openvino"
+      ],
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+      "locator": "Supported Technologies, oneAPI / OpenVINO / IPEX support",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "launch_price_usd": {
+      "value": 249,
+      "unit": "USD",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+      "locator": "Essentials, Recommended Customer Price",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "launch": {
+      "value": "Q4'24",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+      "locator": "Essentials, Launch Date",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "lifecycle": {
+      "value": "active",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+      "locator": "ARK page lists the product as launched",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "precision_assessment": {
+      "fp32": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "ARK and the media deck publish no FP32 figure or statement for the B580"
+      },
+      "tf32": {
+        "value": "supported",
+        "source_uri": "https://download.intel.com/newsroom/2024/client-computing/Intel-Arc-B580-B570-Media-Deck.pdf",
+        "locator": "p.14, Xe2 core: 'Xe matrix extensions — Support for INT2, INT4, INT8, FP16, BF16, TF32'",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "bf16": {
+        "value": "supported",
+        "source_uri": "https://download.intel.com/newsroom/2024/client-computing/Intel-Arc-B580-B570-Media-Deck.pdf",
+        "locator": "p.14, Xe2 core: 'Xe matrix extensions — Support for INT2, INT4, INT8, FP16, BF16, TF32'",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "fp16": {
+        "value": "supported",
+        "source_uri": "https://download.intel.com/newsroom/2024/client-computing/Intel-Arc-B580-B570-Media-Deck.pdf",
+        "locator": "p.14, Xe2 core: 'Xe matrix extensions — Support for INT2, INT4, INT8, FP16, BF16, TF32'",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "fp8": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "no Intel source names FP8 as a hardware data type for Xe2; the Arc Pro press deck shows an FP8 model running, which is software use"
+      },
+      "int8": {
+        "value": "supported",
+        "source_uri": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+        "locator": "GPU Peak TOPS (Int8) 233",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "int4": {
+        "value": "supported",
+        "source_uri": "https://download.intel.com/newsroom/2024/client-computing/Intel-Arc-B580-B570-Media-Deck.pdf",
+        "locator": "p.14, Xe2 core: 'Xe matrix extensions — Support for INT2, INT4, INT8, FP16, BF16, TF32'",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "v1_projection": {
+      "eligible": false,
+      "blockers": [
+        "precision list not settled by a published source: fp32, fp8 (frozen evaluator treats omission as unsupported)"
+      ],
+      "spec": null
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 13 fact(s)."
+    },
+    {
+      "source_uri": "https://download.intel.com/newsroom/2024/client-computing/Intel-Arc-B580-B570-Media-Deck.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 4 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

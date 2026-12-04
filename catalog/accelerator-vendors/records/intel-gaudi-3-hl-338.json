@@ -1,0 +1,204 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "intel-gaudi-3-hl-338",
+  "kind": "accelerator",
+  "tier": "T2",
+  "name": "Intel Gaudi 3 PCIe card (HL-338)",
+  "version": "2026-12-03",
+  "description": "The HL-325L OAM module (128 GB, 900 W) is a separate device and is not recorded here.",
+  "spec": {
+    "vendor": "Intel",
+    "model_name": "Gaudi 3 HL-338",
+    "accelerator_type": "npu",
+    "physical_form": "pcie_card",
+    "memory_kind": "dedicated",
+    "memory_gb": {
+      "value": 128,
+      "unit": "GB",
+      "source_uri": "https://cdrdv2-public.intel.com/817488/Gaudi%203%20PCIe%20Product%20Brief_RB_1_V6.pdf",
+      "locator": "p.3 Datasheet Technical Specifications, '8 x HBM2E', '128 GB'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_type": {
+      "value": "HBM2E",
+      "source_uri": "https://cdrdv2-public.intel.com/817488/Gaudi%203%20PCIe%20Product%20Brief_RB_1_V6.pdf",
+      "locator": "p.3 Datasheet Technical Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_bandwidth_gbs": {
+      "value": 3700,
+      "unit": "GB/s",
+      "source_uri": "https://cdrdv2-public.intel.com/817488/Gaudi%203%20PCIe%20Product%20Brief_RB_1_V6.pdf",
+      "locator": "p.3, 'HBM Peak BW 3.7 TB/s'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "on_die_sram_mb": {
+      "value": 96,
+      "unit": "MB",
+      "source_uri": "https://cdrdv2-public.intel.com/817488/Gaudi%203%20PCIe%20Product%20Brief_RB_1_V6.pdf",
+      "locator": "p.3, SRAM 96 MB",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "host_interface": {
+      "value": {
+        "bus": "pcie",
+        "gen": 5,
+        "lanes": 16
+      },
+      "source_uri": "https://cdrdv2-public.intel.com/817488/Gaudi%203%20PCIe%20Product%20Brief_RB_1_V6.pdf",
+      "locator": "p.3, 'x16 PCIe Gen 5.0'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "board_power_w": {
+      "value": 600,
+      "unit": "W",
+      "source_uri": "https://cdrdv2-public.intel.com/817488/Gaudi%203%20PCIe%20Product%20Brief_RB_1_V6.pdf",
+      "locator": "p.3, 'TDP 600W (air cooling)'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "full height, 10.5 in, double width",
+      "source_uri": "https://cdrdv2-public.intel.com/817488/Gaudi%203%20PCIe%20Product%20Brief_RB_1_V6.pdf",
+      "locator": "p.3",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "peak_compute": {
+      "value": [
+        {
+          "precision": "fp8",
+          "tflops": 1678,
+          "engine": "MME"
+        },
+        {
+          "precision": "bf16",
+          "tflops": 1678,
+          "engine": "MME"
+        },
+        {
+          "precision": "fp16",
+          "tflops": 459,
+          "engine": "MME"
+        },
+        {
+          "precision": "tf32",
+          "tflops": 459,
+          "engine": "MME"
+        },
+        {
+          "precision": "fp32",
+          "tflops": 229,
+          "engine": "MME"
+        }
+      ],
+      "source_uri": "https://cdrdv2-public.intel.com/817486/gaudi-3-ai-accelerator-white-paper.pdf",
+      "locator": "p.11, Table 5, Peak TFLOP/Sec",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "the white paper does not say whether Table 5 is the OAM (900 W) or PCIe (600 W) card; HL-338-specific rates are not published"
+    },
+    "backends": {
+      "value": [
+        "intel_gaudi"
+      ],
+      "source_uri": "https://docs.habana.ai/en/latest/Support_Matrix/Support_Matrix.html",
+      "locator": "Support Matrix, Intel Gaudi Software 1.24.2, supported devices include HL-338A",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "PyTorch integration and the vLLM Hardware Plugin for Intel Gaudi; not oneAPI"
+    },
+    "lifecycle": {
+      "value": "active",
+      "source_uri": "https://docs.habana.ai/en/latest/Support_Matrix/Support_Matrix.html",
+      "locator": "current support matrix lists the device",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "precision_assessment": {
+      "fp32": {
+        "value": "supported",
+        "source_uri": "https://cdrdv2-public.intel.com/817488/Gaudi%203%20PCIe%20Product%20Brief_RB_1_V6.pdf",
+        "locator": "MME data types 'FP8, BF16, FP16, TF32 and FP32'",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "tf32": {
+        "value": "supported",
+        "source_uri": "https://cdrdv2-public.intel.com/817488/Gaudi%203%20PCIe%20Product%20Brief_RB_1_V6.pdf",
+        "locator": "MME data types 'FP8, BF16, FP16, TF32 and FP32'",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "bf16": {
+        "value": "supported",
+        "source_uri": "https://cdrdv2-public.intel.com/817488/Gaudi%203%20PCIe%20Product%20Brief_RB_1_V6.pdf",
+        "locator": "MME data types 'FP8, BF16, FP16, TF32 and FP32'",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "fp16": {
+        "value": "supported",
+        "source_uri": "https://cdrdv2-public.intel.com/817488/Gaudi%203%20PCIe%20Product%20Brief_RB_1_V6.pdf",
+        "locator": "MME data types 'FP8, BF16, FP16, TF32 and FP32'",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "fp8": {
+        "value": "supported",
+        "source_uri": "https://cdrdv2-public.intel.com/817488/Gaudi%203%20PCIe%20Product%20Brief_RB_1_V6.pdf",
+        "locator": "MME data types 'FP8, BF16, FP16, TF32 and FP32'",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "int8": {
+        "value": "supported",
+        "source_uri": "https://cdrdv2-public.intel.com/817486/gaudi-3-ai-accelerator-white-paper.pdf",
+        "locator": "p.14 TPC section, integer types including INT8",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "vector (TPC) engine only; no INT8 matrix rate published"
+      },
+      "int4": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "not stated as a hardware data type; int4 appears only as weight-only software quantization (white paper p.20)"
+      }
+    },
+    "v1_projection": {
+      "eligible": false,
+      "blockers": [
+        "precision list not settled by a published source: int4 (frozen evaluator treats omission as unsupported)"
+      ],
+      "spec": null
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://cdrdv2-public.intel.com/817488/Gaudi%203%20PCIe%20Product%20Brief_RB_1_V6.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 12 fact(s)."
+    },
+    {
+      "source_uri": "https://cdrdv2-public.intel.com/817486/gaudi-3-ai-accelerator-white-paper.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 2 fact(s)."
+    },
+    {
+      "source_uri": "https://docs.habana.ai/en/latest/Support_Matrix/Support_Matrix.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 2 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

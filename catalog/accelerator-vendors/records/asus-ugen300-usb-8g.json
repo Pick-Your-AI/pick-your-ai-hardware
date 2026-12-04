@@ -1,0 +1,172 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asus-ugen300-usb-8g",
+  "kind": "accelerator",
+  "tier": "T2",
+  "name": "ASUS UGen300 USB AI accelerator (8 GB)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASUS",
+    "model_name": "UGen300 USB (UGen300-USB-8G)",
+    "accelerator_type": "npu",
+    "physical_form": "usb_device",
+    "memory_kind": "dedicated",
+    "chip": {
+      "value": "Hailo-10H",
+      "source_uri": "https://www.asus.com/motherboards-components/ai-accelerator/ugen/ugen300-usb-8g/techspec/",
+      "locator": "techspec 'Chipset'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_gb": {
+      "value": 8,
+      "unit": "GB",
+      "source_uri": "https://www.asus.com/motherboards-components/ai-accelerator/ugen/ugen300-usb-8g/techspec/",
+      "locator": "techspec 'Memory'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "'LPDDR4 8GB' dedicated on-device DRAM"
+    },
+    "memory_type": {
+      "value": "LPDDR4-4266",
+      "source_uri": "https://www.asus.com/motherboards-components/ai-accelerator/ugen/ugen300-usb-8g/techspec/",
+      "locator": "techspec 'Memory', 'Memory Speed'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "host_interface": {
+      "value": {
+        "bus": "usb",
+        "standard": "USB 3.1 Gen2 Type-C",
+        "gbps": 10
+      },
+      "source_uri": "https://www.asus.com/motherboards-components/ai-accelerator/ugen/ugen300-usb-8g/techspec/",
+      "locator": "techspec 'Interface'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "board_power_w": {
+      "value": 2.5,
+      "unit": "W",
+      "source_uri": "https://www.asus.com/motherboards-components/ai-accelerator/ugen/ugen300-usb-8g/techspec/",
+      "locator": "techspec 'Power Consumption'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "typical"
+    },
+    "peak_compute": {
+      "value": [
+        {
+          "precision": "int4",
+          "tops": 40
+        },
+        {
+          "precision": "int8",
+          "tops": 20
+        }
+      ],
+      "source_uri": "https://www.asus.com/motherboards-components/ai-accelerator/ugen/ugen300-usb-8g/techspec/",
+      "locator": "techspec 'AI Performance'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "backends": {
+      "value": [
+        "hailort"
+      ],
+      "source_uri": "https://hailo.ai/files/hailo-10h-m-2-et-product-brief-en/",
+      "locator": "software stack diagram of the Hailo-10H module brief",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "same Hailo-10H silicon; ASUS names only source frameworks (Keras, TensorFlow, TensorFlow Lite, PyTorch, ONNX)"
+    },
+    "host_os": {
+      "value": [
+        "Windows",
+        "Linux",
+        "Android"
+      ],
+      "source_uri": "https://www.asus.com/motherboards-components/ai-accelerator/ugen/ugen300-usb-8g/techspec/",
+      "locator": "techspec 'Supported OS'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "research note edge-attachable-accelerators.md records the ASUS press footnotes: Windows driver 'expected mid-May 2026', Android B2B only"
+    },
+    "lifecycle": {
+      "value": "active",
+      "source_uri": "https://www.asus.com/motherboards-components/ai-accelerator/ugen/ugen300-usb-8g/techspec/",
+      "locator": "techspec page live",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "precision_assessment": {
+      "fp32": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "vendor publishes TOPS only for the integer formats it names; no statement either way for this format"
+      },
+      "tf32": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "vendor publishes TOPS only for the integer formats it names; no statement either way for this format"
+      },
+      "bf16": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "vendor publishes TOPS only for the integer formats it names; no statement either way for this format"
+      },
+      "fp16": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "vendor publishes TOPS only for the integer formats it names; no statement either way for this format"
+      },
+      "fp8": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "vendor publishes TOPS only for the integer formats it names; no statement either way for this format"
+      },
+      "int8": {
+        "value": "supported",
+        "source_uri": "https://www.asus.com/motherboards-components/ai-accelerator/ugen/ugen300-usb-8g/techspec/",
+        "locator": "techspec 'AI Performance', '20 TOPs (INT8)'",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "int4": {
+        "value": "supported",
+        "source_uri": "https://www.asus.com/motherboards-components/ai-accelerator/ugen/ugen300-usb-8g/techspec/",
+        "locator": "techspec 'AI Performance', '40 TOPs (INT4)'",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "v1_projection": {
+      "eligible": false,
+      "blockers": [
+        "precision list not settled by a published source: fp32, tf32, bf16, fp16, fp8 (frozen evaluator treats omission as unsupported)"
+      ],
+      "spec": null
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.asus.com/motherboards-components/ai-accelerator/ugen/ugen300-usb-8g/techspec/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 10 fact(s)."
+    },
+    {
+      "source_uri": "https://hailo.ai/files/hailo-10h-m-2-et-product-brief-en/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

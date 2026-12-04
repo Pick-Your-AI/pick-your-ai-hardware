@@ -1,0 +1,167 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "google-coral-usb-accelerator",
+  "kind": "accelerator",
+  "tier": "T2",
+  "name": "Google Coral USB Accelerator (Edge TPU)",
+  "version": "2026-12-03",
+  "description": "First-generation Edge TPU. Datasheet host is Google's archive of coral.ai, reached by coral.ai's own redirect.",
+  "spec": {
+    "vendor": "Google",
+    "model_name": "Coral USB Accelerator",
+    "accelerator_type": "tpu",
+    "physical_form": "usb_device",
+    "memory_kind": "on_chip_only",
+    "memory_gb": {
+      "value": null,
+      "unit": "GB",
+      "source_uri": "https://gweb-coral-full.uc.r.appspot.com/static/files/Coral-USB-Accelerator-datasheet.pdf",
+      "locator": "datasheet v1.4, Features and Description",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "the datasheet states no memory at all (neither SRAM nor DRAM); no device DRAM is claimed"
+    },
+    "host_interface": {
+      "value": {
+        "bus": "usb",
+        "standard": "USB 3.0 (USB 3.1 Gen 1) Type-C",
+        "gbps": 5
+      },
+      "source_uri": "https://gweb-coral-full.uc.r.appspot.com/static/files/Coral-USB-Accelerator-datasheet.pdf",
+      "locator": "Features; Table 1",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "board_power_w": {
+      "value": 2,
+      "unit": "W",
+      "source_uri": "https://gweb-coral-full.uc.r.appspot.com/static/files/Coral-USB-Accelerator-datasheet.pdf",
+      "locator": "Description, '4 TOPS), using 2 watts of power'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "supply needs at least 500 mA at 5 V, peak 900 mA (section 5)"
+    },
+    "peak_compute": {
+      "value": [
+        {
+          "precision": "int8",
+          "tops": 4
+        }
+      ],
+      "source_uri": "https://gweb-coral-full.uc.r.appspot.com/static/files/Coral-USB-Accelerator-datasheet.pdf",
+      "locator": "Features, '4 TOPS total peak performance (int8)'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "backends": {
+      "value": [
+        "edgetpu"
+      ],
+      "source_uri": "https://gweb-coral-full.uc.r.appspot.com/static/files/Coral-USB-Accelerator-datasheet.pdf",
+      "locator": "Description, 'accelerates TensorFlow Lite models'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Edge TPU runtime with TensorFlow Lite models compiled for the Edge TPU"
+    },
+    "host_os": {
+      "value": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "source_uri": "https://gweb-coral-full.uc.r.appspot.com/static/files/Coral-USB-Accelerator-datasheet.pdf",
+      "locator": "Features; section 1 system requirements",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "part_numbers": {
+      "value": [
+        "G950-01456-01",
+        "G950-06809-01"
+      ],
+      "source_uri": "https://gweb-coral-full.uc.r.appspot.com/static/files/Coral-USB-Accelerator-datasheet.pdf",
+      "locator": "Ordering information",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "'varies by region'"
+    },
+    "lifecycle": {
+      "value": null,
+      "source_uri": "https://developers.google.com/coral",
+      "locator": "landing page; coral.ai product pages redirect here",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "no official statement of first-generation availability or discontinuation; the page covers Coral NPU and the Synaptics Coralboard"
+    },
+    "precision_assessment": {
+      "fp32": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "datasheet names int8 only"
+      },
+      "tf32": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "datasheet names int8 only"
+      },
+      "bf16": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "datasheet names int8 only"
+      },
+      "fp16": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "datasheet names int8 only"
+      },
+      "fp8": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "datasheet names int8 only"
+      },
+      "int8": {
+        "value": "supported",
+        "source_uri": "https://gweb-coral-full.uc.r.appspot.com/static/files/Coral-USB-Accelerator-datasheet.pdf",
+        "locator": "Features, 'peak performance (int8)'",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "int4": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "datasheet names int8 only"
+      }
+    },
+    "v1_projection": {
+      "eligible": false,
+      "blockers": [
+        "no device DRAM: v1 vram_gb would read 0 GB as a memory capacity (#46)",
+        "precision list not settled by a published source: fp32, tf32, bf16, fp16, fp8, int4 (frozen evaluator treats omission as unsupported)",
+        "no published lifecycle state for v1 status"
+      ],
+      "spec": null
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://gweb-coral-full.uc.r.appspot.com/static/files/Coral-USB-Accelerator-datasheet.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Google datasheet v1.4; coral.ai/docs redirects to this Google-operated archive host. Cited by facts below."
+    },
+    {
+      "source_uri": "https://developers.google.com/coral",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official Coral landing page; target of coral.ai product-page redirects."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}
