@@ -1,0 +1,207 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "intel-arc-pro-b60",
+  "kind": "accelerator",
+  "tier": "T2",
+  "name": "Intel Arc Pro B60 (Intel reference specification)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Intel",
+    "model_name": "Arc Pro B60",
+    "accelerator_type": "gpu",
+    "physical_form": "pcie_card",
+    "memory_kind": "dedicated",
+    "memory_gb": {
+      "value": 24,
+      "unit": "GB",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/243916/intel-arc-pro-b60-graphics/specifications.html",
+      "locator": "Memory Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "24 GB GDDR6, 19 Gbps"
+    },
+    "memory_type": {
+      "value": "GDDR6",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/243916/intel-arc-pro-b60-graphics/specifications.html",
+      "locator": "Memory Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_bus_bits": {
+      "value": 192,
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/243916/intel-arc-pro-b60-graphics/specifications.html",
+      "locator": "Graphics Memory Interface",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_bandwidth_gbs": {
+      "value": 456,
+      "unit": "GB/s",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/243916/intel-arc-pro-b60-graphics/specifications.html",
+      "locator": "Memory Specifications, bandwidth",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "host_interface": {
+      "value": {
+        "bus": "pcie",
+        "gen": 5,
+        "lanes": 8
+      },
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/243916/intel-arc-pro-b60-graphics/specifications.html",
+      "locator": "PCI Express Configurations",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "datasheet: 'Gen 5.0 x16 (x8 Electrical)'"
+    },
+    "board_power_w": {
+      "value": 200,
+      "unit": "W",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/243916/intel-arc-pro-b60-graphics/specifications.html",
+      "locator": "GPU Specifications, 'TBP 200 W'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "datasheet range 120-200 W; Intel reference specification, partner designs vary"
+    },
+    "peak_compute": {
+      "value": [
+        {
+          "precision": "fp32",
+          "tflops": 12.28
+        },
+        {
+          "precision": "int8",
+          "tops": 197,
+          "sparse": false
+        }
+      ],
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/243916/intel-arc-pro-b60-graphics/specifications.html",
+      "locator": "GPU TFLOPS (FP32); GPU Peak TOPS (Int8)",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "INT8 is dense XMX throughput (datasheet footnote 1)"
+    },
+    "architecture": {
+      "value": "Xe2 (Battlemage), 20 Xe-cores, 160 XMX engines",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/243916/intel-arc-pro-b60-graphics/specifications.html",
+      "locator": "Essentials; GPU Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "board_partner_only": {
+      "value": true,
+      "source_uri": "https://download.intel.com/newsroom/2025/client-computing/Intel-Arc-Pro-B60-Data-Sheet.pdf",
+      "locator": "p.1, 'Intel version not available for purchase'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "sold only as partner cards; one record covers the reference specification"
+    },
+    "backends": {
+      "value": [
+        "oneapi",
+        "openvino"
+      ],
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/243916/intel-arc-pro-b60-graphics/specifications.html",
+      "locator": "Supported Technologies, oneAPI / OpenVINO / IPEX support",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "launch": {
+      "value": "Q2'25",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/243916/intel-arc-pro-b60-graphics/specifications.html",
+      "locator": "Essentials, Launch Date",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "lifecycle": {
+      "value": "active",
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/243916/intel-arc-pro-b60-graphics/specifications.html",
+      "locator": "ARK page lists the product as launched",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "precision_assessment": {
+      "fp32": {
+        "value": "supported",
+        "source_uri": "https://www.intel.com/content/www/us/en/products/sku/243916/intel-arc-pro-b60-graphics/specifications.html",
+        "locator": "GPU TFLOPS (FP32) 12.28",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "tf32": {
+        "value": "supported",
+        "source_uri": "https://download.intel.com/newsroom/2024/client-computing/Intel-Arc-B580-B570-Media-Deck.pdf",
+        "locator": "p.14, Xe2 core: 'Xe matrix extensions — Support for INT2, INT4, INT8, FP16, BF16, TF32'",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "stated for the Xe2 core in the B580 deck; applies to B60 by shared architecture, not by a B60 source"
+      },
+      "bf16": {
+        "value": "supported",
+        "source_uri": "https://download.intel.com/newsroom/2024/client-computing/Intel-Arc-B580-B570-Media-Deck.pdf",
+        "locator": "p.14, Xe2 core: 'Xe matrix extensions — Support for INT2, INT4, INT8, FP16, BF16, TF32'",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Xe2 architecture statement, not a B60 source"
+      },
+      "fp16": {
+        "value": "supported",
+        "source_uri": "https://download.intel.com/newsroom/2024/client-computing/Intel-Arc-B580-B570-Media-Deck.pdf",
+        "locator": "p.14, Xe2 core: 'Xe matrix extensions — Support for INT2, INT4, INT8, FP16, BF16, TF32'",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Xe2 architecture statement, not a B60 source"
+      },
+      "fp8": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "no Intel source names FP8 as a hardware data type for Xe2; the Arc Pro press deck shows an FP8 model running, which is software use"
+      },
+      "int8": {
+        "value": "supported",
+        "source_uri": "https://www.intel.com/content/www/us/en/products/sku/243916/intel-arc-pro-b60-graphics/specifications.html",
+        "locator": "GPU Peak TOPS (Int8) 197",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "int4": {
+        "value": "supported",
+        "source_uri": "https://download.intel.com/newsroom/2024/client-computing/Intel-Arc-B580-B570-Media-Deck.pdf",
+        "locator": "p.14, Xe2 core: 'Xe matrix extensions — Support for INT2, INT4, INT8, FP16, BF16, TF32'",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Xe2 architecture statement, not a B60 source"
+      }
+    },
+    "v1_projection": {
+      "eligible": false,
+      "blockers": [
+        "precision list not settled by a published source: tf32, bf16, fp16, fp8, int4 (frozen evaluator treats omission as unsupported)"
+      ],
+      "spec": null
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.intel.com/content/www/us/en/products/sku/243916/intel-arc-pro-b60-graphics/specifications.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 13 fact(s)."
+    },
+    {
+      "source_uri": "https://download.intel.com/newsroom/2025/client-computing/Intel-Arc-Pro-B60-Data-Sheet.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 1 fact(s)."
+    },
+    {
+      "source_uri": "https://download.intel.com/newsroom/2024/client-computing/Intel-Arc-B580-B570-Media-Deck.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 4 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

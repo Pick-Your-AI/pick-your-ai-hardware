@@ -1,0 +1,157 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "hailo-8-m2",
+  "kind": "accelerator",
+  "tier": "T2",
+  "name": "Hailo-8 M.2 AI acceleration module",
+  "version": "2026-12-03",
+  "description": "Vision-class accelerator without device DRAM; not a candidate for language models.",
+  "spec": {
+    "vendor": "Hailo",
+    "model_name": "Hailo-8 M.2 AI Acceleration Module",
+    "accelerator_type": "npu",
+    "physical_form": "m2_module",
+    "memory_kind": "on_chip_only",
+    "memory_gb": {
+      "value": 0,
+      "unit": "GB",
+      "source_uri": "https://hailo.ai/products/ai-accelerators/hailo-8-ai-accelerator/",
+      "locator": "'Fully Integrated Memory – No External DRAM Required'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "no external DRAM; weights live in on-die memory, so there is no device-memory capacity to compare with model size"
+    },
+    "host_interface": {
+      "value": {
+        "bus": "pcie",
+        "gen": 3,
+        "lanes": 4
+      },
+      "source_uri": "https://hailo.ai/products/ai-accelerators/hailo-8-m2-ai-acceleration-module/",
+      "locator": "Technical Specifications, Key M interface",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Key M 'PCIe Gen-3.0, 4 lanes'; the B+M variant is 2 lanes and A+E also exists"
+    },
+    "board_power_w": {
+      "value": 2.5,
+      "unit": "W",
+      "source_uri": "https://hailo.ai/products/ai-accelerators/hailo-8-ai-accelerator/",
+      "locator": "chip page, 'typical power consumption of 2.5W'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "chip typical power; the module page publishes no wattage"
+    },
+    "peak_compute": {
+      "value": [
+        {
+          "precision": "int8",
+          "tops": 26
+        }
+      ],
+      "source_uri": "https://hailo.ai/products/ai-accelerators/hailo-8-m2-ai-acceleration-module/",
+      "locator": "Technical Specifications, 'up to 26 TOPS'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "precision from the performance footnote 'batch=1 and INT8'"
+    },
+    "backends": {
+      "value": [
+        "hailort"
+      ],
+      "source_uri": "https://hailo.ai/products/ai-accelerators/hailo-8-m2-ai-acceleration-module/",
+      "locator": "Technical Specifications, frameworks",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "page lists source frameworks (TensorFlow, TensorFlow Lite, ONNX, Keras, PyTorch); the runtime name HailoRT is from Hailo's other module pages"
+    },
+    "host_os": {
+      "value": [
+        "Linux",
+        "Windows"
+      ],
+      "source_uri": "https://hailo.ai/products/ai-accelerators/hailo-8-m2-ai-acceleration-module/",
+      "locator": "Technical Specifications, OS",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "lifecycle": {
+      "value": "active",
+      "source_uri": "https://hailo.ai/products/ai-accelerators/hailo-8-m2-ai-acceleration-module/",
+      "locator": "listed on the current products page",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "precision_assessment": {
+      "fp32": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "vendor publishes TOPS only for the integer formats it names; no statement either way for this format"
+      },
+      "tf32": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "vendor publishes TOPS only for the integer formats it names; no statement either way for this format"
+      },
+      "bf16": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "vendor publishes TOPS only for the integer formats it names; no statement either way for this format"
+      },
+      "fp16": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "vendor publishes TOPS only for the integer formats it names; no statement either way for this format"
+      },
+      "fp8": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "vendor publishes TOPS only for the integer formats it names; no statement either way for this format"
+      },
+      "int8": {
+        "value": "supported",
+        "source_uri": "https://hailo.ai/products/ai-accelerators/hailo-8-m2-ai-acceleration-module/",
+        "locator": "performance footnote 'figures are for batch=1 and INT8'",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "the footnote states the benchmark precision, not a full precision list"
+      },
+      "int4": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "vendor publishes TOPS only for the integer formats it names; no statement either way for this format"
+      }
+    },
+    "v1_projection": {
+      "eligible": false,
+      "blockers": [
+        "no device DRAM: v1 vram_gb would read 0 GB as a memory capacity (#46)",
+        "precision list not settled by a published source: fp32, tf32, bf16, fp16, fp8, int8, int4 (frozen evaluator treats omission as unsupported)",
+        "no positively sourced precision"
+      ],
+      "spec": null
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://hailo.ai/products/ai-accelerators/hailo-8-ai-accelerator/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 2 fact(s)."
+    },
+    {
+      "source_uri": "https://hailo.ai/products/ai-accelerators/hailo-8-m2-ai-acceleration-module/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 6 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}
