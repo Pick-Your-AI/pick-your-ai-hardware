@@ -22,3 +22,7 @@ Tracked in internal-discussion:
 - #24 Hardware vendor research (CES)
 
 Existing hardware research: research `research/T2-infrastructure/` (16 NVIDIA accelerator records, edge accelerators, measurements).
+
+## Prices
+
+[`pricing/`](pricing/README.md): dated retail, launch-MSRP and AWS instance-hour observations for the research T2 accelerators and compute profiles, with a coverage report and a contracts/v1 Pricebook export. Check: `python scripts/pricing.py validate && python scripts/pricing.py coverage && python -m unittest discover -s tests`.
