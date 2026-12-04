@@ -27,7 +27,7 @@ Each kind means one thing, so a launch price never gets mistaken for a shelf pri
 
 | `kind` | `price` | `unit` | Meaning |
 |---|---|---|---|
-| `retail_offer` | required | `card` | price a retailer showed on the page at `observed_at`, new condition, before tax and shipping |
+| `retail_offer` | required | `card` | advertised price as displayed at `observed_at`, before tax and shipping. Not a completed sale. Also needs `seller_type` (`retailer_first_party`, or `marketplace_third_party` when someone other than the site operator sells it), `condition` (`new`, or `not_stated` when the page says nothing; used, refurbished and open-box are out of scope) and `seller_sku` when shown |
 | `launch_msrp` | required | `card` | manufacturer launch price from a first-party announcement (`announced_on`). Not a current price and not seen at a retailer |
 | `unavailable` | `null` | `card` | a retailer was checked and showed no buyable price (`not_listed`, `call_for_price`, `discontinued`). A price that appears only in page markup goes in `conditions`, never in `price` |
 | `instance_hour` | required | `instance_hour` | published on-demand rate for a whole instance, with `gpus_per_instance`. That count must equal the profile's `accelerator_count` |
@@ -38,8 +38,8 @@ Per-GPU-hour is never stored. `export` computes it as instance-hour ÷ `gpus_per
 
 | Accelerator | Retail / street | Launch MSRP |
 |---|---|---|
-| A100 80GB | **unavailable**: Central Computer "Call for Price", out of stock; CDW not listed (this PR) | none: data-center part, no NVIDIA list price |
-| GeForce RTX 4090 | **unavailable**: not listed new at Central Computer or CDW (this PR) | $1,599, 2022-09-20 (this PR) |
+| A100 80GB | $16,535.00, SabrePC, PCIe board MPN 900-21001-0020-100, out of stock, condition not stated (this PR). Unavailable: Central Computer "Call for Price"; CDW not listed (this PR) | none: data-center part, no NVIDIA list price |
+| GeForce RTX 4090 | no verified priced offer. Not listed at Central Computer or CDW; Dell's product URL redirects to its accessories page (this PR). One unverified lead (below) | $1,599, 2022-09-20 (this PR) |
 | GeForce RTX 5090 | $6,999.99, out of stock (#532) | $1,999 (hardware PR #2, FE record) |
 | GeForce RTX 5080 | $1,999.99 (#532) | $999 (this PR) |
 | GeForce RTX 5070 Ti | $1,299.99 (#532) | $749 (this PR) |
@@ -56,9 +56,18 @@ Per-GPU-hour is never stored. `export` computes it as instance-hour ÷ `gpus_per
 | `aws-ec2-g6e-xlarge-us-east-1` (1× L40S) | $1.861 | 1 | $1.861 (same thing) |
 | `aws-ec2-p4de-24xlarge-us-east-1` (8× A100 80GB) | $27.44705 | 8 | $3.43088125 (**derived**) |
 
-AWS source: Price List bulk CSV, offer version `20261203190139` (published 2026-12-03T19:01:39Z), vendor effective date 2026-12-01, read 2026-12-04T00:33:23Z. These are the same amounts as research #532's `gpu_hour` rates (offer version `20261201195509`), so `crosscheck` passes.
+AWS source: the immutable Price List URL for offer version `20261203190139` (https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/20261203190139/us-east-1/index.csv, published 2026-12-03T19:01:39Z, effective 2026-12-01 per the version index), read 2026-12-04T00:43:28Z. The `current/` alias gave the same rates at 00:33:23Z. These are the same amounts as research #532's `gpu_hour` rates (offer version `20261201195509`), so `crosscheck` passes.
 
-Retail prices are USD, US retailers, as shown on the page. They exclude tax, shipping and rebates. Nothing was bought and no quotes were requested. Retailers that refused automated reads (Newegg, B&H, Micro Center: HTTP 403 on 2026-12-04) were skipped and not worked around.
+Retail prices are USD, US retailers, as shown on the page. They exclude tax, shipping and rebates. Each one is a single seller at one moment: it does not show general availability, the lowest price or a price anyone actually paid. "Unavailable" means only that the named retailer showed no buyable price. Nothing was bought and no quotes were requested. Retailers that refused automated reads (Newegg, B&H, Micro Center, ServerSupply, ServerOrbit, The Server Store, DirectMacro: HTTP 403 on 2026-12-04) were skipped and not worked around.
+
+### Unverified leads
+
+`coverage.json` `unverified_leads` lists offers that someone reported but that this tooling could not read. They never count as coverage. Recording one as an observation requires reading the page and capturing seller, seller type, SKU, condition and time.
+
+| Item | Reported | Why not recorded |
+|---|---|---|
+| A100 80GB PCIe | ServerSupply, USD 25,775.00, "brand new", NVIDIA 900-21001-0020-100 | HTTP 403; automated fetch refused |
+| RTX 4090 (PNY VCG409024TFXPB1 add-in board) | Newegg listing, USD 4,999.00, sold and shipped by marketplace seller Alliance Group (USA), not Newegg | HTTP 403; automated fetch refused |
 
 ## Review notes on the upstream work
 

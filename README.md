@@ -17,12 +17,8 @@ Tracked in internal-discussion:
 - #45 Add PC build component types
 - #46 Add the missing accelerator spec fields
 - #47 Add non-NVIDIA accelerator records
-- #48 Record retail prices and GPU-hour rates
+- #48 Record retail prices and GPU-hour rates: [`pricing/`](pricing/README.md)
 - #49 Link benchmark measurements to catalog items
 - #24 Hardware vendor research (CES)
 
 Existing hardware research: research `research/T2-infrastructure/` (16 NVIDIA accelerator records, edge accelerators, measurements).
-
-## Prices
-
-[`pricing/`](pricing/README.md): dated retail, launch-MSRP and AWS instance-hour observations for the research T2 accelerators and compute profiles, with a coverage report and a contracts/v1 Pricebook export. Check: `python scripts/pricing.py validate && python scripts/pricing.py coverage && python -m unittest discover -s tests`.
