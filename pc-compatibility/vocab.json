@@ -1,0 +1,66 @@
+{
+  "schema_version": "pc-compat-vocab-0.1",
+  "contract_status": "proposed",
+  "description": "Controlled vocabularies for the proposed typed PC compatibility fields. Canonical ids are compared by equality only. Aliases are the vendor labels observed in the proposed hardware records (pick-your-ai-hardware PR #2 at 27969803ab491435f59d1fb87a26ff5d9edea21d, catalog/proposed); each of those records cites the vendor page the label was read from. A label that is not listed here never matches anything: it becomes a named unknown.",
+  "basis_values": {
+    "pr2_label": "The alias string occurs verbatim as a sourced fact value in a PR #2 record; the record's own source_uri and locator back it.",
+    "pr2_label_parenthetical": "The physical contact count is stated inside a PR #2 label, e.g. 'SP5 (LGA6096)'.",
+    "illustrative": "Added so the vocabulary and tests are complete; no PR #2 record uses it yet. Needs a sourced record before it is relied on."
+  },
+  "sockets": {
+    "am4": {"vendor": "AMD", "mount": "socketed", "contacts": null, "aliases": ["AM4"], "basis": "pr2_label"},
+    "am5": {"vendor": "AMD", "mount": "socketed", "contacts": null, "aliases": ["AM5"], "basis": "pr2_label"},
+    "sp3": {"vendor": "AMD", "mount": "socketed", "contacts": "LGA4094", "aliases": ["SP3 (LGA4094)", "SP3"], "basis": "pr2_label_parenthetical"},
+    "sp5": {"vendor": "AMD", "mount": "socketed", "contacts": "LGA6096", "aliases": ["SP5", "SP5 (LGA6096)"], "basis": "pr2_label_parenthetical"},
+    "sp6": {"vendor": "AMD", "mount": "socketed", "contacts": "LGA4844", "aliases": ["SP6", "SP6 (LGA4844)"], "basis": "pr2_label_parenthetical", "note": "Same contact count as sTR5 but a different socket; equal contact counts never make two sockets compatible."},
+    "str5": {"vendor": "AMD", "mount": "socketed", "contacts": "LGA4844", "aliases": ["sTR5", "sTR5 (LGA4844)"], "basis": "pr2_label_parenthetical"},
+    "fp11": {"vendor": "AMD", "mount": "soldered", "contacts": null, "aliases": ["FP11"], "basis": "pr2_label", "note": "BGA package used by the Ryzen AI Max records; not a field-replaceable socket."},
+    "lga1700": {"vendor": "Intel", "mount": "socketed", "contacts": "LGA1700", "aliases": ["LGA1700", "FCLGA1700"], "basis": "pr2_label"},
+    "lga1851": {"vendor": "Intel", "mount": "socketed", "contacts": "LGA1851", "aliases": ["LGA1851", "FCLGA1851"], "basis": "pr2_label"},
+    "lga4677": {"vendor": "Intel", "mount": "socketed", "contacts": "LGA4677", "aliases": ["LGA4677", "FCLGA4677", "LGA4677 (Socket E)", "LGA4677 (Socket E1)"], "basis": "pr2_label"},
+    "lga4710": {"vendor": "Intel", "mount": "socketed", "contacts": "LGA4710", "aliases": ["FCLGA4710", "LGA4710 (Socket E2)", "LGA4710-2"], "basis": "pr2_label"},
+    "lga7529": {"vendor": "Intel", "mount": "socketed", "contacts": "LGA7529", "aliases": ["FCLGA7529"], "basis": "pr2_label"},
+    "soldered_soc": {"vendor": null, "mount": "soldered", "contacts": null, "aliases": ["soldered SoC (no socket)"], "basis": "pr2_label"}
+  },
+  "memory_generations": {
+    "ddr4": {"aliases": ["DDR4"], "basis": "pr2_label"},
+    "ddr5": {"aliases": ["DDR5"], "basis": "pr2_label"},
+    "lpddr5x": {"aliases": ["LPDDR5x", "LPDDR5X"], "basis": "pr2_label"},
+    "lpddr5": {"aliases": ["LPDDR5"], "basis": "illustrative"},
+    "unified_on_package": {"aliases": ["unified memory"], "basis": "pr2_label", "note": "Apple records state no DRAM generation; on-package memory is never a DIY population."}
+  },
+  "memory_module_forms": {
+    "udimm": {"tokens": ["UDIMM", "unbuffered"], "basis": "pr2_label"},
+    "cudimm": {"tokens": ["CUDIMM"], "basis": "pr2_label", "note": "Several boards accept CUDIMM only with the clock driver in bypass; the raw text is kept as a warning."},
+    "sodimm": {"tokens": ["SODIMM", "SO-DIMM"], "basis": "illustrative"},
+    "rdimm": {"tokens": ["RDIMM", "Registered"], "basis": "pr2_label"},
+    "rdimm_3ds": {"tokens": ["3DS RDIMM", "RDIMM-3DS", "3DS-RDIMM", "RDIMM 3DS"], "basis": "pr2_label"},
+    "lrdimm": {"tokens": ["LRDIMM"], "basis": "pr2_label"},
+    "mrdimm": {"tokens": ["MRDIMM"], "basis": "pr2_label"},
+    "nvdimm": {"tokens": ["NVDIMM"], "basis": "pr2_label"},
+    "on_package": {"tokens": ["on-package", "unified memory"], "basis": "pr2_label"}
+  },
+  "ecc_support": {
+    "supported": "ECC modules run with ECC active.",
+    "inactive": "ECC modules are accepted but run without ECC.",
+    "unsupported": "Only non-ECC modules are listed.",
+    "required": "Only ECC modules are accepted (registered memory is always ECC)."
+  },
+  "board_form_factors": {
+    "atx": {"aliases": ["ATX"], "basis": "pr2_label", "observed_mm": {"w": 305, "d": 244}, "observed_note": "40 of 47 PR #2 ATX boards publish 305 x 244 mm (12 x 9.6 in)."},
+    "micro_atx": {"aliases": ["Micro-ATX", "mATX", "microATX"], "basis": "illustrative", "observed_mm": null},
+    "deep_micro_atx": {"aliases": ["Deep Micro-ATX"], "basis": "pr2_label", "observed_mm": null, "note": "Vendor-specific; fit is decided by dimensions."},
+    "mini_itx": {"aliases": ["Mini-ITX", "mITX"], "basis": "illustrative", "observed_mm": null},
+    "e_atx": {"aliases": ["E-ATX", "EATX"], "basis": "pr2_label", "observed_mm": null, "note": "Not one size: the 23 PR #2 E-ATX/EATX boards publish depths from 264 to 335.2 mm, and one is 312.4 mm wide. Fit is decided by dimensions; mounting holes are not modelled."},
+    "ssi_ceb": {"aliases": ["CEB", "SSI CEB", "SSI-CEB"], "basis": "pr2_label", "observed_mm": null},
+    "ssi_eeb": {"aliases": ["EEB", "SSI EEB", "SSI-EEB"], "basis": "pr2_label", "observed_mm": null},
+    "nonstandard": {"aliases": ["CEB-like", "ATX-compatible (extended dimensions)"], "basis": "pr2_label", "observed_mm": null, "note": "The label itself says the board is not the standard size; dimensions decide fit."},
+    "proprietary": {"aliases": ["Proprietary"], "basis": "pr2_label", "observed_mm": null, "note": "Server boards for a specific chassis; a desktop case fit is never assumed."}
+  },
+  "psu_form_factors": {
+    "atx": {"aliases": ["ATX"], "basis": "illustrative", "note": "PR #2 PSU records carry 'ATX 3.1 / PCIe 5.1', which is the power-delivery revision, not the physical form factor."},
+    "sfx": {"aliases": ["SFX"], "basis": "illustrative"},
+    "sfx_l": {"aliases": ["SFX-L"], "basis": "illustrative"},
+    "crps": {"aliases": ["CRPS"], "basis": "illustrative"}
+  }
+}

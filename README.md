@@ -22,3 +22,5 @@ Tracked in internal-discussion:
 - #24 Hardware vendor research (CES)
 
 Existing hardware research: research `research/T2-infrastructure/` (16 NVIDIA accelerator records, edge accelerators, measurements).
+
+Typed compatibility fields for PC parts (socket, memory, wattage, form factor): proposal and reference check in [`pc-compatibility/`](pc-compatibility/README.md) (#45; contract acceptance through research #40).
