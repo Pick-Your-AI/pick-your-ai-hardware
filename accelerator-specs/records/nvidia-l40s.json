@@ -1,0 +1,285 @@
+{
+  "schema_version": "accelerator-specs-proposed-0.1",
+  "contract_status": "proposed",
+  "catalog_id": "nvidia-l40s",
+  "target": {
+    "repository": "Pick-Your-AI/pick-your-ai-research",
+    "commit": "01608126652bd67bafd61763039a2e2d9ffaf8e1",
+    "path": "catalog/proposals/t2-compute-nvidia-l40s-2026-10-16.json",
+    "blob": "365ded67705f92c6cab0da10ac6505105f798abb",
+    "catalog_version": "2026-10-16",
+    "v1_spec": {
+      "vram_gb": 48,
+      "rated_power_w": 350,
+      "interconnect": "pcie"
+    }
+  },
+  "checked_at": "2026-12-04",
+  "facts": {
+    "architecture": {
+      "value": "Ada Lovelace",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'GPU Architecture'"
+    },
+    "compute_capability": {
+      "value": "8.9",
+      "basis": "published",
+      "source_id": "nvidia-cuda-gpus",
+      "locator": "heading 8.9, entry 'NVIDIA L40S'"
+    },
+    "memory_kind": {
+      "value": "dedicated",
+      "basis": "inferred",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'GPU Memory: 48GB GDDR6 with ECC'",
+      "note": "Discrete PCIe accelerator with its own GDDR6 memory; 'dedicated' is our classification, not a vendor term."
+    },
+    "memory_installed_gb": {
+      "value": 48,
+      "unit": "GB",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'GPU Memory'"
+    },
+    "memory_technology": {
+      "value": "GDDR6",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'GPU Memory' (with ECC)"
+    },
+    "memory_bus_width_bits": {
+      "value": null,
+      "unit": "bit",
+      "basis": "unknown",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table",
+      "note": "The L40S specifications table gives no memory interface width."
+    },
+    "memory_data_rate_gbps": {
+      "value": null,
+      "unit": "Gbps",
+      "basis": "unknown",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table",
+      "note": "The L40S specifications table gives no memory data rate."
+    },
+    "memory_bandwidth_gb_s": {
+      "value": 864,
+      "unit": "GB/s",
+      "rate_basis": "vendor_peak",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'Memory Bandwidth: 864GB/s'"
+    },
+    "pcie_generation": {
+      "value": 4,
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'Interconnect Interface: PCIe Gen4 x16: 64GB/s bidirectional'"
+    },
+    "pcie_link_lanes": {
+      "value": 16,
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'Interconnect Interface'"
+    },
+    "physical_form": {
+      "value": "pcie_card",
+      "basis": "inferred",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'Interconnect Interface' and 'Form Factor'",
+      "note": "PCIe dual-slot board; the enum value is our classification."
+    },
+    "slot_width": {
+      "value": 2,
+      "unit": "slot",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'Form Factor: 4.4\" (H) x 10.5\" (L), dual slot'"
+    },
+    "height_class": {
+      "value": "full_height",
+      "basis": "inferred",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'Form Factor'",
+      "note": "4.4 in is the PCIe full-height bracket dimension; the page does not use the words 'full height'."
+    },
+    "card_length": {
+      "value": 10.5,
+      "unit": "in",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'Form Factor'"
+    },
+    "card_height": {
+      "value": 4.4,
+      "unit": "in",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'Form Factor'"
+    },
+    "thermal_solution": {
+      "value": "passive",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'Thermal: Passive'",
+      "note": "Passive cooling needs vendor-qualified server airflow."
+    },
+    "rated_power": {
+      "value": 350,
+      "unit": "W",
+      "power_scope": "board",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'Max Power Consumption: 350W'"
+    }
+  },
+  "throughput": [
+    {
+      "precision": "fp32",
+      "pipeline": "non_tensor",
+      "accumulate": null,
+      "sparsity": "dense",
+      "value": 91.6,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'FP32 TFLOPS'"
+    },
+    {
+      "precision": "tf32",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "dense",
+      "value": 183,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'TF32 Tensor Core TFLOPS: 183 I 366*'"
+    },
+    {
+      "precision": "tf32",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "sparse",
+      "value": 366,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'TF32 Tensor Core TFLOPS: 183 I 366*'"
+    },
+    {
+      "precision": "bf16",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "dense",
+      "value": 362.05,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'BFLOAT16 Tensor Core TFLOPS: 362.05 I 733*'"
+    },
+    {
+      "precision": "bf16",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "sparse",
+      "value": 733,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'BFLOAT16 Tensor Core TFLOPS: 362.05 I 733*'"
+    },
+    {
+      "precision": "fp16",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "dense",
+      "value": 362.05,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'FP16 Tensor Core: 362.05 I 733*'"
+    },
+    {
+      "precision": "fp16",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "sparse",
+      "value": 733,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'FP16 Tensor Core: 362.05 I 733*'"
+    },
+    {
+      "precision": "fp8",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "dense",
+      "value": 733,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'FP8 Tensor Core: 733 I 1,466*'"
+    },
+    {
+      "precision": "fp8",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "sparse",
+      "value": 1466,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'FP8 Tensor Core: 733 I 1,466*'"
+    },
+    {
+      "precision": "int8",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "dense",
+      "value": 733,
+      "unit": "TOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'Peak INT8 Tensor TOPS: 733 I 1,466*'",
+      "note": "The page prints INT8 and INT4 with the same '733 I 1,466*' values; INT4 is therefore not recorded until a datasheet resolves it."
+    },
+    {
+      "precision": "int8",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "sparse",
+      "value": 1466,
+      "unit": "TOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-l40s-product-page",
+      "locator": "'NVIDIA L40S GPU Specifications' table, 'Peak INT8 Tensor TOPS: 733 I 1,466*'",
+      "note": "The page prints INT8 and INT4 with the same '733 I 1,466*' values; INT4 is therefore not recorded until a datasheet resolves it."
+    }
+  ]
+}

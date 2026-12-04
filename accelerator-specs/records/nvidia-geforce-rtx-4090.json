@@ -1,0 +1,366 @@
+{
+  "schema_version": "accelerator-specs-proposed-0.1",
+  "contract_status": "proposed",
+  "catalog_id": "nvidia-geforce-rtx-4090",
+  "target": {
+    "repository": "Pick-Your-AI/pick-your-ai-research",
+    "commit": "01608126652bd67bafd61763039a2e2d9ffaf8e1",
+    "path": "catalog/proposals/t2-compute-nvidia-geforce-rtx-4090-2026-10-18.json",
+    "blob": "54d44482bd6224a1642a23d9b672c30d44828276",
+    "catalog_version": "2026-10-18",
+    "v1_spec": {
+      "vram_gb": 24,
+      "rated_power_w": 450,
+      "interconnect": "pcie"
+    }
+  },
+  "checked_at": "2026-12-04",
+  "facts": {
+    "architecture": {
+      "value": "Ada Lovelace",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'GPU Architecture'"
+    },
+    "compute_capability": {
+      "value": "8.9",
+      "basis": "published",
+      "source_id": "nvidia-cuda-gpus",
+      "locator": "heading 8.9, entry 'GeForce RTX 4090'"
+    },
+    "memory_kind": {
+      "value": "dedicated",
+      "basis": "inferred",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Frame Buffer Memory Size and Type'",
+      "note": "Discrete add-in card with its own GDDR6X frame buffer; 'dedicated' is our classification, not a vendor term."
+    },
+    "memory_installed_gb": {
+      "value": 24,
+      "unit": "GB",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Frame Buffer Memory Size and Type'"
+    },
+    "memory_technology": {
+      "value": "GDDR6X",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Frame Buffer Memory Size and Type'"
+    },
+    "memory_bus_width_bits": {
+      "value": 384,
+      "unit": "bit",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Memory Interface'"
+    },
+    "memory_data_rate_gbps": {
+      "value": 21,
+      "unit": "Gbps",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Memory Clock (Data Rate)'"
+    },
+    "memory_bandwidth_gb_s": {
+      "value": 1008,
+      "unit": "GB/s",
+      "rate_basis": "vendor_peak",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Memory Bandwidth'"
+    },
+    "pcie_generation": {
+      "value": 4,
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'PCI Express Interface: Gen 4'"
+    },
+    "pcie_link_lanes": {
+      "value": null,
+      "basis": "unknown",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'PCI Express Interface'",
+      "note": "The whitepaper and product page state the PCIe generation only, not the link width."
+    },
+    "physical_form": {
+      "value": "pcie_card",
+      "basis": "inferred",
+      "source_id": "nvidia-geforce-rtx-4090-page",
+      "locator": "specs, 'PCI Express Gen 4' and 'Card Dimensions'",
+      "note": "GeForce desktop graphics card; add-in-card form is our classification."
+    },
+    "slot_width": {
+      "value": 3,
+      "unit": "slot",
+      "variant_scope": "nvidia_built_card",
+      "basis": "published",
+      "source_id": "nvidia-geforce-rtx-4090-page",
+      "locator": "specs, 'Card Dimensions: Slots: 3-Slot (61mm)'",
+      "note": "NVIDIA-built (Founders Edition) card; partner cards differ."
+    },
+    "height_class": {
+      "value": null,
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-rtx-4090-page",
+      "locator": "specs, 'Card Dimensions'",
+      "note": "Consumer cards are not classified as full/half height by NVIDIA; card width is recorded in card_height."
+    },
+    "card_length": {
+      "value": 304,
+      "unit": "mm",
+      "variant_scope": "nvidia_built_card",
+      "basis": "published",
+      "source_id": "nvidia-geforce-rtx-4090-page",
+      "locator": "specs, 'Card Dimensions: Length'",
+      "note": "NVIDIA-built (Founders Edition) card; partner cards differ."
+    },
+    "card_height": {
+      "value": 137,
+      "unit": "mm",
+      "variant_scope": "nvidia_built_card",
+      "basis": "published",
+      "source_id": "nvidia-geforce-rtx-4090-page",
+      "locator": "specs, 'Card Dimensions: Width'",
+      "note": "NVIDIA labels this dimension 'Width' (height above the slot when installed). NVIDIA-built card; partner cards differ."
+    },
+    "thermal_solution": {
+      "value": null,
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-rtx-4090-page",
+      "locator": "specs",
+      "note": "The product page gives no thermal-solution row."
+    },
+    "rated_power": {
+      "value": 450,
+      "unit": "W",
+      "power_scope": "board",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'TGP (Total Graphics Power)'"
+    }
+  },
+  "throughput": [
+    {
+      "precision": "fp32",
+      "pipeline": "non_tensor",
+      "accumulate": null,
+      "sparsity": "dense",
+      "value": 82.6,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Peak FP32 TFLOPS (non-Tensor)'"
+    },
+    {
+      "precision": "tf32",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "dense",
+      "value": 82.6,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Peak TF32 Tensor TFLOPS'"
+    },
+    {
+      "precision": "tf32",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "sparse",
+      "value": 165.2,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Peak TF32 Tensor TFLOPS'"
+    },
+    {
+      "precision": "bf16",
+      "pipeline": "tensor",
+      "accumulate": "fp32",
+      "sparsity": "dense",
+      "value": 165.2,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Peak BF16 Tensor TFLOPS with FP32 Accumulate'"
+    },
+    {
+      "precision": "bf16",
+      "pipeline": "tensor",
+      "accumulate": "fp32",
+      "sparsity": "sparse",
+      "value": 330.4,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Peak BF16 Tensor TFLOPS with FP32 Accumulate'"
+    },
+    {
+      "precision": "fp16",
+      "pipeline": "tensor",
+      "accumulate": "fp32",
+      "sparsity": "dense",
+      "value": 165.2,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Peak FP16 Tensor TFLOPS with FP32 Accumulate'"
+    },
+    {
+      "precision": "fp16",
+      "pipeline": "tensor",
+      "accumulate": "fp32",
+      "sparsity": "sparse",
+      "value": 330.4,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Peak FP16 Tensor TFLOPS with FP32 Accumulate'"
+    },
+    {
+      "precision": "fp16",
+      "pipeline": "tensor",
+      "accumulate": "fp16",
+      "sparsity": "dense",
+      "value": 330.3,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Peak FP16 Tensor TFLOPS with FP16 Accumulate'"
+    },
+    {
+      "precision": "fp16",
+      "pipeline": "tensor",
+      "accumulate": "fp16",
+      "sparsity": "sparse",
+      "value": 660.6,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Peak FP16 Tensor TFLOPS with FP16 Accumulate'"
+    },
+    {
+      "precision": "fp8",
+      "pipeline": "tensor",
+      "accumulate": "fp32",
+      "sparsity": "dense",
+      "value": 330.3,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Peak FP8 Tensor TFLOPS with FP32 Accumulate' (footnote 4: corrected in v2.02)"
+    },
+    {
+      "precision": "fp8",
+      "pipeline": "tensor",
+      "accumulate": "fp32",
+      "sparsity": "sparse",
+      "value": 660.6,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Peak FP8 Tensor TFLOPS with FP32 Accumulate' (footnote 4: corrected in v2.02)"
+    },
+    {
+      "precision": "fp8",
+      "pipeline": "tensor",
+      "accumulate": "fp16",
+      "sparsity": "dense",
+      "value": 660.6,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Peak FP8 Tensor TFLOPS with FP16 Accumulate'"
+    },
+    {
+      "precision": "fp8",
+      "pipeline": "tensor",
+      "accumulate": "fp16",
+      "sparsity": "sparse",
+      "value": 1321.2,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Peak FP8 Tensor TFLOPS with FP16 Accumulate'"
+    },
+    {
+      "precision": "int8",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "dense",
+      "value": 660.6,
+      "unit": "TOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Peak INT8 Tensor TOPS'"
+    },
+    {
+      "precision": "int8",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "sparse",
+      "value": 1321.2,
+      "unit": "TOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Peak INT8 Tensor TOPS'"
+    },
+    {
+      "precision": "int4",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "dense",
+      "value": 1321.2,
+      "unit": "TOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Peak INT4 Tensor TOPS'"
+    },
+    {
+      "precision": "int4",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "sparse",
+      "value": 2642.4,
+      "unit": "TOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-ada-whitepaper-v2.02",
+      "locator": "Appendix A, Table 2 (printed pp.29-31), 'GeForce RTX 4090' column, 'Peak INT4 Tensor TOPS'"
+    }
+  ]
+}

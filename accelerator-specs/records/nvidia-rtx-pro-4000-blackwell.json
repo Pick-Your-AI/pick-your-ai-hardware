@@ -1,0 +1,167 @@
+{
+  "schema_version": "accelerator-specs-proposed-0.1",
+  "contract_status": "proposed",
+  "catalog_id": "nvidia-rtx-pro-4000-blackwell",
+  "target": {
+    "repository": "Pick-Your-AI/pick-your-ai-research",
+    "commit": "01608126652bd67bafd61763039a2e2d9ffaf8e1",
+    "path": "catalog/proposals/t2-compute-nvidia-rtx-pro-4000-blackwell-2026-10-18.json",
+    "blob": "0eccf896ace488af5a3fc6afedb04d855ce425ec",
+    "catalog_version": "2026-10-18",
+    "v1_spec": {
+      "vram_gb": 24,
+      "rated_power_w": 145,
+      "interconnect": "pcie"
+    }
+  },
+  "checked_at": "2026-12-04",
+  "facts": {
+    "architecture": {
+      "value": "Blackwell",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-4000-blackwell-datasheet",
+      "locator": "p.3 Technical Specifications, 'GPU Architecture'"
+    },
+    "compute_capability": {
+      "value": "12.0",
+      "basis": "published",
+      "source_id": "nvidia-cuda-gpus",
+      "locator": "heading 12.0, entry 'NVIDIA RTX PRO 4000 Blackwell'"
+    },
+    "memory_kind": {
+      "value": "dedicated",
+      "basis": "inferred",
+      "source_id": "nvidia-rtx-pro-4000-blackwell-datasheet",
+      "locator": "p.3 Technical Specifications, 'GPU Memory'",
+      "note": "Discrete add-in card with its own GDDR7 memory; 'dedicated' is our classification, not a vendor term."
+    },
+    "memory_installed_gb": {
+      "value": 24,
+      "unit": "GB",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-4000-blackwell-datasheet",
+      "locator": "p.3 Technical Specifications, 'GPU Memory'"
+    },
+    "memory_technology": {
+      "value": "GDDR7",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-4000-blackwell-datasheet",
+      "locator": "p.3 Technical Specifications, 'GPU Memory' (with ECC)"
+    },
+    "memory_bus_width_bits": {
+      "value": 192,
+      "unit": "bit",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-4000-blackwell-datasheet",
+      "locator": "p.3 Technical Specifications, 'Memory Interface'"
+    },
+    "memory_data_rate_gbps": {
+      "value": null,
+      "unit": "Gbps",
+      "basis": "unknown",
+      "source_id": "nvidia-rtx-pro-4000-blackwell-datasheet",
+      "locator": "p.3 Technical Specifications",
+      "note": "The datasheet states bus width and bandwidth but not the memory data rate; not derived."
+    },
+    "memory_bandwidth_gb_s": {
+      "value": 672,
+      "unit": "GB/s",
+      "rate_basis": "vendor_peak",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-4000-blackwell-datasheet",
+      "locator": "p.3 Technical Specifications, 'Memory andwidth' [sic]",
+      "note": "Row label is misprinted 'Memory andwidth' in the datasheet."
+    },
+    "pcie_generation": {
+      "value": 5,
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-4000-blackwell-datasheet",
+      "locator": "p.3 Technical Specifications, 'System Interface'"
+    },
+    "pcie_link_lanes": {
+      "value": 16,
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-4000-blackwell-datasheet",
+      "locator": "p.3 Technical Specifications, 'System Interface'"
+    },
+    "physical_form": {
+      "value": "pcie_card",
+      "basis": "inferred",
+      "source_id": "nvidia-rtx-pro-4000-blackwell-datasheet",
+      "locator": "p.3 Technical Specifications, 'System Interface' and 'Form Factor'",
+      "note": "PCIe add-in board per the datasheet's system interface and form factor rows; the enum value is our classification."
+    },
+    "slot_width": {
+      "value": 1,
+      "unit": "slot",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-4000-blackwell-datasheet",
+      "locator": "p.3 Technical Specifications, 'Form Factor'"
+    },
+    "height_class": {
+      "value": "full_height",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-4000-blackwell-datasheet",
+      "locator": "p.3 Technical Specifications, 'Form Factor'"
+    },
+    "card_length": {
+      "value": 9.5,
+      "unit": "in",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-4000-blackwell-datasheet",
+      "locator": "p.3 Technical Specifications, 'Form Factor'"
+    },
+    "card_height": {
+      "value": 4.4,
+      "unit": "in",
+      "basis": "inferred",
+      "source_id": "nvidia-rtx-pro-4000-blackwell-datasheet",
+      "locator": "p.3 Technical Specifications, 'Form Factor'",
+      "note": "The form-factor row gives '4.4\" x ... L' without an 'H' label; 4.4 in read as height (the row also says 'full height')."
+    },
+    "thermal_solution": {
+      "value": "active",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-4000-blackwell-datasheet",
+      "locator": "p.3 Technical Specifications, 'Thermal Solution'"
+    },
+    "rated_power": {
+      "value": 145,
+      "unit": "W",
+      "power_scope": "board",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-4000-blackwell-datasheet",
+      "locator": "p.3 Technical Specifications, 'Power Consumption: Total board power: 145 W'"
+    }
+  },
+  "throughput": [
+    {
+      "precision": "fp4",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "sparse",
+      "value": 1178,
+      "unit": "TOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "label": "AI TOPS",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-4000-blackwell-datasheet",
+      "locator": "p.3 Technical Specifications, 'AI Performance' row, footnote 2",
+      "note": "Footnote 2 defines the figure as FP4 TOPS with sparsity; no dense FP4 figure is published in this datasheet."
+    },
+    {
+      "precision": "fp32",
+      "pipeline": "non_tensor",
+      "accumulate": null,
+      "sparsity": "dense",
+      "value": 37,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-4000-blackwell-datasheet",
+      "locator": "p.3 Technical Specifications, 'Single-Precision Performance: 37 TFLOPS'"
+    }
+  ]
+}

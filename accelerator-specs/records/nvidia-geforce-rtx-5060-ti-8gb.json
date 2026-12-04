@@ -1,0 +1,165 @@
+{
+  "schema_version": "accelerator-specs-proposed-0.1",
+  "contract_status": "proposed",
+  "catalog_id": "nvidia-geforce-rtx-5060-ti-8gb",
+  "target": {
+    "repository": "Pick-Your-AI/pick-your-ai-research",
+    "commit": "01608126652bd67bafd61763039a2e2d9ffaf8e1",
+    "path": "catalog/proposals/t2-compute-nvidia-geforce-rtx-5060-ti-8gb-2026-10-18.json",
+    "blob": "5b43608bc9a8dd58c82534e795619ae1bba3ae9b",
+    "catalog_version": "2026-10-18",
+    "v1_spec": {
+      "vram_gb": 8,
+      "rated_power_w": 180,
+      "interconnect": "pcie"
+    }
+  },
+  "checked_at": "2026-12-04",
+  "facts": {
+    "architecture": {
+      "value": "Blackwell",
+      "basis": "published",
+      "source_id": "nvidia-geforce-rtx-5060-family-page",
+      "locator": "'RTX 5060 Ti' column, 'NVIDIA Architecture'"
+    },
+    "compute_capability": {
+      "value": "12.0",
+      "basis": "published",
+      "source_id": "nvidia-cuda-gpus",
+      "locator": "heading 12.0, entry 'GeForce RTX 5060 Ti'"
+    },
+    "memory_kind": {
+      "value": "dedicated",
+      "basis": "inferred",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060 Ti' column, 'Standard Memory Config'",
+      "note": "Discrete add-in card with its own GDDR7 memory; 'dedicated' is our classification, not a vendor term."
+    },
+    "memory_installed_gb": {
+      "value": 8,
+      "unit": "GB",
+      "basis": "published",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060 Ti' column, 'Standard Memory Config'",
+      "note": "The RTX 5060 Ti column reads '16 GB / 8 GB GDDR7'; this record's variant is selected."
+    },
+    "memory_technology": {
+      "value": "GDDR7",
+      "basis": "published",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060 Ti' column, 'Standard Memory Config'"
+    },
+    "memory_bus_width_bits": {
+      "value": 128,
+      "unit": "bit",
+      "basis": "published",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060 Ti' column, 'Memory Interface Width'"
+    },
+    "memory_data_rate_gbps": {
+      "value": null,
+      "unit": "Gbps",
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-rtx-5060-family-page",
+      "locator": "'RTX 5060 Ti' column, 'Memory Specs'",
+      "note": "No NVIDIA source checked states the memory data rate for this GPU; not derived from bandwidth."
+    },
+    "memory_bandwidth_gb_s": {
+      "value": 448,
+      "unit": "GB/s",
+      "rate_basis": "vendor_peak",
+      "basis": "published",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060 Ti' column, 'Memory Bandwidth: 448 GB/sec'",
+      "note": "One value for both RTX 5060 Ti memory sizes ('16 GB / 8 GB' column)."
+    },
+    "pcie_generation": {
+      "value": 5,
+      "basis": "published",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060 Ti' column, 'PCI Express: Gen 5'"
+    },
+    "pcie_link_lanes": {
+      "value": null,
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060 Ti' column, 'PCI Express'",
+      "note": "NVIDIA compare and product pages state the PCIe generation only, not the link width."
+    },
+    "physical_form": {
+      "value": "pcie_card",
+      "basis": "inferred",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060 Ti' column, 'PCI Express: Gen 5'",
+      "note": "GeForce desktop graphics card; add-in-card form is our classification."
+    },
+    "slot_width": {
+      "value": null,
+      "unit": "slot",
+      "variant_scope": "partner_cards_vary",
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-rtx-5060-family-page",
+      "locator": "'RTX 5060 Ti' column, 'Card Dimensions'",
+      "note": "NVIDIA lists card dimensions/slots for this GPU as 'Varies by manufacturer'; no NVIDIA-built card dimensions to record."
+    },
+    "height_class": {
+      "value": null,
+      "variant_scope": "partner_cards_vary",
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-rtx-5060-family-page",
+      "locator": "'RTX 5060 Ti' column, 'Card Dimensions'",
+      "note": "NVIDIA lists card dimensions/slots for this GPU as 'Varies by manufacturer'; no NVIDIA-built card dimensions to record."
+    },
+    "card_length": {
+      "value": null,
+      "unit": "mm",
+      "variant_scope": "partner_cards_vary",
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-rtx-5060-family-page",
+      "locator": "'RTX 5060 Ti' column, 'Card Dimensions'",
+      "note": "NVIDIA lists card dimensions/slots for this GPU as 'Varies by manufacturer'; no NVIDIA-built card dimensions to record."
+    },
+    "card_height": {
+      "value": null,
+      "unit": "mm",
+      "variant_scope": "partner_cards_vary",
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-rtx-5060-family-page",
+      "locator": "'RTX 5060 Ti' column, 'Card Dimensions'",
+      "note": "NVIDIA lists card dimensions/slots for this GPU as 'Varies by manufacturer'; no NVIDIA-built card dimensions to record."
+    },
+    "thermal_solution": {
+      "value": null,
+      "variant_scope": "partner_cards_vary",
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-rtx-5060-family-page",
+      "locator": "'RTX 5060 Ti' column",
+      "note": "NVIDIA lists card dimensions/slots for this GPU as 'Varies by manufacturer'; no NVIDIA-built card dimensions to record."
+    },
+    "rated_power": {
+      "value": 180,
+      "unit": "W",
+      "power_scope": "board",
+      "basis": "published",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060 Ti' column, 'Total Graphics Power (W)'"
+    }
+  },
+  "throughput": [
+    {
+      "precision": "unspecified",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "unspecified",
+      "value": 759,
+      "unit": "TOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "label": "AI TOPS",
+      "basis": "published",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060 Ti' column, 'Tensor Cores (AI): 759 AI TOPS'",
+      "note": "The page gives no precision, accumulate or sparsity for 'AI TOPS'. For other RTX 50 GPUs NVIDIA's whitepaper equates the same marketing figure with FP4 with sparsity, but that is not stated for this GPU and is not assumed here."
+    }
+  ]
+}
