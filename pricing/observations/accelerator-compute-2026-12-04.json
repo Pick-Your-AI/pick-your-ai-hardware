@@ -1,0 +1,263 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "hw-price-observations-2026-12-04",
+  "captured_at": "2026-12-04T00:34:00Z",
+  "notes": "Additive to research PR #532 (t2-accelerator-retail-2026-12-03, t2-compute-gpu-hour-2026-12-03) and hardware PR #2 (catalog/proposed gpu price facts). Observations those PRs already hold are referenced from pricing/coverage.json, not repeated here. Times are UTC; retailer and newsroom page reads are recorded to the minute.",
+  "observations": [
+    {
+      "id": "unavailable.nvidia-a100-80gb.central-computer.2026-12-04",
+      "catalog_item_id": "nvidia-a100-80gb",
+      "catalog_item_version": "2026-10-18",
+      "kind": "unavailable",
+      "price": null,
+      "unit": "card",
+      "region": "US",
+      "seller": {"name": "Central Computer", "domain": "centralcomputer.com"},
+      "product_observed": "PNY NVA100TCGPU80-KIT, NVIDIA A100 80GB PCIe 4.0 dual slot 250W",
+      "availability": "call_for_price",
+      "observed_at": "2026-12-04T00:33:00Z",
+      "source_uri": "https://www.centralcomputer.com/pny-nva100tcgpu80-kit-nvidia-a100-80gbgraphic-card-ecc-pcie-4-0-dual-slot-250w.html",
+      "locator": "visible price block reads 'Call for Price'",
+      "conditions": [
+        "Only A100 80GB card in the retailer's search for 'a100 80gb' (https://www.centralcomputer.com/catalogsearch/result/?q=a100+80gb).",
+        "Page structured data carries an offer of 13999.95 USD marked https://schema.org/OutOfStock, but the visible page shows no price. Not recorded as an observed price: a shopper is not shown it and cannot buy at it.",
+        "PCIe board only; the SXM4 module used in p4de is not sold at retail."
+      ]
+    },
+    {
+      "id": "unavailable.nvidia-a100-80gb.cdw.2026-12-04",
+      "catalog_item_id": "nvidia-a100-80gb",
+      "catalog_item_version": "2026-10-18",
+      "kind": "unavailable",
+      "price": null,
+      "unit": "card",
+      "region": "US",
+      "seller": {"name": "CDW", "domain": "cdw.com"},
+      "product_observed": null,
+      "availability": "not_listed",
+      "observed_at": "2026-12-04T00:33:00Z",
+      "source_uri": "https://www.cdw.com/search/?key=a100%2080gb",
+      "locator": "search results '1 - 15 of 15'",
+      "conditions": [
+        "None of the 15 results is an A100 accelerator (serial servers, OWC storage, cables, power, services)."
+      ]
+    },
+    {
+      "id": "unavailable.nvidia-geforce-rtx-4090.central-computer.2026-12-04",
+      "catalog_item_id": "nvidia-geforce-rtx-4090",
+      "catalog_item_version": "2026-10-18",
+      "kind": "unavailable",
+      "price": null,
+      "unit": "card",
+      "region": "US",
+      "seller": {"name": "Central Computer", "domain": "centralcomputer.com"},
+      "product_observed": null,
+      "availability": "not_listed",
+      "observed_at": "2026-12-04T00:33:00Z",
+      "source_uri": "https://www.centralcomputer.com/catalogsearch/result/?q=rtx+4090",
+      "locator": "search results, 9 items",
+      "conditions": [
+        "All 9 results are power cables, putty or a VR headset; no RTX 4090 board is listed new.",
+        "Used and marketplace listings are out of scope."
+      ]
+    },
+    {
+      "id": "unavailable.nvidia-geforce-rtx-4090.cdw.2026-12-04",
+      "catalog_item_id": "nvidia-geforce-rtx-4090",
+      "catalog_item_version": "2026-10-18",
+      "kind": "unavailable",
+      "price": null,
+      "unit": "card",
+      "region": "US",
+      "seller": {"name": "CDW", "domain": "cdw.com"},
+      "product_observed": null,
+      "availability": "not_listed",
+      "observed_at": "2026-12-04T00:33:00Z",
+      "source_uri": "https://www.cdw.com/search/?key=rtx%204090",
+      "locator": "search results '1 - 1 of 1'",
+      "conditions": [
+        "The only result is a Thunderbolt 5 eGPU enclosure (CDW 9108840); no RTX 4090 board is listed."
+      ]
+    },
+    {
+      "id": "msrp.nvidia-geforce-rtx-4090.nvidia-newsroom.2022-09-20",
+      "catalog_item_id": "nvidia-geforce-rtx-4090",
+      "catalog_item_version": "2026-10-18",
+      "kind": "launch_msrp",
+      "price": {"amount": "1599", "currency": "USD"},
+      "unit": "card",
+      "region": "US",
+      "seller": {"name": "NVIDIA (manufacturer announcement)", "domain": "nvidianews.nvidia.com"},
+      "product_observed": "GeForce RTX 4090, launch starting price",
+      "availability": "announced",
+      "announced_on": "2022-09-20",
+      "observed_at": "2026-12-04T00:34:00Z",
+      "source_uri": "https://nvidianews.nvidia.com/news/nvidia-delivers-quantum-leap-in-performance-introduces-new-era-of-neural-rendering-with-geforce-rtx-40-series",
+      "locator": "'The RTX 4090 will be available on Wednesday, Oct. 12, starting at $1,599.'",
+      "conditions": [
+        "Launch starting price announced 2022-09-20; not a current price and not observed at a retailer.",
+        "Board partner models were priced at or above it."
+      ]
+    },
+    {
+      "id": "msrp.nvidia-geforce-rtx-5080.nvidia-newsroom.2025-01-06",
+      "catalog_item_id": "nvidia-geforce-rtx-5080",
+      "catalog_item_version": "2026-10-18",
+      "kind": "launch_msrp",
+      "price": {"amount": "999", "currency": "USD"},
+      "unit": "card",
+      "region": "US",
+      "seller": {"name": "NVIDIA (manufacturer announcement)", "domain": "nvidianews.nvidia.com"},
+      "product_observed": "GeForce RTX 5080, launch price",
+      "availability": "announced",
+      "announced_on": "2025-01-06",
+      "observed_at": "2026-12-04T00:33:00Z",
+      "source_uri": "https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics",
+      "locator": "Availability: 'available on Jan. 30 at $1,999 and $999, respectively' (RTX 5090, RTX 5080)",
+      "conditions": [
+        "Launch price announced 2025-01-06; not a current price and not observed at a retailer."
+      ]
+    },
+    {
+      "id": "msrp.nvidia-geforce-rtx-5070-ti.nvidia-newsroom.2025-01-06",
+      "catalog_item_id": "nvidia-geforce-rtx-5070-ti",
+      "catalog_item_version": "2026-10-18",
+      "kind": "launch_msrp",
+      "price": {"amount": "749", "currency": "USD"},
+      "unit": "card",
+      "region": "US",
+      "seller": {"name": "NVIDIA (manufacturer announcement)", "domain": "nvidianews.nvidia.com"},
+      "product_observed": "GeForce RTX 5070 Ti, launch price",
+      "availability": "announced",
+      "announced_on": "2025-01-06",
+      "observed_at": "2026-12-04T00:33:00Z",
+      "source_uri": "https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics",
+      "locator": "Availability: 'available starting in February at $749 and $549, respectively' (RTX 5070 Ti, RTX 5070)",
+      "conditions": [
+        "Launch price announced 2025-01-06; not a current price and not observed at a retailer. No NVIDIA Founders Edition of this GPU."
+      ]
+    },
+    {
+      "id": "msrp.nvidia-geforce-rtx-5070.nvidia-newsroom.2025-01-06",
+      "catalog_item_id": "nvidia-geforce-rtx-5070",
+      "catalog_item_version": "2026-10-18",
+      "kind": "launch_msrp",
+      "price": {"amount": "549", "currency": "USD"},
+      "unit": "card",
+      "region": "US",
+      "seller": {"name": "NVIDIA (manufacturer announcement)", "domain": "nvidianews.nvidia.com"},
+      "product_observed": "GeForce RTX 5070, launch price",
+      "availability": "announced",
+      "announced_on": "2025-01-06",
+      "observed_at": "2026-12-04T00:33:00Z",
+      "source_uri": "https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics",
+      "locator": "Availability: 'available starting in February at $749 and $549, respectively' (RTX 5070 Ti, RTX 5070)",
+      "conditions": [
+        "Launch price announced 2025-01-06; not a current price and not observed at a retailer."
+      ]
+    },
+    {
+      "id": "msrp.nvidia-geforce-rtx-5060-ti-16gb.nvidia-newsroom.2025-04-15",
+      "catalog_item_id": "nvidia-geforce-rtx-5060-ti-16gb",
+      "catalog_item_version": "2026-10-18",
+      "kind": "launch_msrp",
+      "price": {"amount": "429", "currency": "USD"},
+      "unit": "card",
+      "region": "US",
+      "seller": {"name": "NVIDIA (manufacturer announcement)", "domain": "nvidianews.nvidia.com"},
+      "product_observed": "GeForce RTX 5060 Ti 16GB, launch price",
+      "availability": "announced",
+      "announced_on": "2025-04-15",
+      "observed_at": "2026-12-04T00:34:00Z",
+      "source_uri": "https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299",
+      "locator": "Availability: 'equipped with 16GB or 8GB graphics memory, will be available starting April 16 at $429 and $379, respectively'",
+      "conditions": [
+        "Launch price announced 2025-04-15; not a current price and not observed at a retailer."
+      ]
+    },
+    {
+      "id": "msrp.nvidia-geforce-rtx-5060-ti-8gb.nvidia-newsroom.2025-04-15",
+      "catalog_item_id": "nvidia-geforce-rtx-5060-ti-8gb",
+      "catalog_item_version": "2026-10-18",
+      "kind": "launch_msrp",
+      "price": {"amount": "379", "currency": "USD"},
+      "unit": "card",
+      "region": "US",
+      "seller": {"name": "NVIDIA (manufacturer announcement)", "domain": "nvidianews.nvidia.com"},
+      "product_observed": "GeForce RTX 5060 Ti 8GB, launch price",
+      "availability": "announced",
+      "announced_on": "2025-04-15",
+      "observed_at": "2026-12-04T00:34:00Z",
+      "source_uri": "https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299",
+      "locator": "Availability: 'equipped with 16GB or 8GB graphics memory, will be available starting April 16 at $429 and $379, respectively'",
+      "conditions": [
+        "Launch price announced 2025-04-15; not a current price and not observed at a retailer."
+      ]
+    },
+    {
+      "id": "msrp.nvidia-geforce-rtx-5060.nvidia-newsroom.2025-04-15",
+      "catalog_item_id": "nvidia-geforce-rtx-5060",
+      "catalog_item_version": "2026-10-18",
+      "kind": "launch_msrp",
+      "price": {"amount": "299", "currency": "USD"},
+      "unit": "card",
+      "region": "US",
+      "seller": {"name": "NVIDIA (manufacturer announcement)", "domain": "nvidianews.nvidia.com"},
+      "product_observed": "GeForce RTX 5060, launch price",
+      "availability": "announced",
+      "announced_on": "2025-04-15",
+      "observed_at": "2026-12-04T00:34:00Z",
+      "source_uri": "https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299",
+      "locator": "Availability: 'GeForce RTX 5060 graphics cards will be available starting in May at $299.'",
+      "conditions": [
+        "Launch price announced 2025-04-15; not a current price and not observed at a retailer."
+      ]
+    },
+    {
+      "id": "instance-hour.aws-ec2-g6e-xlarge-us-east-1.ondemand-linux.2026-12-04",
+      "catalog_item_id": "aws-ec2-g6e-xlarge-us-east-1",
+      "catalog_item_version": "2026-10-16",
+      "kind": "instance_hour",
+      "price": {"amount": "1.861", "currency": "USD"},
+      "unit": "instance_hour",
+      "region": "us-east-1",
+      "seller": {"name": "Amazon Web Services", "domain": "aws.amazon.com"},
+      "product_observed": "EC2 g6e.xlarge, On-Demand, Linux, shared tenancy, no pre-installed software",
+      "availability": "on_demand_published",
+      "gpus_per_instance": 1,
+      "observed_at": "2026-12-04T00:33:23Z",
+      "source_uri": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/us-east-1/index.csv",
+      "locator": "offer version 20261203190139 (published 2026-12-03T19:01:39Z); SKU HEU7PA78QPB8SDYY; rate code HEU7PA78QPB8SDYY.JRTCKXETXF.6YS6EN2CT7; 'Hrs' unit; GPU column 1",
+      "vendor_effective_date": "2026-12-01",
+      "conditions": [
+        "Published list rate, not a quote: excludes EBS, data transfer, tax and Savings Plan or Reserved discounts.",
+        "Capacity availability in any zone is not established by the price list.",
+        "Same amount as research PR #532 rate aws-ec2-g6e-xlarge-us-east-1-ondemand-2026-12-03 (offer version 20261201195509)."
+      ]
+    },
+    {
+      "id": "instance-hour.aws-ec2-p4de-24xlarge-us-east-1.ondemand-linux.2026-12-04",
+      "catalog_item_id": "aws-ec2-p4de-24xlarge-us-east-1",
+      "catalog_item_version": "2026-10-18",
+      "kind": "instance_hour",
+      "price": {"amount": "27.44705", "currency": "USD"},
+      "unit": "instance_hour",
+      "region": "us-east-1",
+      "seller": {"name": "Amazon Web Services", "domain": "aws.amazon.com"},
+      "product_observed": "EC2 p4de.24xlarge, On-Demand, Linux, shared tenancy, no pre-installed software",
+      "availability": "on_demand_published",
+      "gpus_per_instance": 8,
+      "observed_at": "2026-12-04T00:33:23Z",
+      "source_uri": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/us-east-1/index.csv",
+      "locator": "offer version 20261203190139 (published 2026-12-03T19:01:39Z); SKU 9YGSXBKY3DFY79G8; rate code 9YGSXBKY3DFY79G8.JRTCKXETXF.6YS6EN2CT7; 'Hrs' unit; GPU column 8",
+      "vendor_effective_date": "2026-12-01",
+      "conditions": [
+        "Published list rate, not a quote: excludes EBS, data transfer, tax and Savings Plan, Reserved or Capacity Block pricing.",
+        "Billed per instance: the 8 GPUs cannot be rented one at a time, so a per-GPU-hour figure is derived, never a purchasable unit.",
+        "Capacity availability in any zone is not established by the price list.",
+        "Same amount as the instance price stated in research PR #532 rate aws-ec2-p4de-24xlarge-us-east-1-ondemand-2026-12-03 (offer version 20261201195509)."
+      ]
+    }
+  ]
+}
