@@ -27,7 +27,7 @@ Each kind means one thing, so a launch price never gets mistaken for a shelf pri
 
 | `kind` | `price` | `unit` | Meaning |
 |---|---|---|---|
-| `retail_offer` | required | `card` | advertised price as displayed at `observed_at`, before tax and shipping. Not a completed sale. Also needs `seller_type` (`retailer_first_party`, or `marketplace_third_party` when someone other than the site operator sells it), `condition` (`new`, or `not_stated` when the page says nothing; used, refurbished and open-box are out of scope) and `seller_sku` when shown |
+| `retail_offer` | required | `card` | advertised price as displayed at `observed_at`, with location, currency and any known tax or shipping terms recorded per seller. Not a completed sale. Also needs `seller_type` (`retailer_first_party`, or `marketplace_third_party` when someone other than the site operator sells it), `condition` (`new`, or `not_stated` when the page says nothing; used, refurbished and open-box are out of scope) and `seller_sku` when shown |
 | `launch_msrp` | required | `card` | manufacturer launch price from a first-party announcement (`announced_on`). Not a current price and not seen at a retailer |
 | `unavailable` | `null` | `card` | a retailer was checked and showed no buyable price (`not_listed`, `call_for_price`, `discontinued`). A price that appears only in page markup goes in `conditions`, never in `price` |
 | `instance_hour` | required | `instance_hour` | published on-demand rate for a whole instance, with `gpus_per_instance`. That count must equal the profile's `accelerator_count` |
@@ -39,7 +39,7 @@ Per-GPU-hour is never stored. `export` computes it as instance-hour ÷ `gpus_per
 | Accelerator | Retail / street | Launch MSRP |
 |---|---|---|
 | A100 80GB | $16,535.00, SabrePC, PCIe board MPN 900-21001-0020-100, out of stock, condition not stated (this PR). Unavailable: Central Computer "Call for Price"; CDW not listed (this PR) | none: data-center part, no NVIDIA list price |
-| GeForce RTX 4090 | no verified priced offer. Not listed at Central Computer or CDW; Dell's product URL redirects to its accessories page (this PR). One unverified lead (below) | $1,599, 2022-09-20 (this PR) |
+| GeForce RTX 4090 | INR 286,395.00 at EliteHubs in India for the PNY VCG409024TFXPB1, listed out of stock. Central Computer, CDW and Dell had no priced US listing in these observations. | $1,599, 2022-09-20 (this PR) |
 | GeForce RTX 5090 | $6,999.99, out of stock (#532) | $1,999 (hardware PR #2, FE record) |
 | GeForce RTX 5080 | $1,999.99 (#532) | $999 (this PR) |
 | GeForce RTX 5070 Ti | $1,299.99 (#532) | $749 (this PR) |

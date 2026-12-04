@@ -2,9 +2,37 @@
   "schema_version": "proposed-0.1",
   "contract_status": "proposed",
   "id": "hw-price-observations-2026-12-04",
-  "captured_at": "2026-12-04T00:44:29Z",
+  "captured_at": "2026-12-04T00:48:34Z",
   "notes": "Additive to research PR #532 (t2-accelerator-retail-2026-12-03, t2-compute-gpu-hour-2026-12-03) and hardware PR #2 (catalog/proposed gpu price facts). Observations those PRs already hold are referenced from pricing/coverage.json, not repeated here. Times are UTC; retailer and newsroom page reads are recorded to the minute. Retail offers record seller type, seller SKU and condition as shown; an advertised offer is not a completed sale.",
   "observations": [
+    {
+      "id": "retail.nvidia-geforce-rtx-4090.elitehubs-in.2026-12-04",
+      "catalog_item_id": "nvidia-geforce-rtx-4090",
+      "catalog_item_version": "2026-10-18",
+      "kind": "retail_offer",
+      "price": {
+        "amount": "286395.00",
+        "currency": "INR"
+      },
+      "unit": "card",
+      "region": "IN",
+      "seller": {
+        "name": "EliteHubs",
+        "domain": "elitehubs.com"
+      },
+      "seller_type": "retailer_first_party",
+      "seller_sku": "VCG409024TFXPB1",
+      "condition": "not_stated",
+      "product_observed": "PNY GeForce RTX 4090 Verto Triple Fan 24GB, add-in board VCG409024TFXPB1",
+      "availability": "out_of_stock",
+      "observed_at": "2026-12-04T00:48:34Z",
+      "source_uri": "https://elitehubs.com/products/pny-geforce-rtx-4090-triple-fan-24gb-nvidia-graphic-card",
+      "locator": "Product title and displayed sale price beside Out of stock. Product structured data confirms PNY SKU, INR and OutOfStock.",
+      "conditions": [
+        "One PNY add-in board listed in India. The higher crossed-out price is excluded. The listing does not specify product condition.",
+        "Tax inclusion and shipping charges were not established from the product listing."
+      ]
+    },
     {
       "id": "unavailable.nvidia-a100-80gb.central-computer.2026-12-04",
       "catalog_item_id": "nvidia-a100-80gb",
