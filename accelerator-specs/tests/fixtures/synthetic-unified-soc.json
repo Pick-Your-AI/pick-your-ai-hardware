@@ -1,0 +1,36 @@
+{
+  "schema_version": "accelerator-specs-proposed-0.1",
+  "contract_status": "proposed",
+  "catalog_id": "synthetic-unified-soc",
+  "target": {
+    "repository": "Pick-Your-AI/pick-your-ai-research",
+    "commit": "01608126652bd67bafd61763039a2e2d9ffaf8e1",
+    "path": "catalog/proposals/synthetic-unified-soc.json",
+    "blob": "0000000000000000000000000000000000000000",
+    "catalog_version": "synthetic",
+    "v1_spec": {}
+  },
+  "checked_at": "2026-12-04",
+  "facts": {
+    "architecture": {"value": "synthetic", "basis": "published", "source_id": "synthetic-source", "locator": "test fixture"},
+    "compute_capability": {"value": null, "basis": "unknown", "source_id": "synthetic-source", "note": "Synthetic test fixture; not a CUDA device."},
+    "memory_kind": {"value": "unified", "basis": "published", "source_id": "synthetic-source", "locator": "test fixture"},
+    "memory_installed_gb": {"value": 128, "unit": "GB", "basis": "published", "source_id": "synthetic-source", "locator": "test fixture"},
+    "memory_addressable_gb": {"value": 96, "unit": "GB", "addressable_basis": "configured", "basis": "published", "source_id": "synthetic-source", "locator": "test fixture", "note": "A configured limit, not a product specification."},
+    "memory_technology": {"value": "LPDDR5X", "basis": "published", "source_id": "synthetic-source", "locator": "test fixture"},
+    "memory_bus_width_bits": {"value": 256, "unit": "bit", "basis": "published", "source_id": "synthetic-source", "locator": "test fixture"},
+    "memory_data_rate_gbps": {"value": 8, "unit": "Gbps", "basis": "published", "source_id": "synthetic-source", "locator": "test fixture"},
+    "memory_bandwidth_gb_s": {"value": 256, "unit": "GB/s", "rate_basis": "vendor_peak", "basis": "published", "source_id": "synthetic-source", "locator": "test fixture"},
+    "pcie_generation": {"value": null, "basis": "unknown", "source_id": "synthetic-source", "note": "Integrated GPU; no PCIe card link."},
+    "pcie_link_lanes": {"value": null, "basis": "unknown", "source_id": "synthetic-source", "note": "Integrated GPU; no PCIe card link."},
+    "physical_form": {"value": "integrated", "basis": "published", "source_id": "synthetic-source", "locator": "test fixture"},
+    "slot_width": {"value": null, "unit": "slot", "basis": "unknown", "source_id": "synthetic-source", "note": "Not a card."},
+    "height_class": {"value": null, "basis": "unknown", "source_id": "synthetic-source", "note": "Not a card."},
+    "card_length": {"value": null, "unit": "mm", "basis": "unknown", "source_id": "synthetic-source", "note": "Not a card."},
+    "card_height": {"value": null, "unit": "mm", "basis": "unknown", "source_id": "synthetic-source", "note": "Not a card."},
+    "thermal_solution": {"value": null, "basis": "unknown", "source_id": "synthetic-source", "note": "Depends on the system."},
+    "rated_power": {"value": 120, "unit": "W", "power_scope": "package", "basis": "published", "source_id": "synthetic-source", "locator": "test fixture"}
+  },
+  "throughput": [],
+  "throughput_unknown": {"source_id": "synthetic-source", "note": "Synthetic fixture with no published rates."}
+}

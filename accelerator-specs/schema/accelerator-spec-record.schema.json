@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pick-Your-AI/pick-your-ai-hardware/accelerator-specs/schema/accelerator-spec-record.schema.json",
+  "title": "Proposed accelerator spec extension record (accelerator-specs-proposed-0.1)",
+  "description": "One evidence record per v1 accelerator CatalogItem. This is a proposal, not contracts/v1. tools/validate.py enforces this shape plus the cross-field rules in PROPOSAL.md without needing a JSON Schema library.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "contract_status", "catalog_id", "target", "checked_at", "facts", "throughput"],
+  "properties": {
+    "schema_version": {"const": "accelerator-specs-proposed-0.1"},
+    "contract_status": {"const": "proposed"},
+    "catalog_id": {"type": "string", "pattern": "^[a-z][a-z0-9._:-]{2,119}$"},
+    "checked_at": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["repository", "commit", "path", "blob", "catalog_version", "v1_spec"],
+      "properties": {
+        "repository": {"type": "string"},
+        "commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+        "path": {"type": "string"},
+        "blob": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+        "catalog_version": {"type": "string", "minLength": 1},
+        "v1_spec": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "vram_gb": {"type": "number"},
+            "rated_power_w": {"type": "number"},
+            "interconnect": {"type": "string"}
+          }
+        }
+      }
+    },
+    "facts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["architecture", "compute_capability", "memory_kind", "memory_installed_gb", "memory_technology", "memory_bus_width_bits", "memory_data_rate_gbps", "memory_bandwidth_gb_s", "pcie_generation", "pcie_link_lanes", "physical_form", "slot_width", "height_class", "card_length", "card_height", "thermal_solution", "rated_power"],
+      "properties": {
+        "architecture": {"$ref": "#/$defs/fact", "properties": {"value": {"type": ["string", "null"]}}},
+        "compute_capability": {"$ref": "#/$defs/fact", "properties": {"value": {"type": ["string", "null"], "pattern": "^\\d+\\.\\d+$"}}},
+        "memory_kind": {"$ref": "#/$defs/fact", "properties": {"value": {"enum": ["dedicated", "unified", "system", null]}}},
+        "memory_installed_gb": {"$ref": "#/$defs/fact", "properties": {"value": {"$ref": "#/$defs/positive"}, "unit": {"const": "GB"}}, "required": ["unit"]},
+        "memory_addressable_gb": {"$ref": "#/$defs/fact", "properties": {"value": {"$ref": "#/$defs/positive"}, "unit": {"const": "GB"}, "addressable_basis": {"enum": ["default", "configured", "measured"]}}, "required": ["unit"]},
+        "memory_technology": {"$ref": "#/$defs/fact", "properties": {"value": {"type": ["string", "null"]}}},
+        "memory_bus_width_bits": {"$ref": "#/$defs/fact", "properties": {"value": {"type": ["integer", "null"], "minimum": 1}, "unit": {"const": "bit"}}, "required": ["unit"]},
+        "memory_data_rate_gbps": {"$ref": "#/$defs/fact", "properties": {"value": {"$ref": "#/$defs/positive"}, "unit": {"const": "Gbps"}}, "required": ["unit"]},
+        "memory_bandwidth_gb_s": {"$ref": "#/$defs/fact", "properties": {"value": {"$ref": "#/$defs/positive"}, "unit": {"const": "GB/s"}, "rate_basis": {"enum": ["vendor_peak", "measured"]}}, "required": ["unit"]},
+        "pcie_generation": {"$ref": "#/$defs/fact", "properties": {"value": {"type": ["integer", "null"], "minimum": 1, "maximum": 7}}},
+        "pcie_link_lanes": {"$ref": "#/$defs/fact", "properties": {"value": {"enum": [1, 2, 4, 8, 16, null]}}},
+        "physical_form": {"$ref": "#/$defs/fact", "properties": {"value": {"enum": ["pcie_card", "sxm_module", "oam_module", "mxm_module", "integrated", "other", null]}}},
+        "slot_width": {"$ref": "#/$defs/fact", "properties": {"value": {"$ref": "#/$defs/positive"}, "unit": {"const": "slot"}}, "required": ["unit"]},
+        "height_class": {"$ref": "#/$defs/fact", "properties": {"value": {"enum": ["full_height", "half_height", "low_profile", "extended_height", null]}}},
+        "card_length": {"$ref": "#/$defs/fact", "properties": {"value": {"$ref": "#/$defs/positive"}, "unit": {"enum": ["mm", "in"]}}, "required": ["unit"]},
+        "card_height": {"$ref": "#/$defs/fact", "properties": {"value": {"$ref": "#/$defs/positive"}, "unit": {"enum": ["mm", "in"]}}, "required": ["unit"]},
+        "thermal_solution": {"$ref": "#/$defs/fact", "properties": {"value": {"type": ["string", "null"]}}},
+        "rated_power": {"$ref": "#/$defs/fact", "properties": {"value": {"$ref": "#/$defs/positive"}, "unit": {"const": "W"}, "power_scope": {"enum": ["chip", "package", "board", "module", "wall"]}}, "required": ["unit"]}
+      }
+    },
+    "throughput": {"type": "array", "items": {"$ref": "#/$defs/rate"}},
+    "throughput_unknown": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id", "note"],
+      "properties": {"source_id": {"type": "string"}, "note": {"type": "string", "minLength": 1}}
+    }
+  },
+  "$defs": {
+    "positive": {"type": ["number", "null"], "exclusiveMinimum": 0},
+    "fact": {
+      "type": "object",
+      "required": ["value", "basis", "source_id"],
+      "properties": {
+        "basis": {"enum": ["published", "inferred", "unknown"]},
+        "source_id": {"type": "string", "description": "An id in sources.json"},
+        "locator": {"type": "string", "minLength": 1},
+        "note": {"type": "string", "minLength": 1},
+        "variant_scope": {"enum": ["product", "nvidia_built_card", "partner_cards_vary"]},
+        "variant_values": {
+          "type": "array",
+          "minItems": 2,
+          "items": {"type": "object", "additionalProperties": false, "required": ["variant", "value"], "properties": {"variant": {"type": "string"}, "value": {}}}
+        }
+      },
+      "allOf": [
+        {"if": {"properties": {"basis": {"const": "unknown"}}}, "then": {"properties": {"value": {"const": null}}, "required": ["note"]}},
+        {"if": {"properties": {"basis": {"const": "published"}}}, "then": {"required": ["locator"], "not": {"required": ["variant_values"]}}},
+        {"if": {"properties": {"basis": {"const": "inferred"}}}, "then": {"required": ["locator", "note"], "not": {"required": ["variant_values"]}}}
+      ]
+    },
+    "rate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["precision", "pipeline", "accumulate", "sparsity", "value", "unit", "rate_basis", "clock_basis", "basis", "source_id", "locator"],
+      "properties": {
+        "precision": {"enum": ["fp64", "fp32", "tf32", "bf16", "fp16", "fp8", "fp6", "fp4", "int8", "int4", "unspecified"]},
+        "pipeline": {"enum": ["tensor", "non_tensor", "unspecified"]},
+        "accumulate": {"enum": ["fp16", "fp32", "int32", "unspecified", null]},
+        "sparsity": {"enum": ["dense", "sparse", "unspecified"]},
+        "value": {"type": "number", "exclusiveMinimum": 0},
+        "unit": {"enum": ["TFLOPS", "TOPS"]},
+        "rate_basis": {"enum": ["vendor_peak", "measured"]},
+        "clock_basis": {"enum": ["boost", "base", "unspecified"]},
+        "label": {"type": "string", "minLength": 1, "description": "The vendor's own name for a figure whose precision or sparsity is not stated, e.g. 'AI TOPS'"},
+        "basis": {"enum": ["published", "inferred"]},
+        "source_id": {"type": "string"},
+        "locator": {"type": "string", "minLength": 1},
+        "note": {"type": "string", "minLength": 1}
+      }
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "schema_version": "accelerator-specs-sources-0.1",
+  "sources": [
+    {
+      "id": "nvidia-a100-datasheet-2188504",
+      "publisher": "NVIDIA",
+      "title": "NVIDIA A100 Tensor Core GPU datasheet",
+      "kind": "pdf",
+      "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/a100/pdf/nvidia-a100-datasheet-nvidia-us-2188504-web.pdf",
+      "document_ref": "NVIDIA document 2188504",
+      "retrieved_at": "2026-12-04",
+      "sha256": "fddf4c231c708cd7c9557ebdbb951c7f745587f86ab6e3a790a2f600b2569fb7",
+      "notes": "p.1 specification table with separate 80GB PCIe and 80GB SXM columns. Same document the research record cites."
+    },
+    {
+      "id": "nvidia-ada-whitepaper-v2.02",
+      "publisher": "NVIDIA",
+      "title": "NVIDIA Ada GPU Architecture, whitepaper V2.02",
+      "kind": "pdf",
+      "url": "https://images.nvidia.com/aem-dam/Solutions/geforce/ada/nvidia-ada-gpu-architecture.pdf",
+      "document_ref": "V2.02; PDF CreationDate 2023-11-03",
+      "retrieved_at": "2026-12-04",
+      "sha256": "7cbe859bf7e63e16921536042fef24788968667c967529427099e97be0805ed1",
+      "notes": "Appendix A, Table 2 (printed pp.29-31): GeForce RTX 4090 full specifications. Same document the research record cites."
+    },
+    {
+      "id": "nvidia-cuda-gpus",
+      "publisher": "NVIDIA",
+      "title": "NVIDIA CUDA GPU compute capability table",
+      "kind": "html",
+      "url": "https://developer.nvidia.com/cuda/gpus",
+      "document_ref": null,
+      "retrieved_at": "2026-12-04",
+      "sha256": "dbbb7f1c732758e5b5a943f08eaaec912d6342e1cc94dafa8c093005f3817e53",
+      "notes": "Lists each product under a compute capability heading. Same page the research records cite."
+    },
+    {
+      "id": "nvidia-geforce-compare-page",
+      "publisher": "NVIDIA",
+      "title": "NVIDIA GeForce graphics card comparison, RTX 50 Series desktop columns",
+      "kind": "html",
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+      "document_ref": null,
+      "retrieved_at": "2026-12-04",
+      "sha256": "8652ab68ebdb99a0ea1f98ee48d169b9e5b13d92a1e2c785278fd87a7a7ae3a0",
+      "notes": "Columns: RTX 5090, 5080, 5070 Ti, 5070, 5060 Ti (16 GB / 8 GB), 5060, 5050. Rows used: AI TOPS, Memory Config, Interface Width, Memory Bandwidth, PCI Express, Card Dimensions, TGP. 'AI TOPS' carries no precision or sparsity footnote on this page. Same page the research records cite."
+    },
+    {
+      "id": "nvidia-geforce-rtx-4090-page",
+      "publisher": "NVIDIA",
+      "title": "NVIDIA GeForce RTX 4090 product page, specs",
+      "kind": "html",
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/",
+      "document_ref": null,
+      "retrieved_at": "2026-12-04",
+      "sha256": "75f118aac49dc984b3f710c0bcdf7ef011427197f56ad3b48c40929cdc497a06",
+      "notes": "Card Dimensions (Length 304 mm, Width 137 mm, Slots 3-Slot (61mm)) of the NVIDIA-built card."
+    },
+    {
+      "id": "nvidia-geforce-rtx-5060-family-page",
+      "publisher": "NVIDIA",
+      "title": "NVIDIA GeForce RTX 5060 Family product page, specs",
+      "kind": "html",
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/",
+      "document_ref": null,
+      "retrieved_at": "2026-12-04",
+      "sha256": "b16453a2852f3f2bf57c3666d672030ca9eea1e542d26b5d8feeb7f7793a19bb",
+      "notes": "Columns RTX 5060 Ti, RTX 5060. No memory bandwidth, data rate or PCIe lane count; card dimensions 'Varies by manufacturer'."
+    },
+    {
+      "id": "nvidia-l40s-product-page",
+      "publisher": "NVIDIA",
+      "title": "NVIDIA L40S product page, 'NVIDIA L40S GPU Specifications' table",
+      "kind": "html",
+      "url": "https://www.nvidia.com/en-us/data-center/l40s/",
+      "document_ref": null,
+      "retrieved_at": "2026-12-04",
+      "sha256": "df8041edb38545c9cbc48b0fbf288734f67a5e1ace7811b83143dea796fb14d2",
+      "notes": "Footnote '*With Sparsity'. Same page the research record cites (C01)."
+    },
+    {
+      "id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "publisher": "NVIDIA",
+      "title": "NVIDIA RTX Blackwell GPU Architecture, whitepaper V1.1",
+      "kind": "pdf",
+      "url": "https://images.nvidia.com/aem-dam/Solutions/geforce/blackwell/nvidia-rtx-blackwell-gpu-architecture.pdf",
+      "document_ref": "V1.1; PDF CreationDate 2025-05-12",
+      "retrieved_at": "2026-12-04",
+      "sha256": "906ff2a409d7a7e4cbc56f5d3a179d574120d19aaba99520670e1a0c064595fa",
+      "notes": "Appendix A-C, Tables 3-6: per-SKU peak rates (footnote 1: GPU boost clock; footnote 2: sparsity feature), memory, TGP, PCIe generation."
+    },
+    {
+      "id": "nvidia-rtx-pro-2000-blackwell-datasheet",
+      "publisher": "NVIDIA",
+      "title": "NVIDIA RTX PRO 2000 Blackwell datasheet",
+      "kind": "pdf",
+      "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/products/workstations/professional-desktop-gpus/rtx-pro-2000/workstation-datasheet-blackwell-rtx-pro-2000-nvidia-us-4016661.pdf",
+      "document_ref": "5322351. Jun26",
+      "retrieved_at": "2026-12-04",
+      "sha256": "3e56d138afec05d423cea72ac19993e8c90f29516db4620833921b44b8b84585",
+      "notes": "p.3 Technical Specifications; footnotes 1 (boost clock), 2 (effective FP4 TOPS with sparsity), 3 (full-length PCIe interface)."
+    },
+    {
+      "id": "nvidia-rtx-pro-4000-blackwell-datasheet",
+      "publisher": "NVIDIA",
+      "title": "NVIDIA RTX PRO 4000 Blackwell datasheet",
+      "kind": "pdf",
+      "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/products/workstations/professional-desktop-gpus/rtx-pro-4000/workstation-datasheet-rtx-pro-4000-nvidia-us-web.pdf",
+      "document_ref": "5323450. Jun26",
+      "retrieved_at": "2026-12-04",
+      "sha256": "e3ab406e264bba72a0703b5ffc5609fafff2d15e275b1603ec5c8f916b35da54",
+      "notes": "p.3 Technical Specifications; footnotes 1 (boost clock), 2 (theoretical FP4 TOPS using sparsity)."
+    },
+    {
+      "id": "nvidia-rtx-pro-4000-blackwell-sff-datasheet",
+      "publisher": "NVIDIA",
+      "title": "NVIDIA RTX PRO 4000 Blackwell SFF Edition datasheet",
+      "kind": "pdf",
+      "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/products/workstations/professional-desktop-gpus/rtx-pro-4000-sff/workstation-datasheet-blackwell-rtx-pro-4000-sff-nvidia-us-4016700.pdf",
+      "document_ref": "5322500. Jun26",
+      "retrieved_at": "2026-12-04",
+      "sha256": "883224938ba2d7da87625e734b36ee4437469a1df5de043f9619e3171826cb93",
+      "notes": "p.3 Technical Specifications. Its footnote list has only 1 (full-length PCIe interface) and 2 (Khronos); the markers '1,2' on AI TOPS/TFLOPS rows do not resolve to a precision or sparsity statement."
+    },
+    {
+      "id": "nvidia-rtx-pro-5000-blackwell-datasheet",
+      "publisher": "NVIDIA",
+      "title": "NVIDIA RTX PRO 5000 Blackwell datasheet",
+      "kind": "pdf",
+      "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/products/workstations/professional-desktop-gpus/rtx-pro-5000-blackwell/workstation-datasheet-blackwell-rtx-pro-5000-5488550-nvidia.pdf",
+      "document_ref": "5349550. Jul26",
+      "retrieved_at": "2026-12-04",
+      "sha256": "4fa4aaef04e0cd389f9acc92df585ef9643f0f7863e87b6ca4d3c9c7a9c6ec61",
+      "notes": "p.3 Technical Specifications with 48 GB and 72 GB columns; shared rows apply to both; footnotes 1 (boost clock), 2 (effective FP4 TOPS with sparsity)."
+    },
+    {
+      "id": "nvidia-rtx-pro-6000-blackwell-workstation-datasheet",
+      "publisher": "NVIDIA",
+      "title": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition datasheet",
+      "kind": "pdf",
+      "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/rtx-pro-6000-blackwell-workstation-edition/workstation-blackwell-rtx-pro-6000-workstation-edition-nvidia-us-3519208-web.pdf",
+      "document_ref": "5349469. Jun26",
+      "retrieved_at": "2026-12-04",
+      "sha256": "a19daec7b413bcbc2abc3893de5b97d4cfefef59cf1cb0f6121c3414037a9ddf",
+      "notes": "p.3 Specifications; footnotes 1 (boost clock), 2 (effective FP4 TOPS with sparsity). Linked from the RTX PRO 6000 product page."
+    },
+    {
+      "id": "nvidia-rtx-pro-6000-family-page",
+      "publisher": "NVIDIA",
+      "title": "NVIDIA RTX PRO 6000 Blackwell Series page, specifications table",
+      "kind": "html",
+      "url": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-6000-family/",
+      "document_ref": null,
+      "retrieved_at": "2026-12-04",
+      "sha256": "5a1e2411ef5fae660f1d89562000d0144ffa533c992463acd905c8fa24d5a689",
+      "notes": "Server / Workstation / Max-Q Workstation columns. Same page the research record cites."
+    },
+    {
+      "id": "nvidia-rtx-pro-6000-product-page",
+      "publisher": "NVIDIA",
+      "title": "NVIDIA RTX PRO 6000 Blackwell product page",
+      "kind": "html",
+      "url": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-6000/",
+      "document_ref": null,
+      "retrieved_at": "2026-12-04",
+      "sha256": "e418abbb553e3466e6270a3e71f862e5ff7bc2a457b70666b7ef980fd9c1005e",
+      "notes": "Headline rates differ slightly from the datasheet (125 vs 126 TFLOPS FP32); cited only as a conflict."
+    }
+  ]
+}

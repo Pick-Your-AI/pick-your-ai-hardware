@@ -15,7 +15,7 @@ The hardware catalog behind Pick Your AI: GPUs and other accelerators, PC parts,
 Tracked in internal-discussion:
 
 - #45 Add PC build component types
-- #46 Add the missing accelerator spec fields
+- #46 Add the missing accelerator spec fields ([proposal and backfill](accelerator-specs/))
 - #47 Add non-NVIDIA accelerator records
 - #48 Record retail prices and GPU-hour rates
 - #49 Link benchmark measurements to catalog items

@@ -1,0 +1,167 @@
+{
+  "schema_version": "accelerator-specs-proposed-0.1",
+  "contract_status": "proposed",
+  "catalog_id": "nvidia-rtx-pro-6000-blackwell-workstation",
+  "target": {
+    "repository": "Pick-Your-AI/pick-your-ai-research",
+    "commit": "01608126652bd67bafd61763039a2e2d9ffaf8e1",
+    "path": "catalog/proposals/t2-compute-nvidia-rtx-pro-6000-blackwell-workstation-2026-10-18.json",
+    "blob": "a709b4716c06c0c9721351062f936cf044e8f2cb",
+    "catalog_version": "2026-10-18",
+    "v1_spec": {
+      "vram_gb": 96,
+      "rated_power_w": 600,
+      "interconnect": "pcie"
+    }
+  },
+  "checked_at": "2026-12-04",
+  "facts": {
+    "architecture": {
+      "value": "Blackwell",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-6000-blackwell-workstation-datasheet",
+      "locator": "p.3 Specifications, 'GPU Architecture'"
+    },
+    "compute_capability": {
+      "value": "12.0",
+      "basis": "published",
+      "source_id": "nvidia-cuda-gpus",
+      "locator": "heading 12.0, entry 'NVIDIA RTX PRO 6000 Blackwell Workstation Edition'"
+    },
+    "memory_kind": {
+      "value": "dedicated",
+      "basis": "inferred",
+      "source_id": "nvidia-rtx-pro-6000-blackwell-workstation-datasheet",
+      "locator": "p.3 Specifications, 'GPU Memory'",
+      "note": "Discrete add-in card with its own GDDR7 memory; 'dedicated' is our classification, not a vendor term."
+    },
+    "memory_installed_gb": {
+      "value": 96,
+      "unit": "GB",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-6000-blackwell-workstation-datasheet",
+      "locator": "p.3 Specifications, 'GPU Memory'",
+      "note": "The family page (nvidia-rtx-pro-6000-family-page) lists the same 96 GB for Server, Workstation and Max-Q editions; this record is the Workstation Edition."
+    },
+    "memory_technology": {
+      "value": "GDDR7",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-6000-blackwell-workstation-datasheet",
+      "locator": "p.3 Specifications, 'GPU Memory' (with ECC)"
+    },
+    "memory_bus_width_bits": {
+      "value": 512,
+      "unit": "bit",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-6000-blackwell-workstation-datasheet",
+      "locator": "p.3 Specifications, 'Memory Interface'"
+    },
+    "memory_data_rate_gbps": {
+      "value": null,
+      "unit": "Gbps",
+      "basis": "unknown",
+      "source_id": "nvidia-rtx-pro-6000-blackwell-workstation-datasheet",
+      "locator": "p.3 Specifications",
+      "note": "The datasheet states bus width and bandwidth but not the memory data rate; not derived."
+    },
+    "memory_bandwidth_gb_s": {
+      "value": 1792,
+      "unit": "GB/s",
+      "rate_basis": "vendor_peak",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-6000-blackwell-workstation-datasheet",
+      "locator": "p.3 Specifications, 'Memory Bandwidth'"
+    },
+    "pcie_generation": {
+      "value": 5,
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-6000-blackwell-workstation-datasheet",
+      "locator": "p.3 Specifications, 'System Interface'"
+    },
+    "pcie_link_lanes": {
+      "value": 16,
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-6000-blackwell-workstation-datasheet",
+      "locator": "p.3 Specifications, 'System Interface'"
+    },
+    "physical_form": {
+      "value": "pcie_card",
+      "basis": "inferred",
+      "source_id": "nvidia-rtx-pro-6000-blackwell-workstation-datasheet",
+      "locator": "p.3 Specifications, 'System Interface' and 'Form Factor'",
+      "note": "PCIe add-in board per the datasheet's system interface and form factor rows; the enum value is our classification."
+    },
+    "slot_width": {
+      "value": 2,
+      "unit": "slot",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-6000-blackwell-workstation-datasheet",
+      "locator": "p.3 Specifications, 'Form Factor'"
+    },
+    "height_class": {
+      "value": "extended_height",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-6000-blackwell-workstation-datasheet",
+      "locator": "p.3 Specifications, 'Form Factor'"
+    },
+    "card_length": {
+      "value": 12,
+      "unit": "in",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-6000-blackwell-workstation-datasheet",
+      "locator": "p.3 Specifications, 'Form Factor'"
+    },
+    "card_height": {
+      "value": 5.4,
+      "unit": "in",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-6000-blackwell-workstation-datasheet",
+      "locator": "p.3 Specifications, 'Form Factor'"
+    },
+    "thermal_solution": {
+      "value": "double-flow-through",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-6000-blackwell-workstation-datasheet",
+      "locator": "p.3 Specifications, 'Thermal Solution: Double-flow-through'"
+    },
+    "rated_power": {
+      "value": 600,
+      "unit": "W",
+      "power_scope": "board",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-6000-blackwell-workstation-datasheet",
+      "locator": "p.3 Specifications, 'Power Consumption: Total board power: 600 W'"
+    }
+  },
+  "throughput": [
+    {
+      "precision": "fp4",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "sparse",
+      "value": 4000,
+      "unit": "TOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "label": "AI TOPS",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-6000-blackwell-workstation-datasheet",
+      "locator": "p.3 Specifications, 'AI TOPS' / 'AI Performance' row, footnote 2",
+      "note": "Footnote 2 defines the figure as FP4 TOPS with sparsity; no dense FP4 figure is published in this datasheet."
+    },
+    {
+      "precision": "fp32",
+      "pipeline": "non_tensor",
+      "accumulate": null,
+      "sparsity": "dense",
+      "value": 126,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-rtx-pro-6000-blackwell-workstation-datasheet",
+      "locator": "p.3 Specifications, 'Single-Precision Performance: 126 TFLOPS'",
+      "note": "The product page (nvidia-rtx-pro-6000-product-page) shows 125 TFLOPS; the datasheet value is recorded."
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "schema_version": "accelerator-specs-proposed-0.1",
+  "contract_status": "proposed",
+  "catalog_id": "nvidia-geforce-rtx-5070-ti",
+  "target": {
+    "repository": "Pick-Your-AI/pick-your-ai-research",
+    "commit": "01608126652bd67bafd61763039a2e2d9ffaf8e1",
+    "path": "catalog/proposals/t2-compute-nvidia-geforce-rtx-5070-ti-2026-10-18.json",
+    "blob": "752ac83285d017dbba8e5c049f25984e06c30fc1",
+    "catalog_version": "2026-10-18",
+    "v1_spec": {
+      "vram_gb": 16,
+      "rated_power_w": 300,
+      "interconnect": "pcie"
+    }
+  },
+  "checked_at": "2026-12-04",
+  "facts": {
+    "architecture": {
+      "value": "Blackwell",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), 'GeForce RTX 5070 Ti' column, 'GPU Architecture'"
+    },
+    "compute_capability": {
+      "value": "12.0",
+      "basis": "published",
+      "source_id": "nvidia-cuda-gpus",
+      "locator": "heading 12.0, entry 'GeForce RTX 5070 Ti'"
+    },
+    "memory_kind": {
+      "value": "dedicated",
+      "basis": "inferred",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), 'GeForce RTX 5070 Ti' column, 'Frame Buffer Memory Size and Type'",
+      "note": "Discrete add-in card with its own GDDR7 frame buffer; 'dedicated' is our classification, not a vendor term."
+    },
+    "memory_installed_gb": {
+      "value": 16,
+      "unit": "GB",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), 'GeForce RTX 5070 Ti' column, 'Frame Buffer Memory Size and Type'"
+    },
+    "memory_technology": {
+      "value": "GDDR7",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), 'GeForce RTX 5070 Ti' column, 'Frame Buffer Memory Size and Type'"
+    },
+    "memory_bus_width_bits": {
+      "value": 256,
+      "unit": "bit",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), 'GeForce RTX 5070 Ti' column, 'Memory Interface'"
+    },
+    "memory_data_rate_gbps": {
+      "value": 28,
+      "unit": "Gbps",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), 'GeForce RTX 5070 Ti' column, 'Memory Clock (Data Rate)'"
+    },
+    "memory_bandwidth_gb_s": {
+      "value": 896,
+      "unit": "GB/s",
+      "rate_basis": "vendor_peak",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), 'GeForce RTX 5070 Ti' column, 'Memory Bandwidth'"
+    },
+    "pcie_generation": {
+      "value": 5,
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), 'GeForce RTX 5070 Ti' column, 'PCI Express Interface: Gen 5'"
+    },
+    "pcie_link_lanes": {
+      "value": null,
+      "basis": "unknown",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), 'GeForce RTX 5070 Ti' column, 'PCI Express Interface'",
+      "note": "Whitepaper and NVIDIA compare page state the PCIe generation only, not the link width."
+    },
+    "physical_form": {
+      "value": "pcie_card",
+      "basis": "inferred",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'GeForce RTX 5070 Ti' column, 'PCI Express: Gen 5' and 'Card Dimensions'",
+      "note": "GeForce desktop graphics card with a PCI Express interface; add-in-card form is our classification."
+    },
+    "slot_width": {
+      "value": null,
+      "unit": "slot",
+      "variant_scope": "partner_cards_vary",
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'GeForce RTX 5070 Ti' column, 'Card Dimensions'",
+      "note": "NVIDIA lists card dimensions/slots for this GPU as 'Varies by manufacturer'; no NVIDIA-built card dimensions to record."
+    },
+    "height_class": {
+      "value": null,
+      "variant_scope": "partner_cards_vary",
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'GeForce RTX 5070 Ti' column, 'Card Dimensions'",
+      "note": "NVIDIA lists card dimensions/slots for this GPU as 'Varies by manufacturer'; no NVIDIA-built card dimensions to record."
+    },
+    "card_length": {
+      "value": null,
+      "unit": "mm",
+      "variant_scope": "partner_cards_vary",
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'GeForce RTX 5070 Ti' column, 'Card Dimensions'",
+      "note": "NVIDIA lists card dimensions/slots for this GPU as 'Varies by manufacturer'; no NVIDIA-built card dimensions to record."
+    },
+    "card_height": {
+      "value": null,
+      "unit": "mm",
+      "variant_scope": "partner_cards_vary",
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'GeForce RTX 5070 Ti' column, 'Card Dimensions'",
+      "note": "NVIDIA lists card dimensions/slots for this GPU as 'Varies by manufacturer'; no NVIDIA-built card dimensions to record."
+    },
+    "thermal_solution": {
+      "value": null,
+      "variant_scope": "partner_cards_vary",
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'GeForce RTX 5070 Ti' column",
+      "note": "NVIDIA lists card dimensions/slots for this GPU as 'Varies by manufacturer'; no NVIDIA-built card dimensions to record."
+    },
+    "rated_power": {
+      "value": 300,
+      "unit": "W",
+      "power_scope": "board",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), 'GeForce RTX 5070 Ti' column, 'TGP (Total Graphics Power)'"
+    }
+  },
+  "throughput": [
+    {
+      "precision": "fp32",
+      "pipeline": "non_tensor",
+      "accumulate": null,
+      "sparsity": "dense",
+      "value": 43.9,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), column for this GPU, 'Peak FP32 TFLOPS (non-Tensor)'"
+    },
+    {
+      "precision": "tf32",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "dense",
+      "value": 43.9,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), column for this GPU, 'Peak TF32 Tensor TFLOPS'"
+    },
+    {
+      "precision": "tf32",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "sparse",
+      "value": 87.9,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), column for this GPU, 'Peak TF32 Tensor TFLOPS'"
+    },
+    {
+      "precision": "bf16",
+      "pipeline": "tensor",
+      "accumulate": "fp32",
+      "sparsity": "dense",
+      "value": 87.9,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), column for this GPU, 'Peak BF16 Tensor TFLOPS with FP32 Accumulate'"
+    },
+    {
+      "precision": "bf16",
+      "pipeline": "tensor",
+      "accumulate": "fp32",
+      "sparsity": "sparse",
+      "value": 175.8,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), column for this GPU, 'Peak BF16 Tensor TFLOPS with FP32 Accumulate'"
+    },
+    {
+      "precision": "fp16",
+      "pipeline": "tensor",
+      "accumulate": "fp32",
+      "sparsity": "dense",
+      "value": 87.9,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), column for this GPU, 'Peak FP16 Tensor TFLOPS with FP32 Accumulate'"
+    },
+    {
+      "precision": "fp16",
+      "pipeline": "tensor",
+      "accumulate": "fp32",
+      "sparsity": "sparse",
+      "value": 175.8,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), column for this GPU, 'Peak FP16 Tensor TFLOPS with FP32 Accumulate'"
+    },
+    {
+      "precision": "fp16",
+      "pipeline": "tensor",
+      "accumulate": "fp16",
+      "sparsity": "dense",
+      "value": 175.8,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), column for this GPU, 'Peak FP16 Tensor TFLOPS with FP16 Accumulate'"
+    },
+    {
+      "precision": "fp16",
+      "pipeline": "tensor",
+      "accumulate": "fp16",
+      "sparsity": "sparse",
+      "value": 351.5,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), column for this GPU, 'Peak FP16 Tensor TFLOPS with FP16 Accumulate'"
+    },
+    {
+      "precision": "fp8",
+      "pipeline": "tensor",
+      "accumulate": "fp32",
+      "sparsity": "dense",
+      "value": 175.8,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), column for this GPU, 'Peak FP8 Tensor TFLOPS with FP32 Accumulate'"
+    },
+    {
+      "precision": "fp8",
+      "pipeline": "tensor",
+      "accumulate": "fp32",
+      "sparsity": "sparse",
+      "value": 351.5,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), column for this GPU, 'Peak FP8 Tensor TFLOPS with FP32 Accumulate'"
+    },
+    {
+      "precision": "fp8",
+      "pipeline": "tensor",
+      "accumulate": "fp16",
+      "sparsity": "dense",
+      "value": 351.5,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), column for this GPU, 'Peak FP8 Tensor TFLOPS with FP16 Accumulate'"
+    },
+    {
+      "precision": "fp8",
+      "pipeline": "tensor",
+      "accumulate": "fp16",
+      "sparsity": "sparse",
+      "value": 703,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), column for this GPU, 'Peak FP8 Tensor TFLOPS with FP16 Accumulate'"
+    },
+    {
+      "precision": "fp4",
+      "pipeline": "tensor",
+      "accumulate": "fp32",
+      "sparsity": "dense",
+      "value": 703,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), column for this GPU, 'Peak FP4 Tensor TFLOPS with FP32 Accumulate (FP4 AI TOPS)'"
+    },
+    {
+      "precision": "fp4",
+      "pipeline": "tensor",
+      "accumulate": "fp32",
+      "sparsity": "sparse",
+      "value": 1406,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), column for this GPU, 'Peak FP4 Tensor TFLOPS with FP32 Accumulate (FP4 AI TOPS)'"
+    },
+    {
+      "precision": "int8",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "dense",
+      "value": 351.5,
+      "unit": "TOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), column for this GPU, 'Peak INT8 Tensor TOPS'"
+    },
+    {
+      "precision": "int8",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "sparse",
+      "value": 703,
+      "unit": "TOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "boost",
+      "basis": "published",
+      "source_id": "nvidia-rtx-blackwell-whitepaper-v1.1",
+      "locator": "Table 5 (Appendix B, pp.51-52), column for this GPU, 'Peak INT8 Tensor TOPS'"
+    }
+  ]
+}

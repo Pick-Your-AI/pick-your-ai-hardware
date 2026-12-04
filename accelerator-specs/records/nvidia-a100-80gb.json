@@ -1,0 +1,292 @@
+{
+  "schema_version": "accelerator-specs-proposed-0.1",
+  "contract_status": "proposed",
+  "catalog_id": "nvidia-a100-80gb",
+  "target": {
+    "repository": "Pick-Your-AI/pick-your-ai-research",
+    "commit": "01608126652bd67bafd61763039a2e2d9ffaf8e1",
+    "path": "catalog/proposals/t2-compute-nvidia-a100-80gb-2026-10-18.json",
+    "blob": "53872c5305f33064bd57d2e80533837d2eceb2c0",
+    "catalog_version": "2026-10-18",
+    "v1_spec": {
+      "vram_gb": 80
+    }
+  },
+  "checked_at": "2026-12-04",
+  "facts": {
+    "architecture": {
+      "value": "Ampere",
+      "basis": "published",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA Ampere Architecture' section",
+      "note": "The datasheet names the NVIDIA Ampere architecture."
+    },
+    "compute_capability": {
+      "value": "8.0",
+      "basis": "published",
+      "source_id": "nvidia-cuda-gpus",
+      "locator": "heading 8.0, entry 'NVIDIA A100'"
+    },
+    "memory_kind": {
+      "value": "dedicated",
+      "basis": "inferred",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)', 'GPU Memory: 80GB HBM2e' (both columns)",
+      "note": "On-package HBM2e local to the GPU in both variants; 'dedicated' is our classification."
+    },
+    "memory_installed_gb": {
+      "value": 80,
+      "unit": "GB",
+      "basis": "published",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)', 'GPU Memory' (both columns)"
+    },
+    "memory_technology": {
+      "value": "HBM2e",
+      "basis": "published",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)', 'GPU Memory' (both columns)"
+    },
+    "memory_bus_width_bits": {
+      "value": null,
+      "unit": "bit",
+      "basis": "unknown",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)'",
+      "note": "The datasheet gives no memory interface width."
+    },
+    "memory_data_rate_gbps": {
+      "value": null,
+      "unit": "Gbps",
+      "basis": "unknown",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)'",
+      "note": "The datasheet gives no memory data rate."
+    },
+    "memory_bandwidth_gb_s": {
+      "value": null,
+      "unit": "GB/s",
+      "rate_basis": "vendor_peak",
+      "variant_values": [
+        {
+          "variant": "80GB PCIe",
+          "value": 1935
+        },
+        {
+          "variant": "80GB SXM",
+          "value": 2039
+        }
+      ],
+      "basis": "unknown",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)', 'GPU Memory Bandwidth'",
+      "note": "The research record does not say whether it is the 80GB PCIe or 80GB SXM part; the datasheet gives different values per column."
+    },
+    "pcie_generation": {
+      "value": 4,
+      "basis": "published",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)', 'Interconnect: PCIe Gen4: 64GB/s' (both columns)"
+    },
+    "pcie_link_lanes": {
+      "value": null,
+      "basis": "unknown",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)', 'Interconnect'",
+      "note": "The datasheet states 'PCIe Gen4: 64GB/s' for both variants but no lane count."
+    },
+    "physical_form": {
+      "value": null,
+      "variant_values": [
+        {
+          "variant": "80GB PCIe",
+          "value": "pcie_card"
+        },
+        {
+          "variant": "80GB SXM",
+          "value": "sxm_module"
+        }
+      ],
+      "basis": "unknown",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)', 'Form Factor'",
+      "note": "The research record does not say whether it is the 80GB PCIe or 80GB SXM part; the datasheet gives different values per column."
+    },
+    "slot_width": {
+      "value": null,
+      "unit": "slot",
+      "basis": "unknown",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)', 'Form Factor'",
+      "note": "The research record does not say whether it is the 80GB PCIe or 80GB SXM part; the datasheet gives different values per column. The PCIe column reads 'dual-slot air cooled or single-slot liquid cooled'; SXM has no slots."
+    },
+    "height_class": {
+      "value": null,
+      "basis": "unknown",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)', 'Form Factor'",
+      "note": "Not stated in the datasheet; variant-dependent."
+    },
+    "card_length": {
+      "value": null,
+      "unit": "mm",
+      "basis": "unknown",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)'",
+      "note": "Not stated in the datasheet."
+    },
+    "card_height": {
+      "value": null,
+      "unit": "mm",
+      "basis": "unknown",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)'",
+      "note": "Not stated in the datasheet."
+    },
+    "thermal_solution": {
+      "value": null,
+      "basis": "unknown",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)', 'Form Factor'",
+      "note": "The research record does not say whether it is the 80GB PCIe or 80GB SXM part; the datasheet gives different values per column."
+    },
+    "rated_power": {
+      "value": null,
+      "unit": "W",
+      "power_scope": "module",
+      "variant_values": [
+        {
+          "variant": "80GB PCIe",
+          "value": 300
+        },
+        {
+          "variant": "80GB SXM",
+          "value": 400
+        }
+      ],
+      "basis": "unknown",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)', 'Max Thermal Design Power (TDP)'",
+      "note": "The research record does not say whether it is the 80GB PCIe or 80GB SXM part; the datasheet gives different values per column. The SXM figure is for the standard configuration; footnote *** allows up to 500 W on a custom thermal SKU."
+    }
+  },
+  "throughput": [
+    {
+      "precision": "fp32",
+      "pipeline": "non_tensor",
+      "accumulate": null,
+      "sparsity": "dense",
+      "value": 19.5,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)' (one value spans both columns), 'FP32'"
+    },
+    {
+      "precision": "tf32",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "dense",
+      "value": 156,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)' (one value spans both columns), 'Tensor Float 32 (TF32)', footnote * with sparsity"
+    },
+    {
+      "precision": "tf32",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "sparse",
+      "value": 312,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)' (one value spans both columns), 'Tensor Float 32 (TF32)', footnote * with sparsity"
+    },
+    {
+      "precision": "bf16",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "dense",
+      "value": 312,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)' (one value spans both columns), 'BFLOAT16 Tensor Core'"
+    },
+    {
+      "precision": "bf16",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "sparse",
+      "value": 624,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)' (one value spans both columns), 'BFLOAT16 Tensor Core'"
+    },
+    {
+      "precision": "fp16",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "dense",
+      "value": 312,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)' (one value spans both columns), 'FP16 Tensor Core'"
+    },
+    {
+      "precision": "fp16",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "sparse",
+      "value": 624,
+      "unit": "TFLOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)' (one value spans both columns), 'FP16 Tensor Core'"
+    },
+    {
+      "precision": "int8",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "dense",
+      "value": 624,
+      "unit": "TOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)' (one value spans both columns), 'INT8 Tensor Core'"
+    },
+    {
+      "precision": "int8",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "sparse",
+      "value": 1248,
+      "unit": "TOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "basis": "published",
+      "source_id": "nvidia-a100-datasheet-2188504",
+      "locator": "p.1 'NVIDIA A100 Tensor Core GPU Specifications (SXM4 and PCIe form factors)' (one value spans both columns), 'INT8 Tensor Core'"
+    }
+  ]
+}
