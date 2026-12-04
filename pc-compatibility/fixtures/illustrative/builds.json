@@ -1,0 +1,1151 @@
+{
+ "description": "ILLUSTRATIVE FIXTURES. Synthetic parts (ids start with example-) that exercise the typed compatibility rules. They are not products, carry no sources, and must never be read as catalog facts. Field names follow the PR #2 record shape so the same normalizer runs on real records; bare values stand in for {value, source_uri, ...} fact objects.",
+ "items": [
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-cpu-am5",
+   "kind": "cpu",
+   "name": "example-cpu-am5",
+   "spec": {
+    "socket": "AM5",
+    "memory_type": "DDR5",
+    "memory_subtype": "UDIMM",
+    "ecc": "Yes",
+    "memory_channels": 2,
+    "tdp": 120,
+    "ppt": null
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-cpu-am5-ppt",
+   "kind": "cpu",
+   "name": "example-cpu-am5-ppt",
+   "spec": {
+    "socket": "AM5",
+    "memory_type": "DDR5",
+    "memory_subtype": "UDIMM",
+    "ecc": "Yes",
+    "memory_channels": 2,
+    "tdp": 170,
+    "ppt": 230
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-cpu-lga1851",
+   "kind": "cpu",
+   "name": "example-cpu-lga1851",
+   "spec": {
+    "socket": "FCLGA1851",
+    "memory_type": "Up to DDR5 6400 MT/s",
+    "memory_subtype": null,
+    "ecc": null,
+    "memory_channels": 2,
+    "tdp": 125,
+    "ppt": 250
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-cpu-str5",
+   "kind": "cpu",
+   "name": "example-cpu-str5",
+   "spec": {
+    "socket": "sTR5",
+    "memory_type": "DDR5",
+    "memory_subtype": "RDIMM",
+    "ecc": "Yes",
+    "memory_channels": 4,
+    "tdp": 350,
+    "ppt": null
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-cpu-xeon-mrdimm",
+   "kind": "cpu",
+   "name": "example-cpu-xeon-mrdimm",
+   "spec": {
+    "socket": "FCLGA4710",
+    "memory_type": "DDR5(6400MT/s), MRDIMM(8800MT/s)",
+    "memory_subtype": null,
+    "ecc": null,
+    "memory_channels": 8,
+    "tdp": 350,
+    "ppt": null
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-cpu-soldered",
+   "kind": "cpu",
+   "name": "example-cpu-soldered",
+   "spec": {
+    "socket": "soldered SoC (no socket)",
+    "memory_type": "unified memory",
+    "memory_subtype": "on-package, not upgradeable",
+    "ecc": null,
+    "memory_channels": null,
+    "tdp": null,
+    "ppt": null
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-cpu-unknown-socket",
+   "kind": "cpu",
+   "name": "example-cpu-unknown-socket",
+   "spec": {
+    "socket": "AM6",
+    "memory_type": "DDR6",
+    "memory_subtype": null,
+    "ecc": null,
+    "memory_channels": 2,
+    "tdp": 120,
+    "ppt": null
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-board-am5-atx",
+   "kind": "motherboard",
+   "name": "example-board-am5-atx",
+   "spec": {
+    "socket": "AM5",
+    "sockets_count": 1,
+    "form_factor": "ATX",
+    "dimensions_mm": {
+     "w": 305,
+     "d": 244
+    },
+    "memory": {
+     "type": "DDR5 UDIMM",
+     "dimm_slots": 4,
+     "channels_per_socket": 2,
+     "dimms_per_channel": 2,
+     "ecc": "non-ECC unbuffered only"
+    },
+    "cpu_tdp_max": null
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-board-am5-ecc-inactive",
+   "kind": "motherboard",
+   "name": "example-board-am5-ecc-inactive",
+   "spec": {
+    "socket": "AM5",
+    "sockets_count": 1,
+    "form_factor": "ATX",
+    "dimensions_mm": {
+     "w": 305,
+     "d": 244
+    },
+    "memory": {
+     "type": "DDR5 UDIMM",
+     "dimm_slots": 4,
+     "channels_per_socket": 2,
+     "dimms_per_channel": 2,
+     "ecc": "ECC UDIMM accepted but operates in non-ECC mode"
+    },
+    "cpu_tdp_max": null
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-board-lga1851-atx",
+   "kind": "motherboard",
+   "name": "example-board-lga1851-atx",
+   "spec": {
+    "socket": "LGA1851",
+    "sockets_count": 1,
+    "form_factor": "ATX",
+    "dimensions_mm": {
+     "w": 305,
+     "d": 244
+    },
+    "memory": {
+     "type": "DDR5 UDIMM / CUDIMM",
+     "dimm_slots": 4,
+     "channels_per_socket": 2,
+     "dimms_per_channel": 2,
+     "ecc": "non-ECC only"
+    },
+    "cpu_tdp_max": null
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-board-sp6-eatx",
+   "kind": "motherboard",
+   "name": "example-board-sp6-eatx",
+   "spec": {
+    "socket": "SP6 (LGA4844)",
+    "sockets_count": 1,
+    "form_factor": "E-ATX",
+    "dimensions_mm": {
+     "w": 305,
+     "d": 267
+    },
+    "memory": {
+     "type": "DDR5 RDIMM / RDIMM-3DS",
+     "dimm_slots": 6,
+     "channels_per_socket": 6,
+     "dimms_per_channel": 1,
+     "ecc": true
+    },
+    "cpu_tdp_max": null
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-board-str5-eatx-deep",
+   "kind": "motherboard",
+   "name": "example-board-str5-eatx-deep",
+   "spec": {
+    "socket": "sTR5 (LGA4844)",
+    "sockets_count": 1,
+    "form_factor": "E-ATX",
+    "dimensions_mm": {
+     "w": 305,
+     "d": 330
+    },
+    "memory": {
+     "type": "DDR5 ECC RDIMM / RDIMM-3DS",
+     "dimm_slots": 8,
+     "channels_per_socket": 4,
+     "dimms_per_channel": 2,
+     "ecc": true
+    },
+    "cpu_tdp_max": 350
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-board-str5-eatx",
+   "kind": "motherboard",
+   "name": "example-board-str5-eatx",
+   "spec": {
+    "socket": "sTR5 (LGA4844)",
+    "sockets_count": 1,
+    "form_factor": "E-ATX",
+    "dimensions_mm": {
+     "w": 305,
+     "d": 267
+    },
+    "memory": {
+     "type": "DDR5 ECC RDIMM / RDIMM-3DS",
+     "dimm_slots": 8,
+     "channels_per_socket": 4,
+     "dimms_per_channel": 2,
+     "ecc": true
+    },
+    "cpu_tdp_max": 350
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-board-lga4710-rdimm",
+   "kind": "motherboard",
+   "name": "example-board-lga4710-rdimm",
+   "spec": {
+    "socket": "LGA4710 (Socket E2)",
+    "sockets_count": 1,
+    "form_factor": "EEB",
+    "dimensions_mm": {
+     "w": 305,
+     "d": 330
+    },
+    "memory": {
+     "type": "DDR5 RDIMM",
+     "dimm_slots": 8,
+     "channels_per_socket": 8,
+     "dimms_per_channel": 1,
+     "ecc": true
+    },
+    "cpu_tdp_max": 350
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-board-proprietary",
+   "kind": "motherboard",
+   "name": "example-board-proprietary",
+   "spec": {
+    "socket": "SP5 (LGA6096)",
+    "sockets_count": 2,
+    "form_factor": "Proprietary",
+    "dimensions_mm": {
+     "w": 431.8,
+     "d": 327.4
+    },
+    "memory": {
+     "type": "DDR5 RDIMM",
+     "dimm_slots": 24,
+     "channels_per_socket": 12,
+     "dimms_per_channel": 1,
+     "ecc": true
+    },
+    "cpu_tdp_max": 400
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-ram-ddr5-udimm-32",
+   "kind": "memory_module",
+   "name": "example-ram-ddr5-udimm-32",
+   "spec": {
+    "module_type": "UDIMM",
+    "ddr": "DDR5",
+    "capacity_gb": 32,
+    "ranks": 2,
+    "rated_mts": 5600,
+    "ecc": false
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-ram-ddr5-ecc-udimm-32",
+   "kind": "memory_module",
+   "name": "example-ram-ddr5-ecc-udimm-32",
+   "spec": {
+    "module_type": "UDIMM",
+    "ddr": "DDR5",
+    "capacity_gb": 32,
+    "ranks": 2,
+    "rated_mts": 5600,
+    "ecc": true
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-ram-ddr4-udimm-32",
+   "kind": "memory_module",
+   "name": "example-ram-ddr4-udimm-32",
+   "spec": {
+    "module_type": "UDIMM",
+    "ddr": "DDR4",
+    "capacity_gb": 32,
+    "ranks": 2,
+    "rated_mts": 3200,
+    "ecc": false
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-ram-ddr5-rdimm-64",
+   "kind": "memory_module",
+   "name": "example-ram-ddr5-rdimm-64",
+   "spec": {
+    "module_type": "RDIMM",
+    "ddr": "DDR5",
+    "capacity_gb": 64,
+    "ranks": 2,
+    "rated_mts": 6400,
+    "ecc": true
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-ram-ddr5-mrdimm-64",
+   "kind": "memory_module",
+   "name": "example-ram-ddr5-mrdimm-64",
+   "spec": {
+    "module_type": "MRDIMM",
+    "ddr": "DDR5",
+    "capacity_gb": 64,
+    "ranks": 2,
+    "rated_mts": 8800,
+    "ecc": true
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-cooler-desktop",
+   "kind": "cooler",
+   "name": "example-cooler-desktop",
+   "spec": {
+    "cooler_type": "air",
+    "radiator_mm": null,
+    "sockets": [
+     "LGA1851",
+     "LGA1700",
+     "AM5",
+     "AM4"
+    ],
+    "height_mm": 160
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-cooler-tr",
+   "kind": "cooler",
+   "name": "example-cooler-tr",
+   "spec": {
+    "cooler_type": "air",
+    "radiator_mm": null,
+    "sockets": [
+     "sTR5",
+     "SP6"
+    ],
+    "height_mm": 165
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-cooler-xeon",
+   "kind": "cooler",
+   "name": "example-cooler-xeon",
+   "spec": {
+    "cooler_type": "air",
+    "radiator_mm": null,
+    "sockets": [
+     "LGA4710-2"
+    ],
+    "height_mm": 150
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-case-atx",
+   "kind": "chassis",
+   "name": "example-case-atx",
+   "spec": {
+    "board_form_factors": null,
+    "max_board_mm": {
+     "w": 305,
+     "d": 277
+    },
+    "max_gpu_length_mm": 400,
+    "max_psu_length_mm": 180,
+    "max_cooler_height_mm": 170,
+    "psu_form_factors": null
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-case-small",
+   "kind": "chassis",
+   "name": "example-case-small",
+   "spec": {
+    "board_form_factors": [
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "max_board_mm": {
+     "w": 244,
+     "d": 244
+    },
+    "max_gpu_length_mm": 330,
+    "max_psu_length_mm": 150,
+    "max_cooler_height_mm": 165,
+    "psu_form_factors": [
+     "ATX",
+     "SFX"
+    ]
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-case-big",
+   "kind": "chassis",
+   "name": "example-case-big",
+   "spec": {
+    "board_form_factors": [
+     "ATX",
+     "E-ATX",
+     "SSI-EEB"
+    ],
+    "max_board_mm": {
+     "w": 305,
+     "d": 330
+    },
+    "max_gpu_length_mm": 450,
+    "max_psu_length_mm": 250,
+    "max_cooler_height_mm": 185,
+    "psu_form_factors": [
+     "ATX"
+    ]
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-psu-850",
+   "kind": "psu",
+   "name": "example-psu-850",
+   "spec": {
+    "form_factor": "ATX",
+    "continuous_w": [
+     {
+      "input_v_min": 100,
+      "input_v_max": 240,
+      "watts": 850
+     }
+    ],
+    "length_mm": 150
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-psu-1000",
+   "kind": "psu",
+   "name": "example-psu-1000",
+   "spec": {
+    "form_factor": "ATX",
+    "continuous_w": [
+     {
+      "input_v_min": 100,
+      "input_v_max": 240,
+      "watts": 1000
+     }
+    ],
+    "length_mm": 160
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-psu-2200-highline",
+   "kind": "psu",
+   "name": "example-psu-2200-highline",
+   "spec": {
+    "form_factor": "ATX",
+    "continuous_w": [
+     {
+      "input_v_min": 200,
+      "input_v_max": 240,
+      "watts": 2200
+     }
+    ],
+    "length_mm": 200
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-gpu-300w",
+   "kind": "gpu",
+   "name": "example-gpu-300w",
+   "spec": {
+    "accelerator_ref": null,
+    "board_power_w": 300,
+    "required_system_power_w": 750,
+    "length_mm": 300
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-gpu-600w",
+   "kind": "gpu",
+   "name": "example-gpu-600w",
+   "spec": {
+    "accelerator_ref": null,
+    "board_power_w": 600,
+    "required_system_power_w": null,
+    "length_mm": 305
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-psu-650",
+   "kind": "psu",
+   "name": "example-psu-650",
+   "spec": {
+    "form_factor": "ATX",
+    "continuous_w": [
+     {
+      "input_v_min": 100,
+      "input_v_max": 240,
+      "watts": 650
+     }
+    ],
+    "length_mm": 140
+   }
+  },
+  {
+   "schema_version": "proposed-0.1",
+   "contract_status": "proposed",
+   "illustrative": true,
+   "id": "example-cpu-sp5",
+   "kind": "cpu",
+   "name": "example-cpu-sp5",
+   "spec": {
+    "socket": "SP5",
+    "memory_type": "DDR5",
+    "memory_subtype": "RDIMM",
+    "ecc": "Yes",
+    "memory_channels": 12,
+    "tdp": 360,
+    "ppt": null,
+    "socket_count": 2
+   }
+  }
+ ],
+ "builds": [
+  {
+   "id": "am5-baseline",
+   "expect": "valid",
+   "why": "Every typed pair matches; PPT unpublished so the budget uses TDP (warning only).",
+   "parts": {
+    "cpu": "example-cpu-am5",
+    "board": "example-board-am5-atx",
+    "memory": {
+     "module": "example-ram-ddr5-udimm-32",
+     "count": 2
+    },
+    "cooler": "example-cooler-desktop",
+    "case": "example-case-atx",
+    "psu": {
+     "ref": "example-psu-850"
+    },
+    "gpus": [
+     "example-gpu-300w"
+    ]
+   },
+   "settings": {
+    "class": "desktop",
+    "input_voltage_v": 115
+   }
+  },
+  {
+   "id": "ddr4-module-on-ddr5-board",
+   "expect": "invalid",
+   "why": "DDR generation differs; a UDIMM-vs-RDIMM-only test would pass this.",
+   "parts": {
+    "cpu": "example-cpu-am5",
+    "board": "example-board-am5-atx",
+    "memory": {
+     "module": "example-ram-ddr4-udimm-32",
+     "count": 2
+    },
+    "cooler": "example-cooler-desktop",
+    "case": "example-case-atx",
+    "psu": {
+     "ref": "example-psu-850"
+    },
+    "gpus": [
+     "example-gpu-300w"
+    ]
+   },
+   "settings": {
+    "class": "desktop",
+    "input_voltage_v": 115
+   },
+   "expect_reason": "ddr4 module on a board that takes ddr5"
+  },
+  {
+   "id": "ecc-udimm-on-non-ecc-board",
+   "expect": "invalid",
+   "why": "Board lists non-ECC modules only.",
+   "parts": {
+    "cpu": "example-cpu-am5",
+    "board": "example-board-am5-atx",
+    "memory": {
+     "module": "example-ram-ddr5-ecc-udimm-32",
+     "count": 2
+    },
+    "cooler": "example-cooler-desktop",
+    "case": "example-case-atx",
+    "psu": {
+     "ref": "example-psu-850"
+    },
+    "gpus": [
+     "example-gpu-300w"
+    ]
+   },
+   "settings": {
+    "class": "desktop",
+    "input_voltage_v": 115
+   },
+   "expect_reason": "non-ECC modules only"
+  },
+  {
+   "id": "ecc-udimm-on-ecc-inactive-board",
+   "expect": "valid",
+   "why": "Board accepts ECC UDIMMs but runs them without ECC: warning, not a failure.",
+   "parts": {
+    "cpu": "example-cpu-am5",
+    "board": "example-board-am5-ecc-inactive",
+    "memory": {
+     "module": "example-ram-ddr5-ecc-udimm-32",
+     "count": 2
+    },
+    "cooler": "example-cooler-desktop",
+    "case": "example-case-atx",
+    "psu": {
+     "ref": "example-psu-850"
+    },
+    "gpus": [
+     "example-gpu-300w"
+    ]
+   },
+   "settings": {
+    "class": "desktop",
+    "input_voltage_v": 115
+   }
+  },
+  {
+   "id": "too-many-modules",
+   "expect": "invalid",
+   "why": "Six modules, four slots.",
+   "parts": {
+    "cpu": "example-cpu-am5",
+    "board": "example-board-am5-atx",
+    "memory": {
+     "module": "example-ram-ddr5-udimm-32",
+     "count": 6
+    },
+    "cooler": "example-cooler-desktop",
+    "case": "example-case-atx",
+    "psu": {
+     "ref": "example-psu-850"
+    },
+    "gpus": [
+     "example-gpu-300w"
+    ]
+   },
+   "settings": {
+    "class": "desktop",
+    "input_voltage_v": 115
+   },
+   "expect_reason": "exceed 4 DIMM slots"
+  },
+  {
+   "id": "fclga-alias-matches",
+   "expect": "valid",
+   "why": "'FCLGA1851' (CPU vendor label) and 'LGA1851' (board vendor label) resolve to the same canonical id.",
+   "parts": {
+    "cpu": "example-cpu-lga1851",
+    "board": "example-board-lga1851-atx",
+    "memory": {
+     "module": "example-ram-ddr5-udimm-32",
+     "count": 2
+    },
+    "cooler": "example-cooler-desktop",
+    "case": "example-case-atx",
+    "psu": {
+     "ref": "example-psu-850"
+    },
+    "gpus": [
+     "example-gpu-300w"
+    ]
+   },
+   "settings": {
+    "class": "desktop",
+    "input_voltage_v": 115
+   }
+  },
+  {
+   "id": "str5-cpu-on-sp6-board",
+   "expect": "invalid",
+   "why": "Both labels say LGA4844; equal contact counts are not the same socket.",
+   "parts": {
+    "cpu": "example-cpu-str5",
+    "board": "example-board-sp6-eatx",
+    "memory": {
+     "module": "example-ram-ddr5-rdimm-64",
+     "count": 4
+    },
+    "cooler": "example-cooler-tr",
+    "case": "example-case-big",
+    "psu": {
+     "ref": "example-psu-2200-highline"
+    },
+    "gpus": [
+     "example-gpu-600w",
+     "example-gpu-600w"
+    ]
+   },
+   "settings": {
+    "class": "workstation",
+    "input_voltage_v": 230
+   },
+   "expect_reason": "socket mismatch: CPU str5 vs board sp6"
+  },
+  {
+   "id": "threadripper-workstation",
+   "expect": "valid",
+   "why": "E-ATX 305x267 fits a case with a 305x330 limit (mounting holes not modelled: warning).",
+   "parts": {
+    "cpu": "example-cpu-str5",
+    "board": "example-board-str5-eatx",
+    "memory": {
+     "module": "example-ram-ddr5-rdimm-64",
+     "count": 4
+    },
+    "cooler": "example-cooler-tr",
+    "case": "example-case-big",
+    "psu": {
+     "ref": "example-psu-2200-highline"
+    },
+    "gpus": [
+     "example-gpu-600w",
+     "example-gpu-600w"
+    ]
+   },
+   "settings": {
+    "class": "workstation",
+    "input_voltage_v": 230
+   }
+  },
+  {
+   "id": "eatx-board-too-deep",
+   "expect": "invalid",
+   "why": "E-ATX 305x330 board in a case limited to 305x277 mm.",
+   "parts": {
+    "cpu": "example-cpu-str5",
+    "board": "example-board-str5-eatx-deep",
+    "memory": {
+     "module": "example-ram-ddr5-rdimm-64",
+     "count": 4
+    },
+    "cooler": "example-cooler-tr",
+    "case": "example-case-atx",
+    "psu": {
+     "ref": "example-psu-1000"
+    },
+    "gpus": []
+   },
+   "settings": {
+    "class": "workstation",
+    "input_voltage_v": 230
+   },
+   "expect_reason": "exceeds case limit 305 x 277 mm"
+  },
+  {
+   "id": "highline-psu-at-115v",
+   "expect": "invalid",
+   "why": "PSU rated 200-240 V only.",
+   "parts": {
+    "cpu": "example-cpu-str5",
+    "board": "example-board-str5-eatx",
+    "memory": {
+     "module": "example-ram-ddr5-rdimm-64",
+     "count": 4
+    },
+    "cooler": "example-cooler-tr",
+    "case": "example-case-big",
+    "psu": {
+     "ref": "example-psu-2200-highline"
+    },
+    "gpus": [
+     "example-gpu-600w",
+     "example-gpu-600w"
+    ]
+   },
+   "settings": {
+    "class": "workstation",
+    "input_voltage_v": 115
+   },
+   "expect_reason": "no rating at 115 V"
+  },
+  {
+   "id": "mrdimm-on-rdimm-only-board",
+   "expect": "invalid",
+   "why": "MRDIMM is its own module form; a regex for 'RDIMM' would accept it.",
+   "parts": {
+    "cpu": "example-cpu-xeon-mrdimm",
+    "board": "example-board-lga4710-rdimm",
+    "memory": {
+     "module": "example-ram-ddr5-mrdimm-64",
+     "count": 8
+    },
+    "cooler": "example-cooler-xeon",
+    "case": "example-case-big",
+    "psu": {
+     "ref": "example-psu-1000"
+    },
+    "gpus": []
+   },
+   "settings": {
+    "class": "workstation",
+    "input_voltage_v": 115
+   },
+   "expect_reason": "mrdimm module on a board that lists rdimm"
+  },
+  {
+   "id": "xeon-rdimm",
+   "expect": "valid",
+   "why": "CPU text names MRDIMM as a speed exception only; module forms are left to the board, which lists RDIMM.",
+   "parts": {
+    "cpu": "example-cpu-xeon-mrdimm",
+    "board": "example-board-lga4710-rdimm",
+    "memory": {
+     "module": "example-ram-ddr5-rdimm-64",
+     "count": 8
+    },
+    "cooler": "example-cooler-xeon",
+    "case": "example-case-big",
+    "psu": {
+     "ref": "example-psu-1000"
+    },
+    "gpus": []
+   },
+   "settings": {
+    "class": "workstation",
+    "input_voltage_v": 115
+   }
+  },
+  {
+   "id": "low-headroom",
+   "expect": "conditional",
+   "why": "600 W GPU + 230 W CPU PPT + 75 W platform = 905 W on a 1000 W PSU: 9.5% headroom, under 10%.",
+   "parts": {
+    "cpu": "example-cpu-am5-ppt",
+    "board": "example-board-am5-atx",
+    "memory": {
+     "module": "example-ram-ddr5-udimm-32",
+     "count": 2
+    },
+    "cooler": "example-cooler-desktop",
+    "case": "example-case-atx",
+    "psu": {
+     "ref": "example-psu-1000"
+    },
+    "gpus": [
+     "example-gpu-600w"
+    ]
+   },
+   "settings": {
+    "class": "desktop",
+    "input_voltage_v": 115
+   }
+  },
+  {
+   "id": "over-budget",
+   "expect": "invalid",
+   "why": "Two 600 W GPUs + 120 W CPU + 75 W on an 850 W PSU.",
+   "parts": {
+    "cpu": "example-cpu-am5",
+    "board": "example-board-am5-atx",
+    "memory": {
+     "module": "example-ram-ddr5-udimm-32",
+     "count": 2
+    },
+    "cooler": "example-cooler-desktop",
+    "case": "example-case-atx",
+    "psu": {
+     "ref": "example-psu-850"
+    },
+    "gpus": [
+     "example-gpu-600w",
+     "example-gpu-600w"
+    ]
+   },
+   "settings": {
+    "class": "desktop",
+    "input_voltage_v": 115
+   },
+   "expect_reason": "exceeds PSU 850 W"
+  },
+  {
+   "id": "gpu-floor",
+   "expect": "invalid",
+   "why": "Demand 300+120+75=495 W fits 650 W, but the GPU vendor asks for a 750 W system PSU.",
+   "parts": {
+    "cpu": "example-cpu-am5",
+    "board": "example-board-am5-atx",
+    "memory": {
+     "module": "example-ram-ddr5-udimm-32",
+     "count": 2
+    },
+    "cooler": "example-cooler-desktop",
+    "case": "example-case-atx",
+    "psu": {
+     "ref": "example-psu-650"
+    },
+    "gpus": [
+     "example-gpu-300w"
+    ]
+   },
+   "settings": {
+    "class": "desktop",
+    "input_voltage_v": 115
+   },
+   "expect_reason": "requires a 750 W system PSU"
+  },
+  {
+   "id": "atx-board-in-small-case",
+   "expect": "invalid",
+   "why": "Case lists Micro-ATX and Mini-ITX only, and is 244x244 mm.",
+   "parts": {
+    "cpu": "example-cpu-am5",
+    "board": "example-board-am5-atx",
+    "memory": {
+     "module": "example-ram-ddr5-udimm-32",
+     "count": 2
+    },
+    "cooler": "example-cooler-desktop",
+    "case": "example-case-small",
+    "psu": {
+     "ref": "example-psu-850"
+    },
+    "gpus": [
+     "example-gpu-300w"
+    ]
+   },
+   "settings": {
+    "class": "desktop",
+    "input_voltage_v": 115
+   },
+   "expect_reason": "does not list board form factor atx"
+  },
+  {
+   "id": "proprietary-board",
+   "expect": "invalid",
+   "why": "Proprietary server board in a desktop case.",
+   "parts": {
+    "cpu": "example-cpu-sp5",
+    "board": "example-board-proprietary",
+    "case": "example-case-big",
+    "psu": {
+     "ref": "example-psu-1000"
+    },
+    "gpus": [],
+    "cpu_count": 2
+   },
+   "settings": {
+    "class": "server",
+    "input_voltage_v": 230
+   },
+   "expect_reason": "proprietary server board"
+  },
+  {
+   "id": "unknown-socket-label",
+   "expect": "conditional",
+   "why": "'AM6' is not in vocab.json: an unresolved label is a blocking unknown, never a match.",
+   "parts": {
+    "cpu": "example-cpu-unknown-socket",
+    "board": "example-board-am5-atx",
+    "memory": {
+     "module": "example-ram-ddr5-udimm-32",
+     "count": 2
+    },
+    "cooler": "example-cooler-desktop",
+    "case": "example-case-atx",
+    "psu": {
+     "ref": "example-psu-850"
+    },
+    "gpus": [
+     "example-gpu-300w"
+    ]
+   },
+   "settings": {
+    "class": "desktop",
+    "input_voltage_v": 115
+   }
+  },
+  {
+   "id": "soldered-cpu-in-diy",
+   "expect": "invalid",
+   "why": "A soldered SoC is not a part a board accepts.",
+   "parts": {
+    "cpu": "example-cpu-soldered",
+    "board": "example-board-am5-atx",
+    "memory": {
+     "module": "example-ram-ddr5-udimm-32",
+     "count": 2
+    },
+    "cooler": "example-cooler-desktop",
+    "case": "example-case-atx",
+    "psu": {
+     "ref": "example-psu-850"
+    },
+    "gpus": [
+     "example-gpu-300w"
+    ]
+   },
+   "settings": {
+    "class": "desktop",
+    "input_voltage_v": 115
+   },
+   "expect_reason": "is soldered"
+  },
+  {
+   "id": "no-case-no-cooler",
+   "expect": "conditional",
+   "why": "Missing case and cooler are blocking unknowns.",
+   "parts": {
+    "cpu": "example-cpu-am5",
+    "board": "example-board-am5-atx",
+    "memory": {
+     "module": "example-ram-ddr5-udimm-32",
+     "count": 2
+    },
+    "psu": {
+     "ref": "example-psu-850"
+    },
+    "gpus": [
+     "example-gpu-300w"
+    ]
+   },
+   "settings": {
+    "class": "desktop",
+    "input_voltage_v": 115
+   }
+  }
+ ]
+}

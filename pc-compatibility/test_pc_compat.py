@@ -1,0 +1,236 @@
+"""Tests for the typed PC compatibility proposal.
+
+Run: python -m unittest discover -s pc-compatibility -v
+
+The PR #2 tests run against real proposed records when a catalog/proposed tree is
+available (the repository's own once PR #2 merges, or PC_COMPAT_CATALOG=<dir>);
+otherwise they are skipped and say so.
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import unittest
+from pathlib import Path
+
+import pc_compat as pc
+
+HERE = Path(__file__).resolve().parent
+FIXTURES = json.loads((HERE / "fixtures" / "illustrative" / "builds.json").read_text(encoding="utf-8"))
+SCHEMA = json.loads((HERE / "compat-fields.vnext.schema.json").read_text(encoding="utf-8"))
+CROSSWALK = json.loads((HERE / "accelerator-crosswalk.json").read_text(encoding="utf-8"))
+
+
+def _catalog_dir() -> Path | None:
+    env = os.environ.get("PC_COMPAT_CATALOG")
+    for cand in ([Path(env)] if env else []) + [HERE.parent / "catalog" / "proposed"]:
+        if cand.is_dir() and any(cand.glob("motherboard/*.json")):
+            return cand
+    return None
+
+
+CATALOG = _catalog_dir()
+
+
+class VocabularyTest(unittest.TestCase):
+    def test_schema_enums_match_vocab(self):
+        d, v = SCHEMA["$defs"], pc.VOCAB
+        self.assertEqual(set(d["socket"]["enum"]), set(v["sockets"]))
+        self.assertEqual(set(d["generation"]["enum"]), set(v["memory_generations"]))
+        self.assertEqual(set(d["module_form"]["enum"]), set(v["memory_module_forms"]))
+        self.assertEqual(set(d["board_form_factor"]["enum"]), set(v["board_form_factors"]))
+        self.assertEqual(set(d["psu_form_factor"]["enum"]), set(v["psu_form_factors"]))
+
+    def test_form_patterns_cover_vocab(self):
+        self.assertEqual({k for k, _ in pc._FORM_PATTERNS}, set(pc.VOCAB["memory_module_forms"]))
+
+    def test_every_entry_has_known_basis(self):
+        allowed = set(pc.VOCAB["basis_values"])
+        for table in ("sockets", "memory_generations", "memory_module_forms", "board_form_factors", "psu_form_factors"):
+            for cid, entry in pc.VOCAB[table].items():
+                self.assertIn(entry["basis"], allowed, f"{table}.{cid}")
+
+    def test_vendor_socket_labels(self):
+        self.assertEqual(pc.socket_id("FCLGA1851"), "lga1851")
+        self.assertEqual(pc.socket_id("LGA1851"), "lga1851")
+        self.assertEqual(pc.socket_id("SP5 (LGA6096)"), "sp5")
+        self.assertEqual(pc.socket_id("  sTR5  (LGA4844) "), "str5")
+
+    def test_same_contact_count_is_not_same_socket(self):
+        self.assertNotEqual(pc.socket_id("sTR5 (LGA4844)"), pc.socket_id("SP6 (LGA4844)"))
+
+    def test_unknown_label_is_never_guessed(self):
+        self.assertIsNone(pc.socket_id("AM6"))
+        self.assertIsNone(pc.socket_id("LGA18"))  # no substring matching
+        self.assertIsNone(pc.board_form_id("XL-ATX"))
+
+    def test_memory_text_parsing(self):
+        self.assertEqual(pc.generations("DDR5(6400MT/s), MRDIMM(8800MT/s)"), ["ddr5"])
+        self.assertEqual(pc.generations("256-bit LPDDR5x"), ["lpddr5x"])
+        self.assertEqual(pc.generations("DDR4 UDIMM"), ["ddr4"])
+        self.assertEqual(pc.generations("DDR5-4800(MT/s)"), ["ddr5"])
+        self.assertEqual(pc.generations(None), [])
+        self.assertEqual(sorted(pc.module_forms("DDR5 RDIMM / 3DS-RDIMM / MRDIMM")), ["mrdimm", "rdimm", "rdimm_3ds"])
+        self.assertEqual(pc.module_forms("DDR5 MRDIMM"), ["mrdimm"])  # MRDIMM is not also an RDIMM
+        self.assertEqual(pc.module_forms("DDR4 LRDIMM"), ["lrdimm"])
+        self.assertEqual(pc.module_forms("DDR5 ECC Registered (RDIMM)"), ["rdimm"])
+        self.assertEqual(sorted(pc.module_forms("DDR5 UDIMM / CUDIMM")), ["cudimm", "udimm"])
+
+    def test_board_ecc_text(self):
+        self.assertEqual(pc.board_ecc("non-ECC unbuffered only", ["udimm"]), "unsupported")
+        self.assertEqual(pc.board_ecc("non-ECC only (UDIMM/CUDIMM)", ["udimm"]), "unsupported")
+        self.assertEqual(pc.board_ecc("non-ECC unbuffered listed only", ["udimm"]), "unsupported")
+        self.assertEqual(pc.board_ecc("ECC UDIMM accepted but operates in non-ECC mode", ["udimm"]), "inactive")
+        self.assertEqual(pc.board_ecc("ECC and non-ECC unbuffered DDR5 listed", ["udimm"]), "supported")
+        self.assertEqual(pc.board_ecc(True, ["rdimm", "rdimm_3ds"]), "required")
+        self.assertEqual(pc.board_ecc(True, ["udimm"]), "supported")
+        self.assertIsNone(pc.board_ecc(None, ["udimm"]))
+
+
+class IllustrativeFixtureTest(unittest.TestCase):
+    def test_fixtures_are_marked_illustrative(self):
+        for item in FIXTURES["items"]:
+            self.assertTrue(item.get("illustrative"), item["id"])
+            self.assertTrue(item["id"].startswith("example-"), item["id"])
+            self.assertNotIn("provenance", item)
+
+    def test_fixture_ids_unique(self):
+        ids = [i["id"] for i in FIXTURES["items"]]
+        self.assertEqual(len(ids), len(set(ids)))
+
+    def test_builds(self):
+        items = {d["id"]: d for d in FIXTURES["items"]}
+        for b in FIXTURES["builds"]:
+            with self.subTest(build=b["id"]):
+                parts, settings = pc.resolve_build(b, items)
+                r = pc.check(parts, settings)
+                self.assertEqual(r["status"], b["expect"], r)
+                if "expect_reason" in b:
+                    self.assertTrue(any(b["expect_reason"] in x for x in r["reasons"]), r["reasons"])
+
+    def test_normalized_blocks_use_vocab_ids(self):
+        v = pc.VOCAB
+        for item in FIXTURES["items"]:
+            n = pc.normalize(item)
+            c = n["compat"]
+            with self.subTest(item=item["id"]):
+                if "socket" in c and c["socket"] is not None:
+                    self.assertIn(c["socket"], v["sockets"])
+                for s in c.get("sockets", []):
+                    self.assertIn(s, v["sockets"])
+                mem = c.get("memory", {})
+                for g in mem.get("generations", []):
+                    self.assertIn(g, v["memory_generations"])
+                for f in mem.get("module_forms", []):
+                    self.assertIn(f, v["memory_module_forms"])
+                for u in n["unresolved"]:
+                    self.assertTrue(u["reason"])
+
+    def test_unresolved_socket_is_reported(self):
+        items = {d["id"]: d for d in FIXTURES["items"]}
+        n = pc.normalize(items["example-cpu-unknown-socket"])
+        self.assertIsNone(n["compat"]["socket"])
+        self.assertIn({"field": "socket", "raw": "AM6", "reason": "label not in vocab.json sockets"}, n["unresolved"])
+
+    def test_power_prefers_ppt_and_flags_tdp_fallback(self):
+        items = {d["id"]: d for d in FIXTURES["items"]}
+        b = next(x for x in FIXTURES["builds"] if x["id"] == "low-headroom")
+        r = pc.check(*pc.resolve_build(b, items))
+        self.assertEqual(r["power"]["cpu_w"], 230)  # PPT, not the 170 W TDP
+        self.assertEqual(r["power"]["demand_w"], 905)
+        base = next(x for x in FIXTURES["builds"] if x["id"] == "am5-baseline")
+        r = pc.check(*pc.resolve_build(base, items))
+        self.assertEqual(r["power"]["cpu_w"], 120)
+        self.assertTrue(any("uses TDP" in w for w in r["warnings"]))
+
+    def test_cpu_and_board_required(self):
+        with self.assertRaises(ValueError):
+            pc.check({"cpu": None, "board": None})
+
+
+class CrosswalkTest(unittest.TestCase):
+    def test_crosswalk_shape(self):
+        refs = [x["gpu_ref"] for x in CROSSWALK["links"]]
+        self.assertEqual(len(refs), len(set(refs)))
+        for x in CROSSWALK["links"]:
+            if x["accelerator_ref"] is not None:
+                self.assertRegex(x["accelerator_ref"], r"^[a-z][a-z0-9._:-]{2,119}$")
+
+    @unittest.skipUnless(CATALOG, "no catalog/proposed tree (PR #2) available; set PC_COMPAT_CATALOG")
+    def test_crosswalk_covers_every_pr2_gpu(self):
+        gpus = {p.stem for p in CATALOG.glob("gpu/*.json")}
+        self.assertEqual(gpus, {x["gpu_ref"] for x in CROSSWALK["links"]})
+
+
+@unittest.skipUnless(CATALOG, "no catalog/proposed tree (PR #2) available; set PC_COMPAT_CATALOG")
+class Pr2RecordsTest(unittest.TestCase):
+    """Real, sourced PR #2 records. Values asserted here are read from those records."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.items = pc.load_catalog(CATALOG)
+
+    def test_every_vendor_label_maps(self):
+        cov = pc.coverage(self.items)
+        for kind, k in cov.items():
+            self.assertEqual(k["unmapped_labels"], {}, kind)
+        for kind in ("cpu", "motherboard", "cooler"):
+            self.assertNotIn("socket", cov[kind]["unresolved"], kind)
+        self.assertNotIn("form_factor", cov["motherboard"]["unresolved"])
+        self.assertNotIn("memory.generations", cov["motherboard"]["unresolved"])
+        self.assertNotIn("memory.generations", cov["cpu"]["unresolved"])
+
+    def test_known_record_gaps_are_named(self):
+        cov = pc.coverage(self.items)
+        self.assertEqual(cov["chassis"]["unresolved"].get("board_form_factors"), cov["chassis"]["records"])
+        self.assertEqual(cov["psu"]["unresolved"].get("form_factor"), cov["psu"]["records"])
+        self.assertEqual(cov["gpu"]["unresolved"].get("accelerator_ref"), cov["gpu"]["records"])
+
+    def test_pr2_cpu_board_sockets_pair_by_id(self):
+        # Socketed CPU sockets with no board of the same canonical id. At 27969803 only the
+        # Xeon 6 6900P parts (LGA7529) have none: a documented catalog gap, not a parsing gap.
+        boards = {pc.normalize(d)["compat"]["socket"] for d in self.items.values() if d["kind"] == "motherboard"}
+        orphans = set()
+        for d in self.items.values():
+            if d["kind"] == "cpu":
+                s = pc.normalize(d)["compat"]["socket"]
+                if pc.VOCAB["sockets"][s]["mount"] == "socketed" and s not in boards:
+                    orphans.add(s)
+        self.assertLessEqual(orphans, {"lga7529"})
+
+    def test_ddr5_module_on_ddr4_board_is_caught(self):
+        """PR #2 check_builds.py compares only UDIMM vs RDIMM text, so this pair passes there."""
+        board = self.items.get("asrock-x570-taichi")
+        module = self.items.get("kingston-kvr56u46bd8-48")
+        if not board or not module:
+            self.skipTest("records renamed")
+        # PR #2 rule (check_builds.py, evaluate_diy): UDIMM module ok iff board type text contains UDIMM.
+        board_type = str(pc.fv(board["spec"]["memory"]["type"]))
+        self.assertTrue(re.search(r"UDIMM", board_type, re.I))
+        b, m = pc.normalize(board), pc.normalize(module)
+        self.assertEqual(b["compat"]["memory"]["generations"], ["ddr4"])
+        self.assertEqual(m["compat"]["generation"], "ddr5")
+        cpu = {"kind": "cpu", "item_ref": "x", "unresolved": [], "compat": {
+            "socket": "am4", "memory": {"generations": [], "module_forms": [], "ecc": None, "channels": 2},
+            "power": {"tdp_w": 65, "ppt_w": None}}}  # stand-in: PR #2 has no AM4 CPU record
+        r = pc.check({"cpu": cpu, "board": b, "memory": {"module": m, "count": 2}})
+        self.assertEqual(r["status"], "invalid")
+        self.assertTrue(any("ddr5 module on a board that takes ddr4" in x for x in r["reasons"]))
+
+    def test_real_records_build(self):
+        # b01-style AM5 parts from PR #2, checked through the typed fields.
+        need = ["amd-ryzen-9-9950x", "asus-proart-x870e-creator-wifi", "kingston-kvr56u46bd8-48",
+                "corsair-nautilus-360-rs", "corsair-icue-link-3500x", "corsair-hx1000i-2025", "nvidia-rtx-5090-fe"]
+        if any(x not in self.items for x in need):
+            self.skipTest("records renamed")
+        build = {"parts": {"cpu": need[0], "board": need[1], "memory": {"module": need[2], "count": 2},
+                           "cooler": need[3], "case": need[4], "psu": {"ref": need[5]}, "gpus": [need[6]]},
+                 "settings": {"class": "desktop", "input_voltage_v": 115}}
+        r = pc.check(*pc.resolve_build(build, self.items))
+        self.assertEqual(r["reasons"], [])
+        self.assertEqual(r["power"]["demand_w"], 575 + 170 + 75)
+
+
+if __name__ == "__main__":
+    unittest.main()

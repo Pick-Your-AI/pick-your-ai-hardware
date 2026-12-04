@@ -1,0 +1,18 @@
+{
+  "description": "Proposed link from PR #2 `gpu` card records to contracts/v1 `accelerator` CatalogItems in pick-your-ai-research catalog/proposals (main 01608126652bd67bafd61763039a2e2d9ffaf8e1). The accelerator item describes the GPU chip's reference specification; the card record keeps card-level facts (board power, length, slot width, power connectors). A card's board_power_w may legitimately differ from the accelerator's rated_power_w. null means no v1 accelerator proposal exists yet; it is not a guess.",
+  "source": {
+    "repo": "https://github.com/Pick-Your-AI/pick-your-ai-research",
+    "commit": "01608126652bd67bafd61763039a2e2d9ffaf8e1",
+    "paths": [
+      "catalog/proposals/t2-compute-nvidia-geforce-rtx-5090-2026-10-18.json",
+      "catalog/proposals/t2-compute-nvidia-rtx-pro-6000-blackwell-workstation-2026-10-18.json"
+    ]
+  },
+  "links": [
+    {"gpu_ref": "nvidia-rtx-5090-fe", "accelerator_ref": "nvidia-geforce-rtx-5090", "match": "reference design (Founders Edition) of the same chip", "power_check": "card 575 W = accelerator rated_power_w 575 W"},
+    {"gpu_ref": "nvidia-rtx-pro-6000-blackwell-workstation", "accelerator_ref": "nvidia-rtx-pro-6000-blackwell-workstation", "match": "same product name", "power_check": "card 600 W = accelerator rated_power_w 600 W"},
+    {"gpu_ref": "nvidia-rtx-pro-6000-blackwell-max-q", "accelerator_ref": null, "match": "no v1 accelerator proposal; Max-Q is a 300 W variant, so it must not reuse the Workstation item"},
+    {"gpu_ref": "nvidia-rtx-pro-6000-blackwell-server", "accelerator_ref": null, "match": "no v1 accelerator proposal"},
+    {"gpu_ref": "nvidia-rtx-3090-fe", "accelerator_ref": null, "match": "no v1 accelerator proposal"}
+  ]
+}
