@@ -99,6 +99,21 @@ class IllustrativeFixtureTest(unittest.TestCase):
         ids = [i["id"] for i in FIXTURES["items"]]
         self.assertEqual(len(ids), len(set(ids)))
 
+    def test_cooler_sockets_require_evidence_for_a_negative_verdict(self):
+        build = next(b for b in FIXTURES["builds"] if b["id"] == "am5-baseline")
+        items = {d["id"]: d for d in FIXTURES["items"]}
+        source = items[build["parts"]["cooler"]]
+        for sockets, expected in ((None, "conditional"), ([], "conditional"),
+                                  (["LGA1700", "unmapped-label"], "conditional"),
+                                  (["LGA1700"], "invalid"), (["AM5", "unmapped-label"], "valid")):
+            with self.subTest(sockets=sockets):
+                cooler = {**source, "spec": {**source["spec"], "sockets": sockets}}
+                parts, settings = pc.resolve_build(build, {**items, cooler["id"]: cooler})
+                result = pc.check(parts, settings)
+                self.assertEqual(result["status"], expected, result)
+                if expected == "conditional":
+                    self.assertTrue(any(u["blocks"] and "cooler" in u["name"] for u in result["unknowns"]))
+
     def test_builds(self):
         items = {d["id"]: d for d in FIXTURES["items"]}
         for b in FIXTURES["builds"]:
