@@ -374,8 +374,12 @@ def check(parts: dict, settings: dict | None = None) -> dict:
     # cooler
     cooler = parts.get("cooler")
     if cooler:
-        if cs and cs not in cooler["compat"]["sockets"]:
-            reasons.append(f"cooler does not list socket {cs}")
+        supported = cooler["compat"]["sockets"]
+        if cs and cs not in supported:
+            if not supported or any(u["field"] == "sockets" for u in cooler.get("unresolved", [])):
+                unknown(f"cooler socket support not resolved for {cs}")
+            else:
+                reasons.append(f"cooler does not list socket {cs}")
     elif cs and VOCAB["sockets"][cs]["mount"] == "socketed":
         unknown("CPU cooler not selected")
 
