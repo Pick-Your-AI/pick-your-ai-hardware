@@ -427,11 +427,18 @@ def _load_pricebook_rates(names: set[str], pricebooks: list[pathlib.Path], probl
 def crosscheck(cov: dict, observations: list[dict], pricebooks: list[pathlib.Path]) -> list[str]:
     """Compare Research pricebook references with their named files and local derivations."""
     out = []
-    refs = [e for e in cov.get("external_observations", []) if e["source"] == "research-pr-532"]
-    by_file = _load_pricebook_rates({e["file"] for e in refs}, pricebooks, out)
+    refs = [e for e in cov.get("external_observations", []) if e.get("source") == "research-pr-532"]
+    names = set()
+    for e in refs:
+        name = e.get("file")
+        if not isinstance(name, str) or any(part in ("", ".", "..") for part in name.split("/")):
+            out.append(f"{e.get('rate_id', 'reference')}: file must be a repository-relative pricebook path")
+            continue
+        names.add(name)
+    by_file = _load_pricebook_rates(names, pricebooks, out)
     inst = {o["catalog_item_id"]: o for o in observations if o["kind"] == "instance_hour"}
     for e in refs:
-        if e["file"] not in by_file:
+        if e.get("file") not in by_file:
             continue  # The file error was already reported.
         rows = by_file[e["file"]].get(e["rate_id"], [])
         if not rows:

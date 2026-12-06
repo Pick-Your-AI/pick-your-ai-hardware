@@ -282,6 +282,12 @@ class Crosscheck(unittest.TestCase):
     def test_matching_pricebooks_pass(self):
         self.assertEqual(self.run_check(), [])
 
+    def test_reference_without_a_named_file_is_reported(self):
+        ref = next(e for e in self.cov["external_observations"] if e["source"] == "research-pr-532")
+        del ref["file"]
+        problems = pricing.crosscheck(self.cov, self.obs, [])
+        self.assertTrue(any("file must be a repository-relative pricebook path" in p for p in problems), problems)
+
     def test_changed_amount_is_reported(self):
         self.p4de["unit_price"]["amount"] = "3.43"
         problems = self.run_check()
