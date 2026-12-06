@@ -37,6 +37,7 @@ COVERAGE = ROOT / "pricing" / "coverage.json"
 ID_RE = re.compile(r"^[a-z][a-z0-9._:-]{2,119}$")
 DECIMAL_RE = re.compile(r"^(0|[1-9][0-9]*)(\.[0-9]{1,12})?$")
 CURRENCY_RE = re.compile(r"^[A-Z]{3}$")
+REPO_RELATIVE_PATH_ERROR = "file must be a repository-relative pricebook path"
 V1_METERS = {
     "input_tokens_1m", "output_tokens_1m", "cached_input_tokens_1m", "embedding_tokens_1m",
     "request", "gpu_hour", "cpu_hour", "storage_gb_month", "vector_gb_month", "agent_run",
@@ -101,6 +102,11 @@ def is_public_https(uri) -> bool:
     return p.scheme == "https" and bool(p.hostname) and p.username is None and "." in p.hostname
 
 
+def _is_repo_relative_path(name) -> bool:
+    """True for a plain repository-relative path: a string, non-empty parts, no traversal."""
+    return isinstance(name, str) and all(part not in ("", ".", "..") for part in name.split("/"))
+
+
 def parse_amount(price, where: str, probs: Problems) -> Decimal | None:
     if not isinstance(price, dict) or set(price) != {"amount", "currency"}:
         probs.add(where, "price must be {amount, currency}")
@@ -144,6 +150,10 @@ def load_coverage(path: pathlib.Path, probs: Problems) -> dict:
         where = f"{path.name} external_observations[{i}]"
         if e.get("source") not in sources:
             probs.add(where, f"unknown source {e.get('source')!r}")
+        if e.get("source") == "research-pr-532":
+            name = e.get("file")
+            if not _is_repo_relative_path(name):
+                probs.add(where, REPO_RELATIVE_PATH_ERROR)
         if e.get("catalog_item_id") not in targets:
             probs.add(where, f"catalog_item_id {e.get('catalog_item_id')!r} is not a target")
         if e.get("kind") not in EXTERNAL_KINDS:
@@ -389,23 +399,67 @@ def check_v1_pricebook(pb: dict) -> list[str]:
     return out
 
 
-def crosscheck(cov: dict, observations: list[dict], pricebooks: list[pathlib.Path]) -> list[str]:
-    """Compare external v1 pricebooks with the references in coverage.json and the local derivations."""
-    out = []
-    by_id = {}
+def _load_pricebook_rates(names: set[str], pricebooks: list[pathlib.Path], problems: list[str]) -> dict:
+    """Index rates by their declared file; retain duplicate rows for the caller to report."""
+    inputs = {name: [] for name in names}
     for path in pricebooks:
-        pb = load_json(path)
-        for r in pb.get("rates", []):
-            by_id[r["id"]] = (path.name, r)
+        path = path.resolve()
+        # Match the longest complete relative path first. One input can supply only one book.
+        for parent in reversed(path.parents):
+            name = path.relative_to(parent).as_posix()
+            if name in inputs:
+                inputs[name].append(path)
+                break
+    by_file = {}
+    for name, matches in sorted(inputs.items()):
+        if not matches:
+            problems.append(f"{name}: named pricebook not supplied")
+            continue
+        if len(matches) != 1:
+            problems.append(f"{name}: multiple inputs match the named pricebook")
+            continue
+        try:
+            book = load_json(matches[0])
+        except (OSError, ValueError) as exc:
+            problems.append(f"{name}: cannot read named pricebook: {exc}")
+            continue
+        rates = {}
+        for r in book.get("rates", []):
+            rates.setdefault(r["id"], []).append(r)
+        by_file[name] = rates
+    return by_file
+
+
+def crosscheck(cov: dict, observations: list[dict], pricebooks: list[pathlib.Path]) -> list[str]:
+    """Compare Research pricebook references with their named files and local derivations."""
+    out = []
+    refs = [e for e in cov.get("external_observations", []) if e.get("source") == "research-pr-532"]
+    # load_coverage reports other sources and malformed paths; here each Research
+    # reference must still name a file and a rate ID to compare.
+    names = set()
+    for e in refs:
+        name = e.get("file")
+        if not _is_repo_relative_path(name):
+            out.append(f"{e.get('rate_id', 'reference')}: {REPO_RELATIVE_PATH_ERROR}")
+            continue
+        rid = e.get("rate_id")
+        if not isinstance(rid, str) or not rid:
+            out.append(f"{name}: reference has no rate_id")
+            continue
+        names.add(name)
+    by_file = _load_pricebook_rates(names, pricebooks, out)
     inst = {o["catalog_item_id"]: o for o in observations if o["kind"] == "instance_hour"}
-    for e in cov.get("external_observations", []):
-        if e["source"] != "research-pr-532":
+    for e in refs:
+        if e.get("file") not in by_file or not e.get("rate_id"):
+            continue  # The reference error was already reported.
+        rows = by_file[e["file"]].get(e["rate_id"], [])
+        if not rows:
+            out.append(f"{e['rate_id']}: absent from named pricebook {e['file']}")
             continue
-        hit = by_id.get(e["rate_id"])
-        if hit is None:
-            out.append(f"{e['rate_id']}: referenced in coverage.json but absent from the given pricebooks")
+        if len(rows) != 1:
+            out.append(f"{e['rate_id']}: duplicate rate ID in named pricebook {e['file']}")
             continue
-        name, r = hit
+        r = rows[0]
         if r["catalog_item_id"] != e["catalog_item_id"]:
             out.append(f"{e['rate_id']}: catalog_item_id {r['catalog_item_id']} != {e['catalog_item_id']}")
         if r["meter"] != e["meter"]:
@@ -491,7 +545,7 @@ def main(argv=None) -> int:
         for p in problems:
             print(f"MISMATCH {p}", file=sys.stderr)
         if not problems:
-            print("OK external references match the given pricebooks and the local derivations")
+            print("OK research-pr-532 references match their named pricebooks and local derivations")
         return 1 if problems else 0
     return 2
 

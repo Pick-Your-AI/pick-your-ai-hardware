@@ -170,6 +170,15 @@ class Rejections(unittest.TestCase):
         obs_by_id(self.s.ledger, "msrp.nvidia-geforce-rtx-5070.")["catalog_item_id"] = "nvidia-h100-sxm"
         self.assertProblem("is not a coverage target")
 
+    def test_research_reference_requires_a_repo_relative_file(self):
+        ref = next(e for e in self.s.coverage["external_observations"] if e["source"] == "research-pr-532")
+        del ref["file"]
+        self.assertProblem("file must be a repository-relative pricebook path")
+        for value in (None, 12, "", "/rates.json", "../rates.json", "pricing/./rates.json"):
+            with self.subTest(value=value):
+                ref["file"] = value
+                self.assertProblem("file must be a repository-relative pricebook path")
+
     def test_duplicate_id_across_ledgers_rejected(self):
         extra = copy.deepcopy(self.s.ledger)
         extra["observations"] = extra["observations"][:1]
@@ -241,38 +250,109 @@ class Rejections(unittest.TestCase):
 
 
 class Crosscheck(unittest.TestCase):
+    compute = "pricing/proposals/t2-compute-gpu-hour-2026-12-03.json"
+    retail = "pricing/proposals/t2-accelerator-retail-2026-12-03.json"
+
     def setUp(self):
         self.cov, self.obs, _ = pricing.load_all()
         self.tmp = tempfile.TemporaryDirectory()
-        rates = []
+        self.books = {}
         for e in self.cov["external_observations"]:
             if e["source"] == "research-pr-532":
                 t = self.cov["_targets"][e["catalog_item_id"]]
-                rates.append({"id": e["rate_id"], "catalog_item_id": e["catalog_item_id"],
-                              "catalog_item_version": t["catalog_item_version"], "meter": e["meter"],
-                              "unit_price": {"amount": e["amount"], "currency": e["currency"]}})
-        self.pb = {"schema_version": "1.0.0", "id": "pr532-like", "revision": 1, "rates": rates}
+                self.books.setdefault(e["file"], []).append({
+                    "id": e["rate_id"], "catalog_item_id": e["catalog_item_id"],
+                    "catalog_item_version": t["catalog_item_version"], "meter": e["meter"],
+                    "unit_price": {"amount": e["amount"], "currency": e["currency"]},
+                })
+        self.p4de = next(r for r in self.books[self.compute] if r["catalog_item_id"] == P4DE)
 
     def tearDown(self):
         self.tmp.cleanup()
 
-    def run_check(self):
-        p = pathlib.Path(self.tmp.name) / "pb.json"
-        p.write_text(json.dumps(self.pb))
-        return pricing.crosscheck(self.cov, self.obs, [p])
+    def run_check(self, *names):
+        paths = []
+        for name in names or self.books:
+            path = pathlib.Path(self.tmp.name) / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps({"rates": self.books[name]}), encoding="utf-8")
+            paths.append(path)
+        return pricing.crosscheck(self.cov, self.obs, paths)
 
-    def test_matching_pricebook_passes(self):
+    def test_matching_pricebooks_pass(self):
         self.assertEqual(self.run_check(), [])
 
+    def test_reference_without_a_named_file_is_reported(self):
+        ref = next(e for e in self.cov["external_observations"] if e["source"] == "research-pr-532")
+        del ref["file"]
+        problems = pricing.crosscheck(self.cov, self.obs, [])
+        self.assertTrue(any("file must be a repository-relative pricebook path" in p for p in problems), problems)
+
+    def test_reference_without_a_rate_id_is_reported(self):
+        ref = next(e for e in self.cov["external_observations"] if e["source"] == "research-pr-532")
+        del ref["rate_id"]
+        problems = pricing.crosscheck(self.cov, self.obs, [])
+        self.assertTrue(any("reference has no rate_id" in p for p in problems), problems)
+
     def test_changed_amount_is_reported(self):
-        next(r for r in self.pb["rates"] if r["catalog_item_id"] == P4DE)["unit_price"]["amount"] = "3.43"
+        self.p4de["unit_price"]["amount"] = "3.43"
         problems = self.run_check()
         self.assertTrue(any("!= coverage.json" in p for p in problems))
         self.assertTrue(any("27.44705 / 8" in p for p in problems))
 
     def test_missing_rate_is_reported(self):
-        self.pb["rates"] = [r for r in self.pb["rates"] if r["catalog_item_id"] != "nvidia-l40s"]
-        self.assertTrue(any("absent from the given pricebooks" in p for p in self.run_check()))
+        missing = next(r for r in self.books[self.retail] if r["catalog_item_id"] == "nvidia-l40s")
+        self.books[self.retail].remove(missing)
+        self.assertIn(f"{missing['id']}: absent from named pricebook {self.retail}", self.run_check())
+
+    def test_rate_in_other_book_does_not_satisfy_named_reference(self):
+        self.books[self.compute].remove(self.p4de)
+        self.books[self.retail].append(self.p4de)
+        problems = self.run_check()
+        self.assertTrue(any(self.compute in p and self.p4de["id"] in p for p in problems), problems)
+
+    def test_other_book_cannot_mask_wrong_amount_in_either_order(self):
+        self.books[self.retail].append(copy.deepcopy(self.p4de))
+        self.p4de["unit_price"]["amount"] = "3.43"
+        problems = self.run_check(self.compute, self.retail)
+        self.assertEqual(problems, self.run_check(self.retail, self.compute))
+        self.assertTrue(any(self.p4de["id"] in p and "!= coverage.json" in p for p in problems), problems)
+
+    def test_same_basename_outside_the_named_directory_does_not_match(self):
+        wrong = "archive/" + pathlib.PurePosixPath(self.compute).name
+        self.books[wrong] = self.books.pop(self.compute)
+        self.assertIn(f"{self.compute}: named pricebook not supplied", self.run_check())
+
+    def test_unreadable_named_file_is_reported(self):
+        self.assertEqual(self.run_check(), [])
+        root = pathlib.Path(self.tmp.name)
+        (root / self.compute).unlink()
+        problems = pricing.crosscheck(self.cov, self.obs, [root / self.compute, root / self.retail])
+        self.assertTrue(any(self.compute in p and "cannot read" in p for p in problems), problems)
+
+    def test_two_inputs_for_one_source_are_ambiguous_in_either_order(self):
+        other = "other-checkout/" + self.compute
+        self.books[other] = self.books[self.compute]
+        problems = self.run_check(other, self.compute, self.retail)
+        self.assertEqual(problems, self.run_check(self.retail, self.compute, other))
+        self.assertIn(f"{self.compute}: multiple inputs match the named pricebook", problems)
+
+    def test_one_file_cannot_also_supply_a_shorter_declared_path(self):
+        short = pathlib.PurePosixPath(self.compute).name
+        ref = next(e for e in self.cov["external_observations"] if e["rate_id"] == self.p4de["id"])
+        ref["file"] = short
+        self.assertIn(f"{short}: named pricebook not supplied", self.run_check())
+        self.books[short] = [self.p4de]
+        self.assertEqual(self.run_check(), [])
+
+    def test_duplicate_id_within_named_book_is_rejected_in_either_row_order(self):
+        other = copy.deepcopy(self.p4de)
+        other["unit_price"]["amount"] = "3.43"
+        self.books[self.compute].append(other)
+        problems = self.run_check()
+        self.books[self.compute].reverse()
+        self.assertEqual(problems, self.run_check())
+        self.assertIn(f"{self.p4de['id']}: duplicate rate ID in named pricebook {self.compute}", problems)
 
 
 if __name__ == "__main__":
