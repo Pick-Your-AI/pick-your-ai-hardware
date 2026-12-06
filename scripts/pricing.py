@@ -37,6 +37,7 @@ COVERAGE = ROOT / "pricing" / "coverage.json"
 ID_RE = re.compile(r"^[a-z][a-z0-9._:-]{2,119}$")
 DECIMAL_RE = re.compile(r"^(0|[1-9][0-9]*)(\.[0-9]{1,12})?$")
 CURRENCY_RE = re.compile(r"^[A-Z]{3}$")
+REPO_RELATIVE_PATH_ERROR = "file must be a repository-relative pricebook path"
 V1_METERS = {
     "input_tokens_1m", "output_tokens_1m", "cached_input_tokens_1m", "embedding_tokens_1m",
     "request", "gpu_hour", "cpu_hour", "storage_gb_month", "vector_gb_month", "agent_run",
@@ -101,6 +102,11 @@ def is_public_https(uri) -> bool:
     return p.scheme == "https" and bool(p.hostname) and p.username is None and "." in p.hostname
 
 
+def _is_repo_relative_path(name) -> bool:
+    """True for a plain repository-relative path: a string, non-empty parts, no traversal."""
+    return isinstance(name, str) and all(part not in ("", ".", "..") for part in name.split("/"))
+
+
 def parse_amount(price, where: str, probs: Problems) -> Decimal | None:
     if not isinstance(price, dict) or set(price) != {"amount", "currency"}:
         probs.add(where, "price must be {amount, currency}")
@@ -146,8 +152,8 @@ def load_coverage(path: pathlib.Path, probs: Problems) -> dict:
             probs.add(where, f"unknown source {e.get('source')!r}")
         if e.get("source") == "research-pr-532":
             name = e.get("file")
-            if not isinstance(name, str) or any(part in ("", ".", "..") for part in name.split("/")):
-                probs.add(where, "file must be a repository-relative pricebook path")
+            if not _is_repo_relative_path(name):
+                probs.add(where, REPO_RELATIVE_PATH_ERROR)
         if e.get("catalog_item_id") not in targets:
             probs.add(where, f"catalog_item_id {e.get('catalog_item_id')!r} is not a target")
         if e.get("kind") not in EXTERNAL_KINDS:
@@ -431,8 +437,8 @@ def crosscheck(cov: dict, observations: list[dict], pricebooks: list[pathlib.Pat
     names = set()
     for e in refs:
         name = e.get("file")
-        if not isinstance(name, str) or any(part in ("", ".", "..") for part in name.split("/")):
-            out.append(f"{e.get('rate_id', 'reference')}: file must be a repository-relative pricebook path")
+        if not _is_repo_relative_path(name):
+            out.append(f"{e.get('rate_id', 'reference')}: {REPO_RELATIVE_PATH_ERROR}")
             continue
         names.add(name)
     by_file = _load_pricebook_rates(names, pricebooks, out)
