@@ -144,6 +144,10 @@ def load_coverage(path: pathlib.Path, probs: Problems) -> dict:
         where = f"{path.name} external_observations[{i}]"
         if e.get("source") not in sources:
             probs.add(where, f"unknown source {e.get('source')!r}")
+        if e.get("source") == "research-pr-532":
+            name = e.get("file")
+            if not isinstance(name, str) or any(part in ("", ".", "..") for part in name.split("/")):
+                probs.add(where, "file must be a repository-relative pricebook path")
         if e.get("catalog_item_id") not in targets:
             probs.add(where, f"catalog_item_id {e.get('catalog_item_id')!r} is not a target")
         if e.get("kind") not in EXTERNAL_KINDS:
@@ -389,23 +393,54 @@ def check_v1_pricebook(pb: dict) -> list[str]:
     return out
 
 
-def crosscheck(cov: dict, observations: list[dict], pricebooks: list[pathlib.Path]) -> list[str]:
-    """Compare external v1 pricebooks with the references in coverage.json and the local derivations."""
-    out = []
-    by_id = {}
+def _load_pricebook_rates(names: set[str], pricebooks: list[pathlib.Path], problems: list[str]) -> dict:
+    """Index rates by their declared file; retain duplicate rows for the caller to report."""
+    inputs = {name: [] for name in names}
     for path in pricebooks:
-        pb = load_json(path)
-        for r in pb.get("rates", []):
-            by_id[r["id"]] = (path.name, r)
+        path = path.resolve()
+        # Match the longest complete relative path first. One input can supply only one book.
+        for parent in reversed(path.parents):
+            name = path.relative_to(parent).as_posix()
+            if name in inputs:
+                inputs[name].append(path)
+                break
+    by_file = {}
+    for name, matches in sorted(inputs.items()):
+        if not matches:
+            problems.append(f"{name}: named pricebook not supplied")
+            continue
+        if len(matches) != 1:
+            problems.append(f"{name}: multiple inputs match the named pricebook")
+            continue
+        try:
+            book = load_json(matches[0])
+        except (OSError, ValueError) as exc:
+            problems.append(f"{name}: cannot read named pricebook: {exc}")
+            continue
+        rates = {}
+        for r in book.get("rates", []):
+            rates.setdefault(r["id"], []).append(r)
+        by_file[name] = rates
+    return by_file
+
+
+def crosscheck(cov: dict, observations: list[dict], pricebooks: list[pathlib.Path]) -> list[str]:
+    """Compare Research pricebook references with their named files and local derivations."""
+    out = []
+    refs = [e for e in cov.get("external_observations", []) if e["source"] == "research-pr-532"]
+    by_file = _load_pricebook_rates({e["file"] for e in refs}, pricebooks, out)
     inst = {o["catalog_item_id"]: o for o in observations if o["kind"] == "instance_hour"}
-    for e in cov.get("external_observations", []):
-        if e["source"] != "research-pr-532":
+    for e in refs:
+        if e["file"] not in by_file:
+            continue  # The file error was already reported.
+        rows = by_file[e["file"]].get(e["rate_id"], [])
+        if not rows:
+            out.append(f"{e['rate_id']}: absent from named pricebook {e['file']}")
             continue
-        hit = by_id.get(e["rate_id"])
-        if hit is None:
-            out.append(f"{e['rate_id']}: referenced in coverage.json but absent from the given pricebooks")
+        if len(rows) != 1:
+            out.append(f"{e['rate_id']}: duplicate rate ID in named pricebook {e['file']}")
             continue
-        name, r = hit
+        r = rows[0]
         if r["catalog_item_id"] != e["catalog_item_id"]:
             out.append(f"{e['rate_id']}: catalog_item_id {r['catalog_item_id']} != {e['catalog_item_id']}")
         if r["meter"] != e["meter"]:
@@ -491,7 +526,7 @@ def main(argv=None) -> int:
         for p in problems:
             print(f"MISMATCH {p}", file=sys.stderr)
         if not problems:
-            print("OK external references match the given pricebooks and the local derivations")
+            print("OK research-pr-532 references match their named pricebooks and local derivations")
         return 1 if problems else 0
     return 2
 
