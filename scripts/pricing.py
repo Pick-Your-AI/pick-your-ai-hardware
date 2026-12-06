@@ -434,18 +434,24 @@ def crosscheck(cov: dict, observations: list[dict], pricebooks: list[pathlib.Pat
     """Compare Research pricebook references with their named files and local derivations."""
     out = []
     refs = [e for e in cov.get("external_observations", []) if e.get("source") == "research-pr-532"]
+    # load_coverage reports other sources and malformed paths; here each Research
+    # reference must still name a file and a rate ID to compare.
     names = set()
     for e in refs:
         name = e.get("file")
         if not _is_repo_relative_path(name):
             out.append(f"{e.get('rate_id', 'reference')}: {REPO_RELATIVE_PATH_ERROR}")
             continue
+        rid = e.get("rate_id")
+        if not isinstance(rid, str) or not rid:
+            out.append(f"{name}: reference has no rate_id")
+            continue
         names.add(name)
     by_file = _load_pricebook_rates(names, pricebooks, out)
     inst = {o["catalog_item_id"]: o for o in observations if o["kind"] == "instance_hour"}
     for e in refs:
-        if e.get("file") not in by_file:
-            continue  # The file error was already reported.
+        if e.get("file") not in by_file or not e.get("rate_id"):
+            continue  # The reference error was already reported.
         rows = by_file[e["file"]].get(e["rate_id"], [])
         if not rows:
             out.append(f"{e['rate_id']}: absent from named pricebook {e['file']}")
