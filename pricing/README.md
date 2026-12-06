@@ -21,7 +21,7 @@ python -m unittest discover -s tests -v
 
 Standard library only, Python 3.11+. CI runs validate, coverage and the tests.
 
-`crosscheck` checks the `research-pr-532` references, not the `hardware-pr-2` board records. Supply the Research pricebooks from the revision you want to check. Keep the repository-relative paths listed in `coverage.json`, including `pricing/proposals/`. Each named file must match exactly one input. Each referenced rate ID must occur exactly once in that file. A row in another file cannot satisfy the reference. The command checks local files, not their Git revision.
+`crosscheck` checks the `research-pr-532` references, not the `hardware-pr-2` board records. Supply the Research pricebooks from the revision you want to check. Keep the repository-relative paths listed in `coverage.json`, including `pricing/proposals/`. Each named file must match exactly one input. Each referenced rate ID must occur exactly once in that file. A row in another file cannot satisfy the reference. A reference without a file or rate ID is reported, never matched. The command checks local files, not their Git revision.
 
 ## Observation kinds
 
