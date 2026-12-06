@@ -21,6 +21,8 @@ python -m unittest discover -s tests -v
 
 Standard library only, Python 3.11+. CI runs validate, coverage and the tests.
 
+`crosscheck` checks the `research-pr-532` references, not the `hardware-pr-2` board records. Supply the Research pricebooks from the revision you want to check. Keep the repository-relative paths listed in `coverage.json`, including `pricing/proposals/`. Each named file must match exactly one input. Each referenced rate ID must occur exactly once in that file. A row in another file cannot satisfy the reference. The command checks local files, not their Git revision.
+
 ## Observation kinds
 
 Each kind means one thing, so a launch price never gets mistaken for a shelf price, and a missing price never turns into zero.
@@ -58,7 +60,7 @@ Per-GPU-hour is never stored. `export` computes it as instance-hour ÷ `gpus_per
 
 AWS source: the immutable Price List URL for offer version `20261203190139` (https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/20261203190139/us-east-1/index.csv, published 2026-12-03T19:01:39Z, effective 2026-12-01 per the version index), read 2026-12-04T00:43:28Z. The `current/` alias gave the same rates at 00:33:23Z. These are the same amounts as research #532's `gpu_hour` rates (offer version `20261201195509`), so `crosscheck` passes.
 
-Retail prices are USD, US retailers, as shown on the page. They exclude tax, shipping and rebates. Each one is a single seller at one moment: it does not show general availability, the lowest price or a price anyone actually paid. "Unavailable" means only that the named retailer showed no buyable price. Nothing was bought and no quotes were requested. Retailers that refused automated reads (Newegg, B&H, Micro Center, ServerSupply, ServerOrbit, The Server Store, DirectMacro: HTTP 403 on 2026-12-04) were skipped and not worked around.
+Retail offers use each seller's displayed currency. The EliteHubs RTX 4090 listing in India shows INR; it does not establish tax or shipping charges. See each observation for its region and terms. An offer records one seller's listed price at one time. It does not establish general availability, the lowest price or a completed sale. "Unavailable" means only that the named retailer showed no buyable price. Nothing was bought and no quotes were requested. Retailers that refused automated reads (Newegg, B&H, Micro Center, ServerSupply, ServerOrbit, The Server Store, DirectMacro: HTTP 403 on 2026-12-04) were skipped and not worked around.
 
 ### Unverified leads
 
