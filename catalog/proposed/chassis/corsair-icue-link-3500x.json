@@ -1,0 +1,91 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "corsair-icue-link-3500x",
+  "kind": "chassis",
+  "tier": "T2",
+  "name": "Corsair iCUE LINK 3500X RGB (CC-9011281-WW)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Corsair",
+    "model": "iCUE LINK 3500X RGB (CC-9011281-WW)",
+    "max_board_mm": {
+      "value": {
+        "w": 305,
+        "d": 277
+      },
+      "unit": "mm",
+      "source_uri": "https://www.corsair.com/us/en/p/pc-cases/cc-9011281-ww/icue-link-3500x-rgb-mid-tower-pc-case-white-cc-9011281-ww",
+      "locator": "Tech Specs 'E-ATX (305mm x 277mm)'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "expansion_slots": {
+      "value": 7,
+      "unit": "count",
+      "source_uri": "https://www.corsair.com/us/en/p/pc-cases/cc-9011281-ww/icue-link-3500x-rgb-mid-tower-pc-case-white-cc-9011281-ww",
+      "locator": "Tech Specs 'Case Expansion Slots 7 Horizontal'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "max_gpu_length_mm": {
+      "value": 425,
+      "unit": "mm",
+      "source_uri": "https://www.corsair.com/us/en/p/pc-cases/cc-9011281-ww/icue-link-3500x-rgb-mid-tower-pc-case-white-cc-9011281-ww",
+      "locator": "Tech Specs",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "max_cooler_height_mm": {
+      "value": 170,
+      "unit": "mm",
+      "source_uri": "https://www.corsair.com/us/en/p/pc-cases/cc-9011281-ww/icue-link-3500x-rgb-mid-tower-pc-case-white-cc-9011281-ww",
+      "locator": "Tech Specs",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "max_psu_length_mm": {
+      "value": 180,
+      "unit": "mm",
+      "source_uri": "https://www.corsair.com/us/en/p/pc-cases/cc-9011281-ww/icue-link-3500x-rgb-mid-tower-pc-case-white-cc-9011281-ww",
+      "locator": "Tech Specs",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "top_radiator_mm": {
+      "value": [
+        360,
+        280,
+        240
+      ],
+      "unit": "mm",
+      "source_uri": "https://www.corsair.com/us/en/p/pc-cases/cc-9011281-ww/icue-link-3500x-rgb-mid-tower-pc-case-white-cc-9011281-ww",
+      "locator": "Tech Specs 'Radiator Support - Top'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "front: none"
+    },
+    "price": {
+      "value": {
+        "amount": 159.99,
+        "currency": "USD",
+        "price_type": "offer",
+        "availability": "InStock"
+      },
+      "source_uri": "https://www.corsair.com/us/en/p/pc-cases/cc-9011281-ww/icue-link-3500x-rgb-mid-tower-pc-case-white-cc-9011281-ww",
+      "locator": "'Current price: $159.99'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Corsair US store"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.corsair.com/us/en/p/pc-cases/cc-9011281-ww/icue-link-3500x-rgb-mid-tower-pc-case-white-cc-9011281-ww",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 7 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

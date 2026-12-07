@@ -1,0 +1,145 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "nvidia-rtx-pro-6000-blackwell-max-q",
+  "kind": "gpu",
+  "tier": "T2",
+  "name": "NVIDIA (PNY channel SKU VCNRTXPRO6000BQ-PB) RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "NVIDIA (PNY channel SKU VCNRTXPRO6000BQ-PB)",
+    "model": "RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+    "vram_gb": {
+      "value": 96,
+      "unit": "GB",
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/products/workstations/professional-desktop-gpus/rtx-pro-6000-max-q/workstation-datasheet-blackwell-rtx-pro-6000-max-q-nvidia-us-5349650-web.pdf",
+      "locator": "p.3",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "96 GB GDDR7 with ECC"
+    },
+    "memory_bandwidth_gbs": {
+      "value": 1792,
+      "unit": "GB/s",
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/products/workstations/professional-desktop-gpus/rtx-pro-6000-max-q/workstation-datasheet-blackwell-rtx-pro-6000-max-q-nvidia-us-5349650-web.pdf",
+      "locator": "p.3",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "pcie": {
+      "value": {
+        "gen": 5,
+        "lanes": 16
+      },
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/products/workstations/professional-desktop-gpus/rtx-pro-6000-max-q/workstation-datasheet-blackwell-rtx-pro-6000-max-q-nvidia-us-5349650-web.pdf",
+      "locator": "p.3 ('System Interface PCIe 5.0 x16')",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "board_power_w": {
+      "value": 300,
+      "unit": "W",
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/products/workstations/professional-desktop-gpus/rtx-pro-6000-max-q/workstation-datasheet-blackwell-rtx-pro-6000-max-q-nvidia-us-5349650-web.pdf",
+      "locator": "p.3 ('Total board power: 300 W')",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "required_system_power_w": {
+      "value": null,
+      "unit": "W",
+      "source_uri": "https://www.pny.com/nvidia-rtx-pro-6000-blackwell-max-q",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not stated"
+    },
+    "power_options": {
+      "value": [
+        {
+          "v12x6": 1,
+          "min_cable_w": 300
+        }
+      ],
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/products/workstations/professional-desktop-gpus/rtx-pro-6000-max-q/workstation-datasheet-blackwell-rtx-pro-6000-max-q-nvidia-us-5349650-web.pdf",
+      "locator": "p.3 ('Power Connector 1x PCIe CEM5 16-pin'); https://www.pny.com/nvidia-rtx-pro-6000-blackwell-max-q",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "no in-box adapter stated; min_cable_w = board power [inferred]"
+    },
+    "length_mm": {
+      "value": 266.7,
+      "unit": "mm",
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/products/workstations/professional-desktop-gpus/rtx-pro-6000-max-q/workstation-datasheet-blackwell-rtx-pro-6000-max-q-nvidia-us-5349650-web.pdf",
+      "locator": "p.3 ('4.4\" x 10.5\" L, dual slot, full height')",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "10.5 in converted"
+    },
+    "height_mm": {
+      "value": 111.8,
+      "unit": "mm",
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/products/workstations/professional-desktop-gpus/rtx-pro-6000-max-q/workstation-datasheet-blackwell-rtx-pro-6000-max-q-nvidia-us-5349650-web.pdf",
+      "locator": "p.3",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "4.4 in converted"
+    },
+    "thickness_slots": {
+      "value": 2,
+      "unit": "slots",
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/products/workstations/professional-desktop-gpus/rtx-pro-6000-max-q/workstation-datasheet-blackwell-rtx-pro-6000-max-q-nvidia-us-5349650-web.pdf",
+      "locator": "p.3 ('dual slot')",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "clearance_slots": {
+      "value": 2,
+      "unit": "slots",
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/products/workstations/professional-desktop-gpus/rtx-pro-6000-max-q/workstation-datasheet-blackwell-rtx-pro-6000-max-q-nvidia-us-5349650-web.pdf",
+      "locator": "p.3",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "blower card; no extra clearance slot stated"
+    },
+    "thermal": {
+      "value": "active (blower)",
+      "source_uri": "https://www.pny.com/nvidia-rtx-pro-6000-blackwell-max-q",
+      "locator": "'Thermal Solution Blower Active Fan'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": {
+        "amount": 17135.99,
+        "currency": "USD",
+        "price_type": "offer",
+        "availability": null
+      },
+      "source_uri": "https://www.cdw.com/product/p/8326706",
+      "locator": "Mfg # VCNRTXPRO6000BQ-PB",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "CDW advertised price; 'Sign in for your price'"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.nvidia.com/content/dam/en-zz/Solutions/products/workstations/professional-desktop-gpus/rtx-pro-6000-max-q/workstation-datasheet-blackwell-rtx-pro-6000-max-q-nvidia-us-5349650-web.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 9 fact(s)."
+    },
+    {
+      "source_uri": "https://www.pny.com/nvidia-rtx-pro-6000-blackwell-max-q",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 2 fact(s)."
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/8326706",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

@@ -1,0 +1,412 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "supermicro-h14ssl-n",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "Supermicro H14SSL-N",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Supermicro",
+    "model": "H14SSL-N",
+    "revision": null,
+    "segment": "server",
+    "platform": {
+      "value": "AMD EPYC SP5 single-socket",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "SP5 (LGA6096)",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "System on Chip (no PCH)",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "AMD EPYC 9005",
+        "AMD EPYC 9004"
+      ],
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Online manual feature list names only 9005; spec page lists 9005/9004."
+    },
+    "cpu_tdp_max": {
+      "value": 500,
+      "unit": "W",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "ATX",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 304.8,
+        "d": 256.54
+      },
+      "unit": "mm",
+      "source_uri": "https://www.supermicro.com/en/support/manuals/product/motherboard/h14ssl-n-nt/Content/introduction/quick-reference/motherboard-features-h14ssl-n-nt.htm",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 ECC RDIMM / 3DS RDIMM",
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 12,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 12,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "12 slots at 1DPC on a 12-channel SP5 CPU."
+      },
+      "dimms_per_channel": {
+        "value": 1,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "max_capacity": {
+        "value": "3TB (12x 256GB)",
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "EPYC 9005/9004",
+            "dpc": 1,
+            "module": "RDIMM/3DS RDIMM",
+            "ranks": "any",
+            "mt_s": 6400,
+            "dimms": 12,
+            "oc": false,
+            "board_rev": null
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Spec page max 6400 MT/s at 1DPC; online manual: 'memory speed support depends on the processor'. 9004 CPUs are limited to 4800 by the CPU (AMD spec), not stated per board here."
+      },
+      "mrdimm": {
+        "value": null,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not listed on spec page; full manual not retrievable."
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "population_rules": {
+        "value": null,
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H14/MNL-2821.pdf",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Population table is in manual MNL-2821 section 2 (PDF >50 MB, not retrieved)."
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not retrieved; SP5 NPS options are CPU/BIOS features (see H13SSL record for the H13 BIOS wording)."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "x16 slot #1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Spec page lists 3x PCIe 5.0 x16 + 2x PCIe 5.0 x8 and 'Chipset: System on Chip'; per-slot CPU root/numbering not retrieved (PDF manual MNL-2821 >50 MB, could not be fetched); root=CPU inferred from SoC-only design without a listed PCIe switch."
+      },
+      {
+        "value": {
+          "id": "x16 slot #2",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Spec page lists 3x PCIe 5.0 x16 + 2x PCIe 5.0 x8 and 'Chipset: System on Chip'; per-slot CPU root/numbering not retrieved (PDF manual MNL-2821 >50 MB, could not be fetched); root=CPU inferred from SoC-only design without a listed PCIe switch."
+      },
+      {
+        "value": {
+          "id": "x16 slot #3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Spec page lists 3x PCIe 5.0 x16 + 2x PCIe 5.0 x8 and 'Chipset: System on Chip'; per-slot CPU root/numbering not retrieved (PDF manual MNL-2821 >50 MB, could not be fetched); root=CPU inferred from SoC-only design without a listed PCIe switch."
+      },
+      {
+        "value": {
+          "id": "x8 slot #1",
+          "mechanical": "x8",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Spec page lists 3x PCIe 5.0 x16 + 2x PCIe 5.0 x8 and 'Chipset: System on Chip'; per-slot CPU root/numbering not retrieved (PDF manual MNL-2821 >50 MB, could not be fetched); root=CPU inferred from SoC-only design without a listed PCIe switch."
+      },
+      {
+        "value": {
+          "id": "x8 slot #2",
+          "mechanical": "x8",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Spec page lists 3x PCIe 5.0 x16 + 2x PCIe 5.0 x8 and 'Chipset: System on Chip'; per-slot CPU root/numbering not retrieved (PDF manual MNL-2821 >50 MB, could not be fetched); root=CPU inferred from SoC-only design without a listed PCIe switch."
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2 #1",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": "PCIe 5.0 x4 or SATA"
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Root inferred (SoC board)."
+      },
+      {
+        "value": {
+          "id": "M.2 #2",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": "PCIe 5.0 x4 or SATA"
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Root inferred (SoC board)."
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "MCIO hybrid",
+          "connector": "MCIO x8",
+          "count": 1,
+          "lanes_each": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": [
+            "SATA3"
+          ],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Spec page: 1 MCIO (PCIe 5.0 x8/SATA3) hybrid; root inferred."
+      },
+      {
+        "value": {
+          "id": "MCIO",
+          "connector": "MCIO x8",
+          "count": 2,
+          "lanes_each": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": [
+            "SATA3"
+          ],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Spec page: 2 MCIO (PCIe 5.0 x8/SATA3); root inferred."
+      }
+    ],
+    "lane_sharing": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated on spec page."
+    },
+    "bifurcation": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "BIOS chapter of MNL-2821 not retrieved."
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Supermicro does not state a GPU count for this board."
+    },
+    "slot_spacing": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Layout drawing not retrieved."
+    },
+    "networking": {
+      "value": [
+        "2x 1GbE RJ45 Broadcom BCM5720",
+        "1x dedicated IPMI RJ45"
+      ],
+      "source_uri": "https://www.supermicro.com/en/support/manuals/product/motherboard/h14ssl-n-nt/Content/introduction/quick-reference/motherboard-features-h14ssl-n-nt.htm",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "ASPEED AST2600",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": [
+        "2x 8-pin 12V auxiliary (JPWR1, JPWR2)"
+      ],
+      "source_uri": "https://www.supermicro.com/en/support/manuals/product/motherboard/h14ssl-n-nt/Content/connections/power-connections/8-pin-atx-power-connector-h14ssl-n-nt.htm",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Main ATX connector not retrieved."
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+      "https://www.supermicro.com/en/support/manuals/product/motherboard/h14ssl-n-nt/Content/introduction/quick-reference/motherboard-features-h14ssl-n-nt.htm",
+      "https://www.supermicro.com/en/support/manuals/product/motherboard/h14ssl-n-nt/Content/connections/power-connections/8-pin-atx-power-connector-h14ssl-n-nt.htm"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h14ssl-n",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 30 fact(s)."
+    },
+    {
+      "source_uri": "https://www.supermicro.com/en/support/manuals/product/motherboard/h14ssl-n-nt/Content/introduction/quick-reference/motherboard-features-h14ssl-n-nt.htm",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 2 fact(s)."
+    },
+    {
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H14/MNL-2821.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 1 fact(s)."
+    },
+    {
+      "source_uri": "https://www.supermicro.com/en/support/manuals/product/motherboard/h14ssl-n-nt/Content/connections/power-connections/8-pin-atx-power-connector-h14ssl-n-nt.htm",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

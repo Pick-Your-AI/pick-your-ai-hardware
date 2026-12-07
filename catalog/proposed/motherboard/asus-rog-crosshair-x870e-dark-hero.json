@@ -1,0 +1,455 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asus-rog-crosshair-x870e-dark-hero",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "ASUS ROG CROSSHAIR X870E DARK HERO",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASUS",
+    "model": "ROG CROSSHAIR X870E DARK HERO",
+    "revision": "unspecified",
+    "segment": "consumer-desktop",
+    "manual": {
+      "value": "E27914 ROG CROSSHAIR X870E DARK HERO User's Manual, Revised Edition V2 (February 2026)",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor user manual used as primary source"
+    },
+    "socket": {
+      "value": "AM5",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+      "locator": "p.8",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "unit": "count",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+      "locator": "p.8",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "AMD X870E",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+      "locator": "p.8",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": "AMD Ryzen 9000/8000/7000 series desktop (Socket AM5)",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+      "locator": "p.8",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "ATX",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+      "locator": "p.14",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 244
+      },
+      "unit": "mm",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+      "locator": "p.14",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "12 in x 9.6 in"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 UDIMM",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 4,
+        "unit": "count",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "DIMM slots / channels as stated in the manual"
+      },
+      "max_capacity": {
+        "value": 256,
+        "unit": "GB",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 8600,
+            "oc": true,
+            "cpu": "Ryzen 9000",
+            "profile": "max manual OC"
+          },
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 9600,
+            "oc": true,
+            "cpu": "Ryzen 8000",
+            "profile": "max manual OC"
+          },
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 8000,
+            "oc": true,
+            "cpu": "Ryzen 7000",
+            "profile": "max manual OC"
+          },
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 8200,
+            "oc": true,
+            "cpu": "Ryzen 9000",
+            "profile": "XMP/EXPO/AEMP"
+          },
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 9200,
+            "oc": true,
+            "cpu": "Ryzen 8000",
+            "profile": "XMP/EXPO/AEMP"
+          },
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 8000,
+            "oc": true,
+            "cpu": "Ryzen 7000",
+            "profile": "XMP/EXPO/AEMP"
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "ASUS states only maximum overclocked (OC) data rates per CPU family, without DIMM count/rank; no 1DPC/2DPC table is published by the board vendor. Guaranteed rates come from the CPU vendor's population table. Manual footnote: profile rates 'can be impacted when four DIMM slots are used'."
+      },
+      "ecc": {
+        "value": "ECC and non-ECC unbuffered DDR5 UDIMM listed",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "vendor lists ECC UDIMM support; end-to-end ECC also needs a CPU/BIOS that enables it (not verified here). On-die ECC of non-ECC DDR5 is not system ECC."
+      },
+      "population_rules": {
+        "value": null,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "no population order found in the manual pages read"
+      }
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIEX16(G5)_1",
+          "mechanical": 16,
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCIEX16(G5)_2"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "BIOS set to x8/x8",
+              "lanes": 8
+            },
+            {
+              "when": "Ryzen 8700/8600/8400",
+              "lanes": 8,
+              "gen": 4
+            },
+            {
+              "when": "Ryzen 8500/8300",
+              "lanes": 4,
+              "gen": 4
+            }
+          ],
+          "atx_position": 3,
+          "layout_offset_from_bottom_edge_mm": 101.9
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf p.18); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_2",
+          "mechanical": 16,
+          "electrical_lanes": 4,
+          "gen": 3,
+          "root": "see notes",
+          "root_port": null,
+          "shares_with": [
+            "PCIEX16(G5)_1"
+          ],
+          "notes": "manual does not state the lane source of the PCIe 3.0 x4 mode; Gen5 x8 mode is CPU lanes split from slot 1",
+          "conditional": [
+            {
+              "when": "PCIEX16(G5)_1 at Gen5 x16 (default)",
+              "lanes": 4,
+              "gen": 3
+            },
+            {
+              "when": "BIOS set so PCIEX16(G5)_1 runs x8",
+              "lanes": 8,
+              "gen": 5,
+              "root": "CPU"
+            },
+            {
+              "when": "Ryzen 8000 series",
+              "lanes": 4,
+              "gen": 3
+            }
+          ],
+          "atx_position": 7,
+          "layout_offset_from_bottom_edge_mm": 20.8
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf p.18); inferred"
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2_1",
+          "gen": 5,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2242/2260/2280/22110",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_2",
+          "gen": 5,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2242/2260/2280",
+          "shares_with": [
+            "USB4 controller"
+          ],
+          "notes": "shares with USB4: both x2 by default; BIOS can set M.2_2 x4 which disables USB4 40Gbps ports; not supported on Ryzen 8500/8300"
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_3",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2242/2260/2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_4",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2242/2260/2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_5",
+          "gen": 4,
+          "electrical_lanes": 2,
+          "root": "chipset",
+          "size": "2230",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": [
+        "PCIEX16(G5)_1 Gen5 x16 -> PCIEX16(G5)_2 PCIe 3.0 x4 (BIOS-selectable)",
+        "PCIEX16(G5)_1 Gen5 x8 -> PCIEX16(G5)_2 Gen5 x8 (BIOS-selectable)",
+        "M.2_2 shares bandwidth with USB4 40Gbps ports"
+      ],
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+      "locator": "p.23",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": "PCIEX16(G5)_1: x4+x4+x4+x4 (situation 1) or x8 (situation 2); PCIEX16(G5)_2: Gen3 x4 or x8",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+      "locator": "p.23",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "positions": {
+          "PCIEX16(G5)_1": 3,
+          "PCIEX16(G5)_2": 7
+        },
+        "gpu_slot_gap_positions": {
+          "PCIEX16(G5)_1->PCIEX16(G5)_2": 4
+        },
+        "gap_mm": {
+          "PCIEX16(G5)_1->PCIEX16(G5)_2": 81.3
+        }
+      },
+      "unit": "mm",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+      "locator": "p.18",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "slot positions counted on the manual's to-scale layout drawing; ATX pitch 0.8 in = 20.32 mm; a card of N slots fits above the next slot if gap >= N"
+    },
+    "max_gpus_double_width": {
+      "value": 2,
+      "unit": "count",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+      "locator": "p.18",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "x16-mechanical slots with >=2-position spacing: PCIEX16(G5)_1@pos3(CPU x16 max), PCIEX16(G5)_2@pos7(see notes x4 max); 1 of them CPU-attached; a dual-slot card in position 7 needs an 8-slot case; electrical width per slot_conditional table"
+    },
+    "networking": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not transcribed"
+    },
+    "bmc": {
+      "value": null,
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+      "locator": "p.8",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "no BMC listed in the specifications summary"
+    },
+    "power_connectors": {
+      "value": {
+        "atx_24pin": 1,
+        "eps_8pin": 2,
+        "eps_4pin": 0,
+        "pcie_aux": 1
+      },
+      "unit": "count",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+      "locator": "p.11",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "2 x 8-pin +12V CPU; 1 x 8-pin PCIe power"
+    },
+    "price": {
+      "value": 719.99,
+      "unit": "USD",
+      "source_uri": "https://rog.asus.com/us/motherboards/rog-crosshair/rog-crosshair-x870e-dark-hero/spec/",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "ASUS US store price on 2026-12-03; not an MSRP"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_DARK_HERO/E27914_ROG_CROSSHAIR_X870E_DARK_HERO_EM_V2_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 28 fact(s)."
+    },
+    {
+      "source_uri": "https://rog.asus.com/us/motherboards/rog-crosshair/rog-crosshair-x870e-dark-hero/spec/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

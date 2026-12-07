@@ -1,0 +1,373 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "b01-am5-1x5090",
+  "kind": "build",
+  "tier": "T2",
+  "name": "AM5 desktop, one RTX 5090 Founders Edition",
+  "version": "2026-12-03",
+  "spec": {
+    "title": "AM5 desktop, one RTX 5090 Founders Edition",
+    "covers": "single GPU consumer (AM5 + RTX 5090)",
+    "build_kind": "diy",
+    "settings": {
+      "class": "desktop",
+      "input_voltage_v": 115
+    },
+    "parts": {
+      "board": "asus-rog-crosshair-x870e-hero",
+      "cpu": {
+        "ref": "amd-ryzen-9-9950x",
+        "count": 1,
+        "support_match": "Ryzen 9000"
+      },
+      "memory": {
+        "module": "kingston-kvr56u46bd8-48",
+        "modules": 2,
+        "rate_rows": [
+          {
+            "ref": "amd-ryzen-9-9950x",
+            "path": "memory_speed_by_population",
+            "row": 1
+          }
+        ]
+      },
+      "gpus": [
+        {
+          "ref": "nvidia-rtx-5090-fe",
+          "slot": "PCIEX16_1"
+        }
+      ],
+      "m2": [
+        {
+          "slot": "M.2_1",
+          "ref": "samsung-990-pro-2tb"
+        }
+      ],
+      "psu": {
+        "ref": "corsair-hx1000i-2025",
+        "count": 1
+      },
+      "case": "corsair-icue-link-3500x",
+      "cooler": "corsair-nautilus-360-rs"
+    },
+    "requirements": [],
+    "notes": "SSD in M.2_1 (CPU lanes not shared with the x16 slot); M.2_2/M.2_3 left empty so PCIEX16_1 stays x16.",
+    "condition_bindings": {
+      "PCIEX16_2 in use": {
+        "slot": "PCIEX16_2"
+      },
+      "M.2_2 or M.2_3 enabled": {
+        "any": [
+          {
+            "m2": "M.2_2"
+          },
+          {
+            "m2": "M.2_3"
+          }
+        ]
+      },
+      "Ryzen 8700/8600/8400": {
+        "cpu_model_re": "Ryzen \\d 8(700|600|400)"
+      },
+      "Ryzen 8500/8300": {
+        "cpu_model_re": "Ryzen \\d 8(500|300)"
+      },
+      "M.2_2 enabled (M.2_3 empty)": {
+        "all": [
+          {
+            "m2": "M.2_2"
+          },
+          {
+            "not": {
+              "m2": "M.2_3"
+            }
+          }
+        ]
+      },
+      "M.2_3 enabled (M.2_2 empty)": {
+        "all": [
+          {
+            "m2": "M.2_3"
+          },
+          {
+            "not": {
+              "m2": "M.2_2"
+            }
+          }
+        ]
+      },
+      "M.2_2 and M.2_3 enabled": {
+        "all": [
+          {
+            "m2": "M.2_2"
+          },
+          {
+            "m2": "M.2_3"
+          }
+        ]
+      },
+      "Ryzen 8000 series": {
+        "cpu_model_re": "Ryzen \\d 8\\d{3}"
+      }
+    },
+    "derived": {
+      "memory": {
+        "module": "kingston-kvr56u46bd8-48",
+        "modules": 2,
+        "capacity_gb": 96,
+        "ranks_per_module": 2,
+        "type": "UDIMM",
+        "channels_wired": 2,
+        "channels_cpu": 2,
+        "channels_populated": 2,
+        "dimms_per_channel": 1,
+        "rate_mts": 5600,
+        "rate_limits": [
+          {
+            "by": "module rating",
+            "mt_s": 5600,
+            "ref": "kingston-kvr56u46bd8-48"
+          },
+          {
+            "by": "CPU vendor table",
+            "mt_s": 5600,
+            "ref": "amd-ryzen-9-9950x memory_speed_by_population[1]"
+          }
+        ],
+        "peak_bandwidth_gbs": 89.6,
+        "derivation": "2 x 48 GB 2R UDIMM over 2 of 2 wired channels (1DPC); rate = min(module rating 5600, CPU vendor table 5600) = 5600 MT/s; peak = 2 x 5600 MT/s x 8 B = 89.6 GB/s"
+      },
+      "pcie": {
+        "gpus": [
+          {
+            "gpu": "nvidia-rtx-5090-fe",
+            "slot": "PCIEX16_1",
+            "root": "CPU",
+            "mechanical": 16,
+            "gen": 5,
+            "lanes": 16,
+            "cpu_direct": true,
+            "counts_as_cpu_x16": true,
+            "one_way_gbs": 63.02,
+            "conditions_applied": []
+          }
+        ],
+        "m2": [
+          {
+            "slot": "M.2_1",
+            "device": "samsung-990-pro-2tb",
+            "root": "CPU",
+            "lanes": 4,
+            "gen": 5
+          }
+        ],
+        "cpu_direct_gpu_lanes": 16,
+        "chipset_gpu_lanes": 0,
+        "cpu_lanes_used": 20,
+        "cpu_lanes_usable": 24,
+        "derivation": "GPU1 PCIEX16_1: CPU Gen5 x16 = 63.02 GB/s one way"
+      },
+      "accelerator_memory": {
+        "dedicated_vram_gb": 32,
+        "per_gpu_vram_gb": [
+          32
+        ],
+        "unified_pool_gb": 0,
+        "host_ram_gb": 96,
+        "total_memory_gb": 128,
+        "derivation": "32 GB VRAM (separate pools, not one pool); host 96 GB"
+      },
+      "mechanical": {
+        "gpus": [
+          {
+            "gpu": "nvidia-rtx-5090-fe",
+            "slot": "PCIEX16_1",
+            "position": 2,
+            "clearance_slots": 3,
+            "span": [
+              2,
+              4
+            ],
+            "conflicts": []
+          }
+        ],
+        "case_fit": {
+          "board": true,
+          "psu_length": true,
+          "gpu_length": true,
+          "cooler": true
+        }
+      },
+      "power": {
+        "gpu_w": 575,
+        "cpu_w": 170,
+        "platform_allowance_w": 75,
+        "demand_w": 820,
+        "psu": "corsair-hx1000i-2025",
+        "psu_input_v": 115,
+        "psu_continuous_w": 1000,
+        "headroom_w": 180,
+        "headroom_pct": 18,
+        "gpu_vendor_min_system_psu_w": 1000,
+        "connectors": [
+          "GPU1: 1x 12V-2x6 (native, 600 W)",
+          "board: 1x 24-pin, 2x EPS 8-pin, 1x PCIe plug"
+        ],
+        "derivation": "575 W GPU + 1 x 170 W CPU TDP + 75 W platform (estimate) = 820 W vs 1000 W continuous at 115 V"
+      }
+    },
+    "validity": {
+      "status": "valid",
+      "reasons": [],
+      "unknowns": [
+        {
+          "name": "board-validated memory rate for Kingston ValueRAM KVR56U46BD8-48 on ASUS ROG CROSSHAIR X870E HERO (board publishes no non-OC rate table; QVL not checked; CPU vendor rate used)",
+          "blocks": false
+        }
+      ],
+      "warnings": [],
+      "requirements": []
+    },
+    "price": {
+      "status": "complete_reference",
+      "currency": "USD",
+      "total": 6894.92,
+      "known_subtotal": 6894.92,
+      "missing": [],
+      "lines": [
+        {
+          "item": "board",
+          "ref": "asus-rog-crosshair-x870e-hero",
+          "qty": 1,
+          "unit_usd": 599.99,
+          "price_type": "offer",
+          "source_uri": "https://rog.asus.com/us/motherboards/rog-crosshair/rog-crosshair-x870e-hero/spec/",
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "CPU",
+          "ref": "amd-ryzen-9-9950x",
+          "qty": 1,
+          "unit_usd": 697.99,
+          "price_type": "offer",
+          "source_uri": "https://www.cdw.com/product/p/8067000",
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "memory",
+          "ref": "kingston-kvr56u46bd8-48",
+          "qty": 2,
+          "unit_usd": 1098.99,
+          "price_type": "offer",
+          "source_uri": "https://www.cdw.com/product/p/8012543",
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "GPU",
+          "ref": "nvidia-rtx-5090-fe",
+          "qty": 1,
+          "unit_usd": 1999.0,
+          "price_type": "launch_msrp",
+          "source_uri": "https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics",
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "PSU",
+          "ref": "corsair-hx1000i-2025",
+          "qty": 1,
+          "unit_usd": 289.99,
+          "price_type": "offer",
+          "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020259-na/hx1000i-fully-modular-ultra-low-noise-platinum-atx-1000-watt-pc-power-supply-cp-9020259-na",
+          "checked_at": "2026-12-03",
+          "availability": "InStock"
+        },
+        {
+          "item": "case",
+          "ref": "corsair-icue-link-3500x",
+          "qty": 1,
+          "unit_usd": 159.99,
+          "price_type": "offer",
+          "source_uri": "https://www.corsair.com/us/en/p/pc-cases/cc-9011281-ww/icue-link-3500x-rgb-mid-tower-pc-case-white-cc-9011281-ww",
+          "checked_at": "2026-12-03",
+          "availability": "InStock"
+        },
+        {
+          "item": "CPU cooler",
+          "ref": "corsair-nautilus-360-rs",
+          "qty": 1,
+          "unit_usd": 109.99,
+          "price_type": "offer",
+          "source_uri": "https://www.corsair.com/us/en/p/cpu-coolers/cw-9061060-ww/nautilus-360-rs-aio-liquid-cpu-cooler-cw-9061060-ww",
+          "checked_at": "2026-12-03",
+          "availability": "InStock"
+        },
+        {
+          "item": "storage",
+          "ref": "samsung-990-pro-2tb",
+          "qty": 1,
+          "unit_usd": 839.99,
+          "price_type": "offer",
+          "source_uri": "https://www.cdw.com/product/p/7194161",
+          "checked_at": "2026-12-03",
+          "availability": null
+        }
+      ]
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://rog.asus.com/us/motherboards/rog-crosshair/rog-crosshair-x870e-hero/spec/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a board line"
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/8067000",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a CPU line"
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/8012543",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a memory line"
+    },
+    {
+      "source_uri": "https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a GPU line"
+    },
+    {
+      "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020259-na/hx1000i-fully-modular-ultra-low-noise-platinum-atx-1000-watt-pc-power-supply-cp-9020259-na",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a PSU line"
+    },
+    {
+      "source_uri": "https://www.corsair.com/us/en/p/pc-cases/cc-9011281-ww/icue-link-3500x-rgb-mid-tower-pc-case-white-cc-9011281-ww",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a case line"
+    },
+    {
+      "source_uri": "https://www.corsair.com/us/en/p/cpu-coolers/cw-9061060-ww/nautilus-360-rs-aio-liquid-cpu-cooler-cw-9061060-ww",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a CPU cooler line"
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/7194161",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a storage line"
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

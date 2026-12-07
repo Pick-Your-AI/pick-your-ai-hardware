@@ -1,0 +1,91 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "minisforum-ms-s1-max-128gb-2tb",
+  "kind": "system",
+  "tier": "T2",
+  "name": "Minisforum MS-S1 MAX (Ryzen AI Max+ 395)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Minisforum",
+    "model": "MS-S1 MAX (Ryzen AI Max+ 395)",
+    "revision": null,
+    "class": "small-ai-pc",
+    "configuration": {
+      "cpu": {
+        "value": "AMD Ryzen AI Max+ 395",
+        "source_uri": "https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "internal PSU wattage not stated in fetched text"
+      },
+      "cpu_ref": "amd-ryzen-ai-max-395",
+      "gpu_count": {
+        "value": 0,
+        "unit": "count",
+        "source_uri": "https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "internal PSU wattage not stated in fetched text"
+      },
+      "gpu_model": {
+        "value": "integrated Radeon 8060S",
+        "source_uri": "https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "internal PSU wattage not stated in fetched text"
+      },
+      "memory": {
+        "value": "128GB LPDDR5x-8000 (soldered, unified)",
+        "source_uri": "https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "internal PSU wattage not stated in fetched text"
+      },
+      "storage": {
+        "value": "2TB SSD (2x M.2 2280: one PCIe 4.0 x4, one PCIe 4.0 x1)",
+        "source_uri": "https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "internal PSU wattage not stated in fetched text"
+      },
+      "psu": {
+        "value": null,
+        "source_uri": "https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "internal PSU wattage not stated in fetched text"
+      }
+    },
+    "price": {
+      "value": {
+        "amount": 3959.0,
+        "currency": "USD",
+        "date": "2026-12-03",
+        "promo": true,
+        "promo_detail": "strikethrough compare-at $4,949.00; page also shows 'Sale has ended' banner",
+        "compare_at": 4949.0
+      },
+      "unit": "USD",
+      "source_uri": "https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "included": {
+      "value": "US plug; PCIe x16 slot (runs PCIe 4.0 x4) per FAQ",
+      "source_uri": "https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "notes": "SKU MS-S1-MAX12US; prices from Shopify variant data; FAQ: full-length x16 slot is electrically PCIe 4.0 x4"
+  },
+  "provenance": [
+    {
+      "source_uri": "https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 8 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

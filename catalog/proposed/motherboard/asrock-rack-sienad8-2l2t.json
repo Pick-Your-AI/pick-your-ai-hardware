@@ -1,0 +1,428 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asrock-rack-sienad8-2l2t",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "ASRock Rack SIENAD8-2L2T",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASRock Rack",
+    "model": "SIENAD8-2L2T",
+    "revision": null,
+    "segment": "server",
+    "platform": {
+      "value": "AMD EPYC SP6 single-socket",
+      "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "SP6 (LGA4844)",
+      "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "System on Chip",
+      "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "AMD EPYC 8004",
+        "AMD EPYC 8005"
+      ],
+      "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_tdp_max": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated in spec table."
+    },
+    "form_factor": {
+      "value": "ATX",
+      "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 244
+      },
+      "unit": "mm",
+      "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "12 x 9.6 in."
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 RDIMM",
+        "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 8,
+        "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 6,
+        "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+        "locator": "PDF p.27, 2.4 memory table",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "6 channels (A,B,D,E,F,H); D and H have two slots (2DPC)."
+      },
+      "dimms_per_channel": {
+        "value": "1 (A,B,E,F) / 2 (D,H)",
+        "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+        "locator": "PDF p.27",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "max_capacity": {
+        "value": "96GB (2Rx4) per DIMM",
+        "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "EPYC 8004/8005",
+            "dpc": null,
+            "module": "RDIMM",
+            "ranks": "up to 2Rx4",
+            "mt_s": 4800,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Single max 4800 MHz stated, no separate 2DPC speed; to be validated."
+      },
+      "mrdimm": {
+        "value": null,
+        "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not listed."
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "population_rules": {
+        "value": {
+          "dimms_to_channels": {
+            "1": 1,
+            "2": 2,
+            "4": 4,
+            "6": 6,
+            "8": 6
+          },
+          "rule": "identical DIMM pairs for dual channel"
+        },
+        "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+        "locator": "PDF p.27",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Exact slot letters per count are in the table drawing; channel count per DIMM count transcribed."
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not described."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIE7",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 1,
+          "conditional": [],
+          "notes": "PCIe 5.0/CXL 1.1 x16 or 16 SATA (BIOS mode)"
+        },
+        "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position inferred from ASRock slot numbering (SLOT7 closest to CPU, numbers skip absent positions); not measured."
+      },
+      {
+        "value": {
+          "id": "PCIE6",
+          "mechanical": "x8",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 2,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position inferred from ASRock slot numbering (SLOT7 closest to CPU, numbers skip absent positions); not measured."
+      },
+      {
+        "value": {
+          "id": "PCIE5",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 3,
+          "conditional": [],
+          "notes": "CXL 1.1"
+        },
+        "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position inferred from ASRock slot numbering (SLOT7 closest to CPU, numbers skip absent positions); not measured."
+      },
+      {
+        "value": {
+          "id": "PCIE3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 5,
+          "conditional": [],
+          "notes": "or 16 SATA (BIOS mode)"
+        },
+        "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position inferred from ASRock slot numbering (SLOT7 closest to CPU, numbers skip absent positions); not measured."
+      },
+      {
+        "value": {
+          "id": "PCIE1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 7,
+          "conditional": [],
+          "notes": "CXL 1.1"
+        },
+        "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position inferred from ASRock slot numbering (SLOT7 closest to CPU, numbers skip absent positions); not measured."
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M2_1",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "22110/2280",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_2",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "22110/2280",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "MCIO1/MCIO2",
+          "connector": "MCIO x8",
+          "count": 2,
+          "lanes_each": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": "BIOS default x4x4"
+        },
+        "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+        "locator": "PDF p.9, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": "No slot sharing footnotes; PCIE7 and PCIE3 can each run as 16x SATA instead of PCIe (BIOS 'PCIE Mode Selection').",
+      "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications); https://download.asrock.com/Manual/SIENAD8-2L2T.pdf (PDF p.59",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": {
+        "defaults": {
+          "PCIE1/3/5/7": "x16",
+          "PCIE6": "x8",
+          "MCIO1/2": "x4x4"
+        }
+      },
+      "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+      "locator": "PDF p.59, 3.3.2 PCIE Link Width",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated. x16 slots at positions 1,3,5,7 [inferred] would allow 4 double-width cards physically."
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "gpu_slot_gap_positions": {
+          "PCIE7->PCIE5": 2,
+          "PCIE5->PCIE3": 2,
+          "PCIE3->PCIE1": 2
+        }
+      },
+      "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "Position inferred from ASRock slot numbering (SLOT7 closest to CPU, numbers skip absent positions); not measured."
+    },
+    "networking": {
+      "value": [
+        "2x 10GbE RJ45 Intel X710-AT2",
+        "2x 1GbE RJ45 Intel i210",
+        "1x dedicated IPMI LAN (RTL8211F)"
+      ],
+      "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "ASPEED AST2600",
+      "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+      "locator": "PDF p.9, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": [
+        "1x 4-pin ATX PSU signal (with 24-pin adapter)",
+        "3x 8-pin ATX 12V"
+      ],
+      "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+      "locator": "PDF p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+      "https://www.asrockrack.com/general/productdetail.asp?Model=SIENAD8-2L2T"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://download.asrock.com/Manual/SIENAD8-2L2T.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 33 fact(s)."
+    },
+    {
+      "source_uri": "https://www.asrockrack.com/general/productdetail.asp?Model=SIENAD8-2L2T",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Listed as a record source on 2026-12-03; no single fact cites it."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

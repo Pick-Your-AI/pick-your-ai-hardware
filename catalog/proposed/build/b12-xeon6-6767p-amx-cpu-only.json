@@ -1,0 +1,274 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "b12-xeon6-6767p-amx-cpu-only",
+  "kind": "build",
+  "tier": "T2",
+  "name": "Xeon 6 6767P (AMX) on X14SBI-TF, 8 x 64 GB DDR5-6400, CPU only",
+  "version": "2026-12-03",
+  "spec": {
+    "title": "Xeon 6 6767P (AMX) on X14SBI-TF, 8 x 64 GB DDR5-6400, CPU only",
+    "covers": "Xeon 6 / AMX CPU-only build",
+    "build_kind": "diy",
+    "settings": {
+      "class": "server",
+      "input_voltage_v": 115
+    },
+    "parts": {
+      "board": "supermicro-x14sbi-tf",
+      "cpu": {
+        "ref": "intel-xeon-6-6767p",
+        "count": 1,
+        "support_match": "Xeon 6700/6500 with P-cores"
+      },
+      "memory": {
+        "module": "kingston-ksm64r52bd4-64md",
+        "modules": 8,
+        "rate_rows": [
+          {
+            "ref": "intel-xeon-6-6767p",
+            "path": "memory_speed_by_population",
+            "row": 0
+          },
+          {
+            "ref": "supermicro-x14sbi-tf",
+            "path": "memory.speed_by_population",
+            "row": 0
+          }
+        ]
+      },
+      "gpus": [],
+      "m2": [
+        {
+          "slot": "M.2 #1",
+          "ref": "samsung-990-pro-2tb"
+        }
+      ],
+      "psu": {
+        "ref": "corsair-hx1000i-2025",
+        "count": 1
+      },
+      "case": null,
+      "cooler": null
+    },
+    "requirements": [
+      "board BIOS 1.2 or later for Xeon 6700/6500 P-core CPUs (Supermicro spec page)"
+    ],
+    "notes": "AMX and AVX-512 per Intel ARK (cpus.json). x16 slot #3 is disabled with this CPU (lane_sharing note); unused here.",
+    "condition_bindings": {
+      "CPU not in 6781P/6761P/6741P/6731P/6521P/6511P": {
+        "not": {
+          "cpu_model_re": "67[864]1P|6731P|65[12]1P"
+        }
+      }
+    },
+    "derived": {
+      "memory": {
+        "module": "kingston-ksm64r52bd4-64md",
+        "modules": 8,
+        "capacity_gb": 512,
+        "ranks_per_module": 2,
+        "type": "RDIMM",
+        "channels_wired": 8,
+        "channels_cpu": 8,
+        "channels_populated": 8,
+        "dimms_per_channel": 1,
+        "rate_mts": 6400,
+        "rate_limits": [
+          {
+            "by": "module rating",
+            "mt_s": 6400,
+            "ref": "kingston-ksm64r52bd4-64md"
+          },
+          {
+            "by": "CPU vendor table",
+            "mt_s": 6400,
+            "ref": "intel-xeon-6-6767p memory_speed_by_population[0]"
+          },
+          {
+            "by": "board table",
+            "mt_s": 6400,
+            "ref": "supermicro-x14sbi-tf memory.speed_by_population[0]"
+          }
+        ],
+        "peak_bandwidth_gbs": 409.6,
+        "derivation": "8 x 64 GB 2R RDIMM over 8 of 8 wired channels (1DPC); rate = min(module rating 6400, CPU vendor table 6400, board table 6400) = 6400 MT/s; peak = 8 x 6400 MT/s x 8 B = 409.6 GB/s"
+      },
+      "pcie": {
+        "gpus": [],
+        "m2": [
+          {
+            "slot": "M.2 #1",
+            "device": "samsung-990-pro-2tb",
+            "root": "CPU",
+            "lanes": 2,
+            "gen": 5
+          }
+        ],
+        "cpu_direct_gpu_lanes": 0,
+        "chipset_gpu_lanes": 0,
+        "cpu_lanes_used": 2,
+        "cpu_lanes_usable": 88,
+        "derivation": "no GPUs"
+      },
+      "accelerator_memory": {
+        "dedicated_vram_gb": 0,
+        "per_gpu_vram_gb": [],
+        "unified_pool_gb": 0,
+        "host_ram_gb": 512,
+        "total_memory_gb": 512,
+        "derivation": "0 GB VRAM (separate pools, not one pool); host 512 GB"
+      },
+      "mechanical": {
+        "gpus": [],
+        "case_fit": {}
+      },
+      "power": {
+        "gpu_w": 0,
+        "cpu_w": 350,
+        "platform_allowance_w": 150,
+        "demand_w": 500,
+        "psu": "corsair-hx1000i-2025",
+        "psu_input_v": 115,
+        "psu_continuous_w": 1000,
+        "headroom_w": 500,
+        "headroom_pct": 50,
+        "gpu_vendor_min_system_psu_w": null,
+        "connectors": [],
+        "derivation": "0 W GPU + 1 x 350 W CPU TDP + 150 W platform (estimate) = 500 W vs 1000 W continuous at 115 V"
+      }
+    },
+    "validity": {
+      "status": "conditional",
+      "reasons": [],
+      "unknowns": [
+        {
+          "name": "case not selected: GPU length/clearance, PSU length, board size and expansion-slot count unverified",
+          "blocks": true
+        },
+        {
+          "name": "CPU cooler for FCLGA4710 not selected",
+          "blocks": true
+        },
+        {
+          "name": "Supermicro X14SBI-TF power connectors not in catalog",
+          "blocks": true
+        }
+      ],
+      "warnings": [],
+      "requirements": [
+        "board BIOS 1.2 or later for Xeon 6700/6500 P-core CPUs (Supermicro spec page)"
+      ]
+    },
+    "price": {
+      "status": "partial",
+      "currency": "USD",
+      "total": null,
+      "known_subtotal": 33771.89,
+      "missing": [
+        "board: Supermicro X14SBI-TF (No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task).)",
+        "case: not selected (part not selected)",
+        "CPU cooler: not selected (part not selected)"
+      ],
+      "lines": [
+        {
+          "item": "board",
+          "ref": "supermicro-x14sbi-tf",
+          "qty": 1,
+          "unit_usd": null,
+          "price_type": null,
+          "source_uri": null,
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "CPU",
+          "ref": "intel-xeon-6-6767p",
+          "qty": 1,
+          "unit_usd": 8105.99,
+          "price_type": "offer",
+          "source_uri": "https://www.cdw.com/product/p/8310059",
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "memory",
+          "ref": "kingston-ksm64r52bd4-64md",
+          "qty": 8,
+          "unit_usd": 3066.99,
+          "price_type": "offer",
+          "source_uri": "https://www.cdw.com/product/p/8229342",
+          "checked_at": "2026-12-03",
+          "availability": null
+        },
+        {
+          "item": "PSU",
+          "ref": "corsair-hx1000i-2025",
+          "qty": 1,
+          "unit_usd": 289.99,
+          "price_type": "offer",
+          "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020259-na/hx1000i-fully-modular-ultra-low-noise-platinum-atx-1000-watt-pc-power-supply-cp-9020259-na",
+          "checked_at": "2026-12-03",
+          "availability": "InStock"
+        },
+        {
+          "item": "case",
+          "ref": null,
+          "qty": 1,
+          "unit_usd": null,
+          "price_type": null,
+          "source_uri": null,
+          "checked_at": null,
+          "availability": null
+        },
+        {
+          "item": "CPU cooler",
+          "ref": null,
+          "qty": 1,
+          "unit_usd": null,
+          "price_type": null,
+          "source_uri": null,
+          "checked_at": null,
+          "availability": null
+        },
+        {
+          "item": "storage",
+          "ref": "samsung-990-pro-2tb",
+          "qty": 1,
+          "unit_usd": 839.99,
+          "price_type": "offer",
+          "source_uri": "https://www.cdw.com/product/p/7194161",
+          "checked_at": "2026-12-03",
+          "availability": null
+        }
+      ]
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.cdw.com/product/p/8310059",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a CPU line"
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/8229342",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a memory line"
+    },
+    {
+      "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020259-na/hx1000i-fully-modular-ultra-low-noise-platinum-atx-1000-watt-pc-power-supply-cp-9020259-na",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a PSU line"
+    },
+    {
+      "source_uri": "https://www.cdw.com/product/p/7194161",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "price observation for a storage line"
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "lenovo-sr675-v3-ai-express",
+  "kind": "system",
+  "tier": "T2",
+  "name": "Lenovo ThinkSystem SR675 V3 AI Express",
+  "version": "2026-12-03",
+  "spec": {
+    "link_only": true,
+    "linked_record": {
+      "file": "https://github.com/Pick-Your-AI/pick-your-ai-website/blob/contrib/docs/voice-builder-concept/demo/voice-builder/offers/onprem.json",
+      "id": "lenovo-sr675-v3-ai-express",
+      "relation": "authoritative record lives in onprem.json (checked 2026-12-02); not duplicated here",
+      "pull_request": "https://github.com/Pick-Your-AI/pick-your-ai-website/pull/365"
+    },
+    "summary": "Lenovo ThinkSystem SR675 V3 AI Express, starting at $14,811.65",
+    "cpu_ref": null
+  },
+  "provenance": [
+    {
+      "source_uri": "https://github.com/Pick-Your-AI/pick-your-ai-website/blob/contrib/docs/voice-builder-concept/demo/voice-builder/offers/onprem.json",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Link-only record (2026-12-03): the sourced facts and price live in the linked onprem.json record (website PR #365, not merged yet); this file only points to it."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

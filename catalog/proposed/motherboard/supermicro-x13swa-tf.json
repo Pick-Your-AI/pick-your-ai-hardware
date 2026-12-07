@@ -1,0 +1,515 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "supermicro-x13swa-tf",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "Supermicro X13SWA-TF",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Supermicro",
+    "model": "X13SWA-TF",
+    "revision": null,
+    "segment": "workstation",
+    "platform": {
+      "value": "Intel Xeon W-3500/3400/2500/2400 LGA4677 / W790",
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "LGA4677 (Socket E1)",
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "Intel W790",
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "Xeon W-3500",
+        "Xeon W-3400",
+        "Xeon W-2500",
+        "Xeon W-2400"
+      ],
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_tdp_max": {
+      "value": 385,
+      "unit": "W",
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "E-ATX",
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+      "locator": "PDF p.16",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 330
+      },
+      "unit": "mm",
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+      "locator": "PDF p.16",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "13 x 12 in (L x W)."
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 ECC RDIMM / 3DS RDIMM",
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 16,
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 8,
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "16 slots at 2DPC with 112-lane W-3x00 (8 channels); 64-lane W-2x00: 8 slots (A,B,E,F) = 4 channels."
+      },
+      "dimms_per_channel": {
+        "value": 2,
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "max_capacity": {
+        "value": {
+          "W-3500/3400": "1TB RDIMM / 4TB 3DS",
+          "W-2500/2400": "512GB RDIMM / 2TB 3DS"
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "Xeon W-3500/3400/2500/2400",
+            "dpc": 1,
+            "module": "RDIMM/3DS",
+            "ranks": "any",
+            "mt_s": 4800,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "Xeon W-3500/3400/2500/2400",
+            "dpc": 2,
+            "module": "RDIMM/3DS",
+            "ranks": "any",
+            "mt_s": 4400,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "Xeon W3-2500/2400 (entry)",
+            "dpc": null,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 4400,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Entry W3 CPUs only 4400 at 1DPC and 2DPC."
+      },
+      "mrdimm": {
+        "value": null,
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not listed."
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "population_rules": {
+        "value": "W-2500/2400: only DIMMA1/2, B1/2, E1/2, F1/2 usable; full population tables for 1/2/4/6/8/12/16 DIMMs in manual",
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.35, DDR5 Memory Population Tables); https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf (PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Exact per-count slot sets not transcribed (table extraction ambiguous)."
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not described."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "CPU SLOT7",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 1,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position from Supermicro numbering (SLOT7 next to CPU/DIMMs per layout text; no SLOT2) [inferred]."
+      },
+      {
+        "value": {
+          "id": "CPU SLOT6",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 2,
+          "conditional": [
+            {
+              "when": "Xeon W-2500/2400 (64L)",
+              "width": 0
+            }
+          ],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position from Supermicro numbering (SLOT7 next to CPU/DIMMs per layout text; no SLOT2) [inferred]."
+      },
+      {
+        "value": {
+          "id": "CPU SLOT5",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 3,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position from Supermicro numbering (SLOT7 next to CPU/DIMMs per layout text; no SLOT2) [inferred]."
+      },
+      {
+        "value": {
+          "id": "CPU SLOT4",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 4,
+          "conditional": [
+            {
+              "when": "Xeon W-2500/2400 (64L)",
+              "width": 0
+            }
+          ],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position from Supermicro numbering (SLOT7 next to CPU/DIMMs per layout text; no SLOT2) [inferred]."
+      },
+      {
+        "value": {
+          "id": "CPU SLOT3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 5,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position from Supermicro numbering (SLOT7 next to CPU/DIMMs per layout text; no SLOT2) [inferred]."
+      },
+      {
+        "value": {
+          "id": "CPU SLOT1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 7,
+          "conditional": [
+            {
+              "when": "Xeon W-2500/2400 (64L)",
+              "width": 0
+            }
+          ],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position from Supermicro numbering (SLOT7 next to CPU/DIMMs per layout text; no SLOT2) [inferred]."
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2-C01",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.9, layout labels); https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf (PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "'C' sockets labelled CPU in layout text [inferred root]."
+      },
+      {
+        "value": {
+          "id": "M.2-C02",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.9, layout labels); https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf (PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "'C' sockets labelled CPU in layout text [inferred root]."
+      },
+      {
+        "value": {
+          "id": "M.2-C03",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": "use wide-temperature (85°C) M.2 devices"
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.9, layout labels); https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf (PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "'C' sockets labelled CPU in layout text [inferred root]."
+      },
+      {
+        "value": {
+          "id": "M.2-C04",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": "use wide-temperature (85°C) M.2 devices"
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.9, layout labels); https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf (PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "'C' sockets labelled CPU in layout text [inferred root]."
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "U.2-1/U.2-2",
+          "connector": "U.2",
+          "count": 2,
+          "lanes_each": 4,
+          "gen": 3,
+          "root": "chipset",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+        "locator": "PDF p.14, Motherboard Features",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "PCIe 3.0 x4; PCH root inferred from Gen3."
+      }
+    ],
+    "lane_sharing": {
+      "value": {
+        "W-3500/3400 (112L)": "six x16 slots (1,3,4,5,6,7)",
+        "W-2500/2400 (64L)": "SLOT3/5/7 only; SLOT1/4/6 and DIMM C,D,G,H not supported"
+      },
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+      "locator": "PDF p.14, Motherboard Features); https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf (PDF p.11, layout notes",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not transcribed."
+    },
+    "max_gpus_double_width": {
+      "value": {
+        "W-3500/3400": 4,
+        "W-2500/2400": 3,
+        "triple_slot": 2
+      },
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Supermicro: 'support six single-slot, four double-slot and two triple-slot GPU cards' (112L); 64L: three single, three double, two triple."
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "gpu_slot_gap_positions": {
+          "SLOT7->SLOT5": 2,
+          "SLOT5->SLOT3": 2,
+          "SLOT3->SLOT1": 2
+        }
+      },
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "networking": {
+      "value": [
+        "Aquantia AQC113C 10GbE",
+        "Intel i210AT 1GbE (shared BMC port)"
+      ],
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "ASPEED AST2600",
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+      "locator": "PDF p.14, Motherboard Features",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": [
+        "24-pin ATX (JPW1)",
+        "3x 8-pin 12V (JPW2/JPW3/JPW4)"
+      ],
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+      "locator": "PDF p.54",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+      "https://www.supermicro.com/en/products/motherboard/x13swa-tf"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X13/MNL-2444.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 36 fact(s). Record sampled in the 2026-12-03 spot check (SPOTCHECKS.md)."
+    },
+    {
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x13swa-tf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Listed as a record source on 2026-12-03; no single fact cites it. Record sampled in the 2026-12-03 spot check (SPOTCHECKS.md)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

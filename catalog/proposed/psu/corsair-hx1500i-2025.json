@@ -1,0 +1,101 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "corsair-hx1500i-2025",
+  "kind": "psu",
+  "tier": "T2",
+  "name": "Corsair HX1500i (CP-9020261-NA), ATX 3.1",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Corsair",
+    "model": "HX1500i (CP-9020261-NA), ATX 3.1",
+    "continuous_w": {
+      "value": [
+        {
+          "input_v_min": 115,
+          "input_v_max": 240,
+          "watts": 1500
+        },
+        {
+          "input_v_min": 100,
+          "input_v_max": 114,
+          "watts": 1200
+        }
+      ],
+      "unit": "W",
+      "source_uri": "https://assets.corsair.com/image/upload/v1701372411/documents/49_002658_AA_WW_HXi_Series_QSG_Web.pdf",
+      "locator": "p.5 ('TOTAL POWER 1500W 115V a.c. - 240V a.c.', 'TOTAL POWER 1200W 100V a.c. - 115V a.c.')",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "product page tech specs: 'Continuous Power W 1500 Watts', rated at 50 C"
+    },
+    "atx_version": {
+      "value": "ATX 3.1 / PCIe 5.1",
+      "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020261-na/hx1500i-fully-modular-ultra-low-noise-platinum-atx-1500-watt-pc-power-supply-cp-9020261-na",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "connectors": {
+      "value": {
+        "atx24": 1,
+        "eps8_cables": 2,
+        "pcie8_cables": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "v12x6_cables": [
+          {
+            "kind": "native",
+            "rated_w": 600
+          }
+        ]
+      },
+      "unit": "count",
+      "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020261-na/hx1500i-fully-modular-ultra-low-noise-platinum-atx-1500-watt-pc-power-supply-cp-9020261-na",
+      "locator": "HX1500i cable listing: 1x 24-pin, 2x EPS 8-pin, 3x PCIe 8-pin single, 2x PCIe 8-pin dual, 1x 12V-2x6",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "cable counts published; the page overview also says 'three EPS12V connectors', which conflicts with the 2-cable listing, so 2 is used. The 600 W rating of the 12V-2x6 cable is stated on the HX1000i page of the same series, not on the HX1500i page [inferred]"
+    },
+    "length_mm": {
+      "value": 200,
+      "unit": "mm",
+      "source_uri": "https://assets.corsair.com/image/upload/v1701372411/documents/49_002658_AA_WW_HXi_Series_QSG_Web.pdf",
+      "locator": "p.5 ('Dimensions: 200mm(L) x 150mm(W) x 86mm(H)')",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "too long for cases limited to 180 mm"
+    },
+    "price": {
+      "value": {
+        "amount": 444.99,
+        "currency": "USD",
+        "price_type": "offer",
+        "availability": "OutOfStock"
+      },
+      "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020261-na/hx1500i-fully-modular-ultra-low-noise-platinum-atx-1500-watt-pc-power-supply-cp-9020261-na",
+      "locator": "page 'Current price: $444.99'; schema.org Offer",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Corsair US store"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://assets.corsair.com/image/upload/v1701372411/documents/49_002658_AA_WW_HXi_Series_QSG_Web.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 2 fact(s)."
+    },
+    {
+      "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020261-na/hx1500i-fully-modular-ultra-low-noise-platinum-atx-1500-watt-pc-power-supply-cp-9020261-na",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 3 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

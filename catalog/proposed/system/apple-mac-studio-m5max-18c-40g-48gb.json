@@ -1,0 +1,94 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "apple-mac-studio-m5max-18c-40g-48gb",
+  "kind": "system",
+  "tier": "T2",
+  "name": "Apple Mac Studio (M5 Max 18-core CPU, 40-core GPU)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Apple",
+    "model": "Mac Studio (M5 Max 18-core CPU, 40-core GPU)",
+    "revision": null,
+    "class": "small-ai-pc",
+    "configuration": {
+      "cpu": {
+        "value": "M5 Max (18-core CPU, 40-core GPU)",
+        "source_uri": "https://www.apple.com/shop/buy-mac/mac-studio",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "cpu_ref": "apple-m5-max-18c-40g",
+      "gpu_count": {
+        "value": 1,
+        "unit": "count",
+        "source_uri": "https://www.apple.com/shop/buy-mac/mac-studio",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "gpu_model": {
+        "value": "integrated Apple GPU (18-core CPU, 40-core GPU)",
+        "source_uri": "https://www.apple.com/shop/buy-mac/mac-studio",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "memory": {
+        "value": "48GB unified memory (store: this chip 'requires an upgrade to 48GB memory')",
+        "source_uri": "https://www.apple.com/mac-studio/specs/",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "base memory/SSD for this chip per tech-specs page; the buy page's variant data gives only chip + 'From' price"
+      },
+      "storage": {
+        "value": "512GB SSD",
+        "source_uri": "https://www.apple.com/mac-studio/specs/",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "base memory/SSD for this chip per tech-specs page; the buy page's variant data gives only chip + 'From' price"
+      },
+      "psu": {
+        "value": "internal; max continuous power 480W",
+        "source_uri": "https://www.apple.com/shop/buy-mac/mac-studio",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "price": {
+      "value": {
+        "amount": 3099.0,
+        "currency": "USD",
+        "date": "2026-12-03",
+        "promo": false,
+        "promo_detail": null,
+        "compare_at": null
+      },
+      "unit": "USD",
+      "source_uri": "https://www.apple.com/shop/buy-mac/mac-studio",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Apple buy page variant data: 'From $…' price for this chip variant (promoSavings null)"
+    },
+    "included": {
+      "value": "macOS; power cord",
+      "source_uri": "https://www.apple.com/shop/buy-mac/mac-studio",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "notes": null
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.apple.com/shop/buy-mac/mac-studio",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 6 fact(s)."
+    },
+    {
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 2 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "hp-z2-mini-g1a-bn8e3ua-385-64gb-1tb",
+  "kind": "system",
+  "tier": "T2",
+  "name": "HP Z2 Mini G1a Next Gen AI Desktop Workstation (BN8E3UA#ABA)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "HP",
+    "model": "Z2 Mini G1a Next Gen AI Desktop Workstation (BN8E3UA#ABA)",
+    "revision": null,
+    "class": "small-ai-pc",
+    "configuration": {
+      "cpu": {
+        "value": "AMD Ryzen AI Max PRO 385 (8 cores, 16 threads)",
+        "source_uri": "https://www.hp.com/us-en/shop/pdp/hp-z2-mini-g1a-workstation-desktop-pc-wolf-pro-security-edition-p-bn8e3ua-aba-1",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "cpu_ref": null,
+      "gpu_count": {
+        "value": 0,
+        "unit": "count",
+        "source_uri": "https://www.hp.com/us-en/shop/pdp/hp-z2-mini-g1a-workstation-desktop-pc-wolf-pro-security-edition-p-bn8e3ua-aba-1",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "gpu_model": {
+        "value": "integrated AMD Radeon 8050S",
+        "source_uri": "https://www.hp.com/us-en/shop/pdp/hp-z2-mini-g1a-workstation-desktop-pc-wolf-pro-security-edition-p-bn8e3ua-aba-1",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "memory": {
+        "value": "64 GB LPDDR5x-8533 MT/s (onboard)",
+        "source_uri": "https://www.hp.com/us-en/shop/pdp/hp-z2-mini-g1a-workstation-desktop-pc-wolf-pro-security-edition-p-bn8e3ua-aba-1",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "storage": {
+        "value": "1 TB SSD",
+        "source_uri": "https://www.hp.com/us-en/shop/pdp/hp-z2-mini-g1a-workstation-desktop-pc-wolf-pro-security-edition-p-bn8e3ua-aba-1",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "psu": {
+        "value": "internal power supply (wattage not in fetched text)",
+        "source_uri": "https://www.hp.com/us-en/shop/pdp/hp-z2-mini-g1a-workstation-desktop-pc-wolf-pro-security-edition-p-bn8e3ua-aba-1",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "price": {
+      "value": {
+        "amount": 6183.0,
+        "currency": "USD",
+        "date": "2026-12-03",
+        "promo": true,
+        "promo_detail": "page shows '67% OFF you save $4,184.00'",
+        "compare_at": null
+      },
+      "unit": "USD",
+      "source_uri": "https://www.hp.com/us-en/shop/pdp/hp-z2-mini-g1a-workstation-desktop-pc-wolf-pro-security-edition-p-bn8e3ua-aba-1",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "included": {
+      "value": "3-yr warranty; Wolf Pro Security; 4 years predictive AI-powered insights and proactive onsite support; Windows 11 (Copilot+ PC)",
+      "source_uri": "https://www.hp.com/us-en/shop/pdp/hp-z2-mini-g1a-workstation-desktop-pc-wolf-pro-security-edition-p-bn8e3ua-aba-1",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "notes": "HP's displayed discount figures are as shown; list price not stated separately in fetched text"
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.hp.com/us-en/shop/pdp/hp-z2-mini-g1a-workstation-desktop-pc-wolf-pro-security-edition-p-bn8e3ua-aba-1",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 8 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

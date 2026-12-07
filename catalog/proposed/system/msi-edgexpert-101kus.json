@@ -1,0 +1,91 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "msi-edgexpert-101kus",
+  "kind": "system",
+  "tier": "T2",
+  "name": "MSI EdgeXpert-101KUS AI Supercomputer Desktop - Dual Unit",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "MSI",
+    "model": "EdgeXpert-101KUS AI Supercomputer Desktop - Dual Unit",
+    "revision": null,
+    "class": "small-ai-pc-cluster",
+    "configuration": {
+      "cpu": {
+        "value": "NVIDIA Grace Blackwell (GB10 superchip)",
+        "source_uri": "https://us-store.msi.com/Desktops/Edge-AI-PCs/EdgeXpert",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "listing says 'Grace Blackwell Architecture' + NVLink-C2C; 'GB10' itself not named on listing"
+      },
+      "cpu_ref": null,
+      "gpu_count": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://us-store.msi.com/Desktops/Edge-AI-PCs/EdgeXpert",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "from MSI US store EdgeXpert category listing bullets"
+      },
+      "gpu_model": {
+        "value": "integrated Blackwell GPU (Grace Blackwell superchip)",
+        "source_uri": "https://us-store.msi.com/Desktops/Edge-AI-PCs/EdgeXpert",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "listing: Grace Blackwell Architecture, 1000 AI TFLOPS FP4"
+      },
+      "memory": {
+        "value": "64 GB LPDDR5x coherent unified memory per unit",
+        "source_uri": "https://us-store.msi.com/Desktops/Edge-AI-PCs/EdgeXpert",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "from MSI US store EdgeXpert category listing bullets"
+      },
+      "storage": {
+        "value": "2TB Gen5 NVMe M.2 with self-encryption per unit",
+        "source_uri": "https://us-store.msi.com/Desktops/Edge-AI-PCs/EdgeXpert",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "from MSI US store EdgeXpert category listing bullets"
+      },
+      "psu": {
+        "value": null,
+        "source_uri": "https://us-store.msi.com/Desktops/Edge-AI-PCs/EdgeXpert",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "from MSI US store EdgeXpert category listing bullets"
+      }
+    },
+    "price": {
+      "value": {
+        "amount": 11679,
+        "currency": "USD",
+        "date": "2026-12-03",
+        "promo": false,
+        "promo_detail": null,
+        "compare_at": null
+      },
+      "unit": "USD",
+      "source_uri": "https://us-store.msi.com/Desktops/Edge-AI-PCs/EdgeXpert",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "included": {
+      "value": "QSFP cable x1; 2 units",
+      "source_uri": "https://us-store.msi.com/Desktops/Edge-AI-PCs/EdgeXpert",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "notes": null
+  },
+  "provenance": [
+    {
+      "source_uri": "https://us-store.msi.com/Desktops/Edge-AI-PCs/EdgeXpert",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 8 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

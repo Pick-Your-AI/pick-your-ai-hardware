@@ -1,0 +1,156 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "b13-supermicro-4x-pro6000-server",
+  "kind": "build",
+  "tier": "T2",
+  "name": "Supermicro SYS-422GA-NRT-01-G2, 2x Xeon 6960P, 4x RTX PRO 6000 Server Edition (priced prebuilt)",
+  "version": "2026-12-03",
+  "spec": {
+    "title": "Supermicro SYS-422GA-NRT-01-G2, 2x Xeon 6960P, 4x RTX PRO 6000 Server Edition (priced prebuilt)",
+    "covers": "one priced prebuilt server",
+    "build_kind": "prebuilt",
+    "settings": {
+      "class": "server"
+    },
+    "parts": {
+      "system": "supermicro-sys-422ga-nrt-01-g2",
+      "soc": null
+    },
+    "requirements": [
+      "4U rack space; facility power and cooling per vendor (not captured)"
+    ],
+    "notes": "Passive Server Edition GPUs are acceptable here because the vendor sells them in this qualified chassis.",
+    "system_facts": {
+      "gpus": {
+        "value": [
+          {
+            "ref": "nvidia-rtx-pro-6000-blackwell-server",
+            "count": 4
+          }
+        ],
+        "source_uri": "https://store.supermicro.com/us_en/4u-gpu-ai-gold-series-gpu-server-sys-422ga-nrt-01-g2.html",
+        "checked_at": "2026-12-02",
+        "basis": "published",
+        "note": "'4x NVIDIA RTX PRO 6000 Blackwell Server Edition (96GB GDDR7 each)' via onprem-hardware.json"
+      },
+      "cpus": {
+        "value": [
+          {
+            "ref": "intel-xeon-6-6960p",
+            "count": 2
+          }
+        ],
+        "source_uri": "https://store.supermicro.com/us_en/4u-gpu-ai-gold-series-gpu-server-sys-422ga-nrt-01-g2.html",
+        "checked_at": "2026-12-02",
+        "basis": "published",
+        "note": "'2x Intel Xeon 6960P (72-core)' via onprem-hardware.json"
+      },
+      "host_memory": {
+        "value": null,
+        "source_uri": "https://store.supermicro.com/us_en/4u-gpu-ai-gold-series-gpu-server-sys-422ga-nrt-01-g2.html",
+        "checked_at": "2026-12-02",
+        "basis": "unknown",
+        "note": "DIMM count/size/speed of the fixed Gold Series config not captured"
+      },
+      "psu_nameplate": {
+        "value": {
+          "count": 4,
+          "watts": 3200
+        },
+        "unit": "W",
+        "source_uri": "https://store.supermicro.com/us_en/4u-gpu-ai-gold-series-gpu-server-sys-422ga-nrt-01-g2.html",
+        "checked_at": "2026-12-02",
+        "basis": "published",
+        "note": "'4x3200W Titanium'; nameplate incl. redundancy, not draw; redundancy mode not captured"
+      }
+    },
+    "derived": {
+      "memory": {
+        "kind": "host DRAM",
+        "capacity_gb": null,
+        "peak_bandwidth_gbs": null,
+        "channels_cpu": [
+          12,
+          12
+        ],
+        "derivation": "unknown: DIMM population not captured"
+      },
+      "accelerator_memory": {
+        "dedicated_vram_gb": 384,
+        "per_gpu_vram_gb": [
+          96,
+          96,
+          96,
+          96
+        ],
+        "unified_pool_gb": 0,
+        "host_ram_gb": null,
+        "total_memory_gb": null,
+        "derivation": "96 + 96 + 96 + 96 GB VRAM; host RAM unknown"
+      },
+      "power": {
+        "gpu_w": 2400,
+        "cpu_w": 1000,
+        "psu_nameplate_w": 12800,
+        "note": "vendor-qualified system; nameplate includes redundancy, so no headroom is computed"
+      },
+      "gpus": [
+        "nvidia-rtx-pro-6000-blackwell-server",
+        "nvidia-rtx-pro-6000-blackwell-server",
+        "nvidia-rtx-pro-6000-blackwell-server",
+        "nvidia-rtx-pro-6000-blackwell-server"
+      ],
+      "cpus": [
+        "intel-xeon-6-6960p",
+        "intel-xeon-6-6960p"
+      ]
+    },
+    "validity": {
+      "status": "valid",
+      "reasons": [],
+      "unknowns": [
+        {
+          "name": "host DIMM population of the fixed configuration (capacity, channels, MT/s) not captured, so host bandwidth is unknown",
+          "blocks": false
+        },
+        {
+          "name": "PSU redundancy mode (N+N or N+1) not captured; usable continuous power unknown",
+          "blocks": false
+        }
+      ],
+      "warnings": [],
+      "requirements": [
+        "4U rack space; facility power and cooling per vendor (not captured)"
+      ]
+    },
+    "price": {
+      "status": "complete",
+      "currency": "USD",
+      "total": 131737.1,
+      "known_subtotal": 131737.1,
+      "missing": [],
+      "lines": [
+        {
+          "item": "system",
+          "ref": "supermicro-sys-422ga-nrt-01-g2",
+          "qty": 1,
+          "unit_usd": 131737.1,
+          "price_type": "offer",
+          "source_uri": "https://store.supermicro.com/us_en/4u-gpu-ai-gold-series-gpu-server-sys-422ga-nrt-01-g2.html",
+          "checked_at": "2026-12-02",
+          "availability": null
+        }
+      ]
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://store.supermicro.com/us_en/4u-gpu-ai-gold-series-gpu-server-sys-422ga-nrt-01-g2.html",
+      "checked_at": "2026-12-02",
+      "verification_status": "unverified",
+      "notes": "cited by 4 system fact(s)"
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

@@ -1,0 +1,538 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "supermicro-h13ssl-n-r2",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "Supermicro H13SSL-N",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Supermicro",
+    "model": "H13SSL-N",
+    "revision": "2.x (2.00/2.01)",
+    "segment": "server",
+    "platform": {
+      "value": "AMD EPYC SP5 single-socket",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "SP5 (LGA6096)",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "System on Chip (no PCH)",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "AMD EPYC 9004",
+        "AMD EPYC 9005 (requires board revision 2.x)"
+      ],
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Rev 1.x boards: 9004 only."
+    },
+    "cpu_tdp_max": {
+      "value": 400,
+      "unit": "W",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "ATX",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 304.8,
+        "d": 256.54
+      },
+      "unit": "mm",
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf",
+      "locator": "PDF p.14",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Manual: 10.1in (L) x 12in (W)."
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 ECC RDIMM / 3DS RDIMM",
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf",
+        "locator": "PDF p.31",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 12,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 12,
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf",
+        "locator": "PDF p.31, DIMM population guide, channels A1-L1",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "12 DIMM slots at 1DPC = one DIMM per channel A..L."
+      },
+      "dimms_per_channel": {
+        "value": 1,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "max_capacity": {
+        "value": {
+          "9004": "3TB",
+          "9005": "4.5TB (with 384GB DIMMs upon ecosystem readiness)"
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf",
+        "locator": "PDF p.13",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "EPYC 9004",
+            "dpc": 1,
+            "module": "RDIMM 1R/2R; 3DS 2S2R/2S4R",
+            "ranks": "1R/2R/4R/8R",
+            "mt_s": 4800,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "EPYC 9005",
+            "dpc": 1,
+            "module": "RDIMM/3DS, 6400-grade DIMM",
+            "ranks": "1R/2R/2S2R/2S4R",
+            "mt_s": 6000,
+            "dimms": null,
+            "oc": false,
+            "board_rev": "2.00"
+          },
+          {
+            "cpu": "EPYC 9005",
+            "dpc": 1,
+            "module": "RDIMM/3DS, 6400-grade DIMM",
+            "ranks": "1R/2R/2S2R/2S4R",
+            "mt_s": 6400,
+            "dimms": null,
+            "oc": false,
+            "board_rev": "2.01+"
+          },
+          {
+            "cpu": "EPYC 9005",
+            "dpc": 1,
+            "module": "RDIMM/3DS, 5600-grade DIMM",
+            "ranks": "any",
+            "mt_s": 5600,
+            "dimms": null,
+            "oc": false,
+            "board_rev": "2.00+"
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf",
+        "locator": "PDF p.32",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Supermicro: 6400 requires MB rev 2.01+, 'performance may vary depending on DIMM model'; use validated memory."
+      },
+      "mrdimm": {
+        "value": null,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "No MRDIMM listed in spec page or manual."
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "population_rules": {
+        "value": {
+          "1": [
+            "A1"
+          ],
+          "2": [
+            "A1",
+            "G1"
+          ],
+          "4": [
+            "C1",
+            "A1",
+            "G1",
+            "I1"
+          ],
+          "6": [
+            "C1",
+            "B1",
+            "A1",
+            "G1",
+            "H1",
+            "I1"
+          ],
+          "8": [
+            "E1",
+            "C1",
+            "B1",
+            "A1",
+            "G1",
+            "H1",
+            "I1",
+            "K1"
+          ],
+          "10": [
+            "E1",
+            "D1",
+            "C1",
+            "B1",
+            "A1",
+            "G1",
+            "H1",
+            "I1",
+            "J1",
+            "K1"
+          ],
+          "12": [
+            "F1",
+            "E1",
+            "D1",
+            "C1",
+            "B1",
+            "A1",
+            "G1",
+            "H1",
+            "I1",
+            "J1",
+            "K1",
+            "L1"
+          ],
+          "nps_supported": {
+            "1": "NPS1",
+            "2": "NPS2/1",
+            "4": "NPS4/2/1",
+            "6": "NPS2/1",
+            "8": "NPS4/2/1",
+            "10": "NPS2/1",
+            "12": "NPS4/2/1"
+          },
+          "rule": "same type/size/speed RDIMMs; odd counts supported; full population for best performance"
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf",
+        "locator": "PDF p.31, DIMM Population Guide",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Slot sets parsed from the manual's population table (V marks)."
+      }
+    },
+    "numa_notes": {
+      "value": "BIOS 'NUMA Nodes Per Socket' NPS0/NPS1/NPS2/NPS4/Auto (Auto=NPS1); 'ACPI SRAT L3 Cache as NUMA Domain' option. Allowed NPS depends on DIMM count (population table).",
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf",
+      "locator": "PDF p.66); https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf (PDF p.31",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "SLOT1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf",
+        "locator": "PDF p.12, connector table: PCIe 1,3,5 CPU slot PCIe 5.0 x16; PCIe 2,4 CPU slot PCIe 5.0 x8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "SLOT2",
+          "mechanical": "x8",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf",
+        "locator": "PDF p.12, connector table: PCIe 1,3,5 CPU slot PCIe 5.0 x16; PCIe 2,4 CPU slot PCIe 5.0 x8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "SLOT3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf",
+        "locator": "PDF p.12, connector table: PCIe 1,3,5 CPU slot PCIe 5.0 x16; PCIe 2,4 CPU slot PCIe 5.0 x8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "SLOT4",
+          "mechanical": "x8",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf",
+        "locator": "PDF p.12, connector table: PCIe 1,3,5 CPU slot PCIe 5.0 x16; PCIe 2,4 CPU slot PCIe 5.0 x8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "SLOT5",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf",
+        "locator": "PDF p.12, connector table: PCIe 1,3,5 CPU slot PCIe 5.0 x16; PCIe 2,4 CPU slot PCIe 5.0 x8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2-H1",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": "SATA or NVMe; BIOS group G3 offers 'SATA (M.2)'"
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2-H2",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": "SATA or NVMe"
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "JMCIO1",
+          "connector": "MCIO x8",
+          "count": 1,
+          "lanes_each": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "JMCIO2",
+          "connector": "MCIO x8",
+          "count": 1,
+          "lanes_each": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "JMCIO3",
+          "connector": "MCIO x8 hybrid",
+          "count": 1,
+          "lanes_each": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": [
+            "SATA0-7 (jumper JSATA1, default Auto)"
+          ],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Manual p.11: SATA0-7 via JMCIO3; JSATA1 Hybrid MCIO select."
+      }
+    ],
+    "lane_sharing": {
+      "value": "No slot/M.2 sharing stated; all 5 slots, 2 M.2 and 3 MCIO x8 are CPU-attached. JMCIO3 is PCIe x8 or SATA0-7.",
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf",
+      "locator": "PDF p.11); https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf (PDF p.12",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": {
+        "per_package_group": [
+          "Auto",
+          "x4x4x4x4",
+          "x4x4x8",
+          "x8x4x4",
+          "x8x8",
+          "x16"
+        ],
+        "groups": [
+          "P1",
+          "P2",
+          "P3",
+          "G1",
+          "G2",
+          "G3 (+SATA (M.2))"
+        ]
+      },
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf",
+      "locator": "(PDF p.63)-64",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Supermicro does not state a GPU count for this board."
+    },
+    "slot_spacing": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf",
+      "locator": "PDF p.33",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Layout drawing not machine-readable here; slot order SLOT1..SLOT5 from layout text (p.33) only."
+    },
+    "networking": {
+      "value": [
+        "2x 1GbE RJ45 Broadcom BCM5720L",
+        "1x dedicated IPMI RJ45 (RTL8211F)"
+      ],
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf",
+      "locator": "PDF p.13",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "ASPEED AST2600",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": [
+        "24-pin ATX (JPWR3)",
+        "2x 8-pin 12V CPU (JPWR1, JPWR2)"
+      ],
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf",
+      "locator": "PDF p.11",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+      "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/h13ssl-n",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 18 fact(s)."
+    },
+    {
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H13/MNL-2545.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 17 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

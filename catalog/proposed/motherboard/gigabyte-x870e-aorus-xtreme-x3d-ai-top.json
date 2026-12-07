@@ -1,0 +1,433 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "gigabyte-x870e-aorus-xtreme-x3d-ai-top",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "GIGABYTE X870E AORUS XTREME X3D AI TOP",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "GIGABYTE",
+    "model": "X870E AORUS XTREME X3D AI TOP",
+    "revision": "unspecified",
+    "segment": "consumer-desktop",
+    "manual": {
+      "value": "GIGABYTE X870E AORUS XTREME X3D AI TOP User's Manual (101)",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor user manual used as primary source"
+    },
+    "socket": {
+      "value": "AM5",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+      "locator": "p.8",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "unit": "count",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+      "locator": "p.8",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "AMD X870E",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+      "locator": "p.8",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": "AMD Ryzen 9000/8000/7000 series desktop (Socket AM5)",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+      "locator": "p.8",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "E-ATX",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+      "locator": "p.11",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 285
+      },
+      "unit": "mm",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+      "locator": "p.11",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "30.5 cm x 28.5 cm"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 UDIMM",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 4,
+        "unit": "count",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "DIMM slots / channels as stated in the manual"
+      },
+      "max_capacity": {
+        "value": 256,
+        "unit": "GB",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 5200,
+            "oc": false,
+            "cpu": "Ryzen 9000/8000/7000"
+          },
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 4800,
+            "oc": false,
+            "cpu": "Ryzen 9000/8000/7000"
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Gigabyte lists only non-OC (JEDEC/POR) rates without DIMM count; EXPO/XMP OC rates are on the memory support list (not transcribed). Per-population rates must come from the CPU vendor table."
+      },
+      "ecc": {
+        "value": "non-ECC unbuffered only",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "manual: 'Support for non-ECC Un-buffered DIMM'"
+      },
+      "population_rules": {
+        "value": "1 module: DDR5_A2; 2 modules: DDR5_A2 + DDR5_B2; 4 modules: all ('install in the DDR5_A2 socket first')",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+        "locator": "p.16",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIEX16",
+          "mechanical": 16,
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCIEX8"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "PCIEX8 populated",
+              "lanes": 8
+            },
+            {
+              "when": "Ryzen 8000 Phoenix 1",
+              "lanes": 8,
+              "gen": 4
+            },
+            {
+              "when": "Ryzen 8000 Phoenix 2",
+              "lanes": 4,
+              "gen": 4
+            }
+          ],
+          "atx_position": 2,
+          "layout_offset_from_bottom_edge_mm": null
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "positions from label coordinates (layout p.4): PCIEX16->PCIEX8 = 4 pitches, PCIEX8->PCIEX4 = 1 pitch, bottom slot taken as position 7 atx_position measured from manual layout drawing (https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf p.4); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIEX8",
+          "mechanical": 16,
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCIEX16"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "Ryzen 8000",
+              "lanes": 0,
+              "state": "unavailable"
+            }
+          ],
+          "atx_position": 6,
+          "layout_offset_from_bottom_edge_mm": null
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf p.4); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIEX4",
+          "mechanical": 16,
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "chipset",
+          "root_port": null,
+          "shares_with": [
+            "M2D_SB"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "device in M2D_SB",
+              "lanes": 0,
+              "state": "unavailable"
+            }
+          ],
+          "atx_position": 7,
+          "layout_offset_from_bottom_edge_mm": null
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf p.4); inferred"
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M2A_CPU",
+          "gen": 5,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2580/2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2B_CPU",
+          "gen": 5,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "22110/2280",
+          "shares_with": [
+            "USB4 (ASM4242)"
+          ],
+          "notes": "populated: M2B_CPU and USB4 both x2; unavailable with Ryzen 8000"
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2C_SB",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "22110/2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2D_SB",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "22110/2280",
+          "shares_with": [
+            "PCIEX4"
+          ],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2E_SB",
+          "gen": 4,
+          "electrical_lanes": 2,
+          "root": "chipset",
+          "size": "2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+        "locator": "p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": [
+        "PCIEX8 populated: PCIEX16 x8 (x8/x8)",
+        "PCIEX16/PCIEX8 support only graphics cards or NVMe SSDs",
+        "M2D_SB populated: PCIEX4 unavailable",
+        "M2B_CPU shares with USB4"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+      "locator": "p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": "x16 or x8/x8 (PCIEX16/PCIEX8)",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+      "locator": "p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "positions": {
+          "PCIEX16": 2,
+          "PCIEX8": 6,
+          "PCIEX4": 7
+        },
+        "gpu_slot_gap_positions": {
+          "PCIEX16->PCIEX8": 4,
+          "PCIEX8->PCIEX4": 1
+        },
+        "gap_mm": {
+          "PCIEX16->PCIEX8": 81.3,
+          "PCIEX8->PCIEX4": 20.3
+        }
+      },
+      "unit": "mm",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+      "locator": "p.4",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "slot positions counted on the manual's to-scale layout drawing; ATX pitch 0.8 in = 20.32 mm; a card of N slots fits above the next slot if gap >= N"
+    },
+    "max_gpus_double_width": {
+      "value": 2,
+      "unit": "count",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+      "locator": "p.4",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "x16-mechanical slots with >=2-position spacing: PCIEX16@pos2(CPU x16 max), PCIEX8@pos6(CPU x8 max); 2 of them CPU-attached; a dual-slot card in position 7 needs an 8-slot case; electrical width per slot_conditional table"
+    },
+    "networking": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not transcribed"
+    },
+    "bmc": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+      "locator": "p.8",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "no BMC listed in the specifications summary"
+    },
+    "power_connectors": {
+      "value": {
+        "atx_24pin": 1,
+        "eps_8pin": 2,
+        "eps_4pin": 0,
+        "pcie_aux": 1
+      },
+      "unit": "count",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+      "locator": "p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "2 x 8-pin ATX 12V; 1 x PCIe power connector"
+    },
+    "price": {
+      "value": null,
+      "unit": "USD",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Gigabyte has no direct store; no MSRP found"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-xtreme-x3d-ai-top_101_e.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 29 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "apple-mac-studio-m5ultra-36c-80g",
+  "kind": "system",
+  "tier": "T2",
+  "name": "Apple Mac Studio (M5 Ultra 36-core CPU, 80-core GPU)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Apple",
+    "model": "Mac Studio (M5 Ultra 36-core CPU, 80-core GPU)",
+    "revision": null,
+    "class": "small-ai-pc",
+    "configuration": {
+      "cpu": {
+        "value": "M5 Ultra (36-core CPU, 80-core GPU)",
+        "source_uri": "https://www.apple.com/shop/buy-mac/mac-studio",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "cpu_ref": "apple-m5-ultra-36c-80g",
+      "gpu_count": {
+        "value": 1,
+        "unit": "count",
+        "source_uri": "https://www.apple.com/shop/buy-mac/mac-studio",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "gpu_model": {
+        "value": "integrated Apple GPU (36-core CPU, 80-core GPU)",
+        "source_uri": "https://www.apple.com/shop/buy-mac/mac-studio",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "memory": {
+        "value": null,
+        "source_uri": "https://www.apple.com/mac-studio/specs/",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "memory at this price not shown in buy-page data; specs page lists 256GB/512GB for this chip and 96GB base for M5 Ultra"
+      },
+      "storage": {
+        "value": "1TB SSD",
+        "source_uri": "https://www.apple.com/mac-studio/specs/",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "base memory/SSD for this chip per tech-specs page; the buy page's variant data gives only chip + 'From' price"
+      },
+      "psu": {
+        "value": "internal; max continuous power 480W",
+        "source_uri": "https://www.apple.com/shop/buy-mac/mac-studio",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "price": {
+      "value": {
+        "amount": 6799.0,
+        "currency": "USD",
+        "date": "2026-12-03",
+        "promo": false,
+        "promo_detail": null,
+        "compare_at": null
+      },
+      "unit": "USD",
+      "source_uri": "https://www.apple.com/shop/buy-mac/mac-studio",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Apple buy page variant data: 'From $…' price for this chip variant (promoSavings null)"
+    },
+    "included": {
+      "value": "macOS; power cord",
+      "source_uri": "https://www.apple.com/shop/buy-mac/mac-studio",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "notes": "memory included at the $6,799 'From' price not determinable from fetched data (96GB base; 256/512GB listed for this chip)",
+    "linked_record": {
+      "file": "https://github.com/Pick-Your-AI/pick-your-ai-website/blob/contrib/docs/voice-builder-concept/demo/voice-builder/offers/onprem.json",
+      "id": "apple-mac-studio-m5ultra",
+      "relation": "same listing; onprem record gives $5,499 'from' and $6,799 as second listed config",
+      "pull_request": "https://github.com/Pick-Your-AI/pick-your-ai-website/pull/365"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.apple.com/shop/buy-mac/mac-studio",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 6 fact(s)."
+    },
+    {
+      "source_uri": "https://www.apple.com/mac-studio/specs/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 2 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

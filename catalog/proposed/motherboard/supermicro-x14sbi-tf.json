@@ -1,0 +1,448 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "supermicro-x14sbi-tf",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "Supermicro X14SBI-TF",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Supermicro",
+    "model": "X14SBI-TF",
+    "revision": null,
+    "segment": "server",
+    "platform": {
+      "value": "Intel Xeon 6 (6700/6500) LGA4710 single-socket",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "LGA4710 (Socket E2)",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not listed on spec page (Xeon 6 SP platform has no PCH per Intel; not verified here)."
+    },
+    "cpu_support": {
+      "value": [
+        "Xeon 6700/6500 with P-cores (BIOS 1.2+)",
+        "Xeon 6700 with E-cores"
+      ],
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_tdp_max": {
+      "value": 350,
+      "unit": "W",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "ATX-compatible (extended dimensions)",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 312.4,
+        "d": 266.7
+      },
+      "unit": "mm",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "12.3 x 10.5 in."
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 ECC RDIMM / 3DS RDIMM / MRDIMM (P-core only)",
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 8,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 8,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "8 slots at 1DPC on 8-channel Xeon 6700/6500."
+      },
+      "dimms_per_channel": {
+        "value": 1,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "max_capacity": {
+        "value": {
+          "RDIMM": "2TB",
+          "MRDIMM": "512GB"
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "Xeon 6 (6700/6500)",
+            "dpc": 1,
+            "module": "RDIMM (DDR5-6400 rated only)",
+            "ranks": "any",
+            "mt_s": 6400,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "Xeon 6 with P-cores",
+            "dpc": 1,
+            "module": "MRDIMM",
+            "ranks": "any",
+            "mt_s": 8000,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Board requires DDR5-6400 RDIMMs or DDR5-8000 MRDIMMs only; DDR5-5600 and slower RDIMMs not supported."
+      },
+      "mrdimm": {
+        "value": {
+          "mt_s": 8000,
+          "conditions": "P-core CPUs only; 32/64GB MRDIMMs; up to 512GB"
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "population_rules": {
+        "value": null,
+        "source_uri": "https://www.supermicro.com/manuals/motherboard/X14/MNL-2712.pdf",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Manual MNL-2712 (>50 MB) not retrieved."
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not retrieved."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "x16 slot #1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "slot IDs/positions not retrieved (manual >50 MB); CPU root inferred."
+      },
+      {
+        "value": {
+          "id": "x16 slot #2",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "slot IDs/positions not retrieved (manual >50 MB); CPU root inferred."
+      },
+      {
+        "value": {
+          "id": "x16 slot #3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [
+            {
+              "when": "CPU not in 6781P/6761P/6741P/6731P/6521P/6511P",
+              "width": 0
+            }
+          ],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "SLOT6 is enabled only with the listed 136-lane CPUs; slot IDs/positions not retrieved (manual >50 MB); CPU root inferred."
+      },
+      {
+        "value": {
+          "id": "x8 slot #1",
+          "mechanical": "x8",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Mechanical size not stated; root inferred."
+      },
+      {
+        "value": {
+          "id": "x8 slot #2",
+          "mechanical": "x8",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Mechanical size not stated; root inferred."
+      },
+      {
+        "value": {
+          "id": "x8 slot #3",
+          "mechanical": "x8",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": null,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Mechanical size not stated; root inferred."
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2 #1",
+          "electrical_lanes": 2,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "22110",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "PCIe 5.0 x2; root inferred."
+      },
+      {
+        "value": {
+          "id": "M.2 #2",
+          "electrical_lanes": 2,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "22110",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "PCIe 5.0 x2; root inferred."
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "JNVME1-2",
+          "connector": "MCIO x8",
+          "count": 2,
+          "lanes_each": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": null
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Root inferred."
+      },
+      {
+        "value": {
+          "id": "JNVME3-6",
+          "connector": "MCIO x8",
+          "count": 4,
+          "lanes_each": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": "enabled only with the listed specific CPUs"
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Root inferred."
+      },
+      {
+        "value": {
+          "id": "SlimSAS x4",
+          "connector": "SlimSAS x4 (SATA via ASM1164)",
+          "count": 1,
+          "lanes_each": null,
+          "gen": null,
+          "root": "other",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": "4 SATA via ASMedia ASM1164"
+        },
+        "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": "SLOT6 and JNVME3-6 only enabled with Xeon 6781P/6761P/6741P/6731P/6521P/6511P.",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X14/MNL-2712.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not retrieved."
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated on spec page."
+    },
+    "slot_spacing": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Layout not retrieved."
+    },
+    "networking": {
+      "value": [
+        "2x 10GbE Intel X550",
+        "1x 1GbE dedicated IPMI"
+      ],
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "ASPEED AST2600",
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": null,
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not retrieved."
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+      "https://www.supermicro.com/manuals/motherboard/X14/MNL-2712.pdf"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 34 fact(s)."
+    },
+    {
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X14/MNL-2712.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 2 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "bizon-x5500-starting",
+  "kind": "system",
+  "tier": "T2",
+  "name": "BIZON X5500 (AMD Threadripper Pro) – starting configuration",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "BIZON",
+    "model": "X5500 (AMD Threadripper Pro) – starting configuration",
+    "revision": null,
+    "class": "workstation",
+    "configuration": {
+      "cpu": {
+        "value": "AMD Threadripper Pro 16-core (7955WX or 9955WX; both $0 options)",
+        "source_uri": "https://bizon-tech.com/bizon-x5500.html",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "'Starting at' price; base configuration inferred from the $0 options in the page's configurator data, which lists two $0 CPU options"
+      },
+      "cpu_ref": null,
+      "gpu_count": {
+        "value": 1,
+        "unit": "count",
+        "source_uri": "https://bizon-tech.com/bizon-x5500.html",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "'Starting at' price; base configuration inferred from the $0 options in the page's configurator data, which lists two $0 CPU options"
+      },
+      "gpu_model": {
+        "value": "NVIDIA RTX 5060 Ti 8 GB (lowest $0 option)",
+        "source_uri": "https://bizon-tech.com/bizon-x5500.html",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "'Starting at' price; base configuration inferred from the $0 options in the page's configurator data, which lists two $0 CPU options"
+      },
+      "memory": {
+        "value": "32 GB DDR5 ECC/REG (lowest option)",
+        "source_uri": "https://bizon-tech.com/bizon-x5500.html",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "'Starting at' price; base configuration inferred from the $0 options in the page's configurator data, which lists two $0 CPU options"
+      },
+      "storage": {
+        "value": "500 GB PCIe 4.0 NVMe SSD (lowest option)",
+        "source_uri": "https://bizon-tech.com/bizon-x5500.html",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "'Starting at' price; base configuration inferred from the $0 options in the page's configurator data, which lists two $0 CPU options"
+      },
+      "psu": {
+        "value": "1200W (from '1 GPU-Ready' option)",
+        "source_uri": "https://bizon-tech.com/bizon-x5500.html",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "'Starting at' price; base configuration inferred from the $0 options in the page's configurator data, which lists two $0 CPU options"
+      }
+    },
+    "price": {
+      "value": {
+        "amount": 9076.0,
+        "currency": "USD",
+        "date": "2026-12-03",
+        "promo": false,
+        "promo_detail": null,
+        "compare_at": null
+      },
+      "unit": "USD",
+      "source_uri": "https://bizon-tech.com/bizon-x5500.html",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "included": {
+      "value": "Ubuntu 24.04 LTS with AI stack (PyTorch, CUDA, vLLM, Ollama…) option at $0; desktop chassis",
+      "source_uri": "https://bizon-tech.com/bizon-x5500.html",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "notes": "schema.org Offer price 9076 USD; academic/gov/startup discounts available on request"
+  },
+  "provenance": [
+    {
+      "source_uri": "https://bizon-tech.com/bizon-x5500.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 8 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

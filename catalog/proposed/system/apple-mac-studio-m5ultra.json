@@ -1,0 +1,29 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "apple-mac-studio-m5ultra",
+  "kind": "system",
+  "tier": "T2",
+  "name": "Mac Studio (M5 Ultra 30c CPU/64c GPU, 96GB, 1TB)",
+  "version": "2026-12-03",
+  "spec": {
+    "link_only": true,
+    "linked_record": {
+      "file": "https://github.com/Pick-Your-AI/pick-your-ai-website/blob/contrib/docs/voice-builder-concept/demo/voice-builder/offers/onprem.json",
+      "id": "apple-mac-studio-m5ultra",
+      "relation": "authoritative record lives in onprem.json (checked 2026-12-02); not duplicated here",
+      "pull_request": "https://github.com/Pick-Your-AI/pick-your-ai-website/pull/365"
+    },
+    "summary": "Mac Studio (M5 Ultra 30c CPU/64c GPU, 96GB, 1TB) from $5,499",
+    "cpu_ref": "apple-m5-ultra-30c-64g"
+  },
+  "provenance": [
+    {
+      "source_uri": "https://github.com/Pick-Your-AI/pick-your-ai-website/blob/contrib/docs/voice-builder-concept/demo/voice-builder/offers/onprem.json",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Link-only record (2026-12-03): the sourced facts and price live in the linked onprem.json record (website PR #365, not merged yet); this file only points to it."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

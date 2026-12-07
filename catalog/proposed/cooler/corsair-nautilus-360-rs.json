@@ -1,0 +1,69 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "corsair-nautilus-360-rs",
+  "kind": "cooler",
+  "tier": "T2",
+  "name": "Corsair NAUTILUS 360 RS (CW-9061060-WW)",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Corsair",
+    "model": "NAUTILUS 360 RS (CW-9061060-WW)",
+    "cooler_type": {
+      "value": "aio",
+      "source_uri": "https://www.corsair.com/us/en/p/cpu-coolers/cw-9061060-ww/nautilus-360-rs-aio-liquid-cpu-cooler-cw-9061060-ww",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "360 mm radiator"
+    },
+    "radiator_mm": {
+      "value": 360,
+      "unit": "mm",
+      "source_uri": "https://www.corsair.com/us/en/p/cpu-coolers/cw-9061060-ww/nautilus-360-rs-aio-liquid-cpu-cooler-cw-9061060-ww",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets": {
+      "value": [
+        "LGA1851",
+        "LGA1700",
+        "AM5",
+        "AM4"
+      ],
+      "source_uri": "https://www.corsair.com/us/en/p/cpu-coolers/cw-9061060-ww/nautilus-360-rs-aio-liquid-cpu-cooler-cw-9061060-ww",
+      "locator": "Tech Specs 'CPU Socket'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "height_mm": {
+      "value": null,
+      "unit": "mm",
+      "source_uri": "https://www.corsair.com/us/en/p/cpu-coolers/cw-9061060-ww/nautilus-360-rs-aio-liquid-cpu-cooler-cw-9061060-ww",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "AIO: fit is radiator support, not tower height"
+    },
+    "price": {
+      "value": {
+        "amount": 109.99,
+        "currency": "USD",
+        "price_type": "offer",
+        "availability": "InStock"
+      },
+      "source_uri": "https://www.corsair.com/us/en/p/cpu-coolers/cw-9061060-ww/nautilus-360-rs-aio-liquid-cpu-cooler-cw-9061060-ww",
+      "locator": "schema.org Offer",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Corsair US store"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.corsair.com/us/en/p/cpu-coolers/cw-9061060-ww/nautilus-360-rs-aio-liquid-cpu-cooler-cw-9061060-ww",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 5 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

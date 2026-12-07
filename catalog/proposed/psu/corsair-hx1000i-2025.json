@@ -1,0 +1,92 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "corsair-hx1000i-2025",
+  "kind": "psu",
+  "tier": "T2",
+  "name": "Corsair HX1000i (CP-9020259-NA), ATX 3.1",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Corsair",
+    "model": "HX1000i (CP-9020259-NA), ATX 3.1",
+    "continuous_w": {
+      "value": [
+        {
+          "input_v_min": 100,
+          "input_v_max": 240,
+          "watts": 1000
+        }
+      ],
+      "unit": "W",
+      "source_uri": "https://assets.corsair.com/image/upload/v1701372411/documents/49_002658_AA_WW_HXi_Series_QSG_Web.pdf",
+      "locator": "p.4 (HX1000i power table: AC input 100-240V, total power 1000W)",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "continuous rating at 50 C per the product page tech specs of the HXi series"
+    },
+    "atx_version": {
+      "value": "ATX 3.1 / PCIe 5.1",
+      "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020259-na/hx1000i-fully-modular-ultra-low-noise-platinum-atx-1000-watt-pc-power-supply-cp-9020259-na",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "connectors": {
+      "value": {
+        "atx24": 1,
+        "eps8_cables": 2,
+        "pcie8_cables": [
+          2,
+          2
+        ],
+        "v12x6_cables": [
+          {
+            "kind": "native",
+            "rated_w": 600
+          }
+        ]
+      },
+      "unit": "count",
+      "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020259-na/hx1000i-fully-modular-ultra-low-noise-platinum-atx-1000-watt-pc-power-supply-cp-9020259-na",
+      "locator": "cable listing; FAQ 'two EPS12V 8-pin (4+4), two dual PCIe 8-pin (6+2) cables, one 12V-2x6 cable'; 'Native 12V-2x6 connector delivers 600W'",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "also QSG p.6 cable table (1000W column)"
+    },
+    "length_mm": {
+      "value": 180,
+      "unit": "mm",
+      "source_uri": "https://assets.corsair.com/image/upload/v1701372411/documents/49_002658_AA_WW_HXi_Series_QSG_Web.pdf",
+      "locator": "p.4 ('Dimensions: 180mm(L) x 150mm(W) x 86mm(H)')",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": {
+        "amount": 289.99,
+        "currency": "USD",
+        "price_type": "offer",
+        "availability": "InStock"
+      },
+      "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020259-na/hx1000i-fully-modular-ultra-low-noise-platinum-atx-1000-watt-pc-power-supply-cp-9020259-na",
+      "locator": "schema.org Offer",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Corsair US store"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://assets.corsair.com/image/upload/v1701372411/documents/49_002658_AA_WW_HXi_Series_QSG_Web.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 2 fact(s)."
+    },
+    {
+      "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020259-na/hx1000i-fully-modular-ultra-low-noise-platinum-atx-1000-watt-pc-power-supply-cp-9020259-na",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source; cited by 3 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

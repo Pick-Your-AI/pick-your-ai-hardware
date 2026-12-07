@@ -1,0 +1,501 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asus-pro-ws-wrx90e-sage-se",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "ASUS Pro WS WRX90E-SAGE SE",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASUS",
+    "model": "Pro WS WRX90E-SAGE SE",
+    "revision": null,
+    "segment": "workstation",
+    "platform": {
+      "value": "AMD Threadripper PRO sTR5 / WRX90",
+      "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "sTR5",
+      "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "AMD WRX90",
+      "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "Ryzen Threadripper PRO 9000 WX",
+        "Ryzen Threadripper PRO 7000 WX"
+      ],
+      "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "ASUS: TR 9000 boot may take longer due to memory calibration; see CPU support list."
+    },
+    "cpu_tdp_max": {
+      "value": null,
+      "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated on spec page/manual summary."
+    },
+    "form_factor": {
+      "value": "EEB",
+      "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 330
+      },
+      "unit": "mm",
+      "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "12 x 13 inch (30.5 x 33 cm)."
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 ECC Registered (RDIMM)",
+        "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 8,
+        "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 8,
+        "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "8-channel memory architecture; block diagram Channel A..H."
+      },
+      "dimms_per_channel": {
+        "value": 1,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+        "locator": "PDF p.20",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "max_capacity": {
+        "value": null,
+        "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not stated in spec summary; depends on CPU/QVL."
+      },
+      "speed_by_population": {
+        "value": null,
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+        "locator": "PDF p.9",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "ASUS defers speed and DIMM count to the CPU/Memory support list; no per-DPC speed table on spec page or manual. Board supports AMD EXPO (overclock, not guaranteed)."
+      },
+      "mrdimm": {
+        "value": null,
+        "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not listed."
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "population_rules": {
+        "value": {
+          "1": [
+            "A1"
+          ],
+          "2": [
+            "A1",
+            "E1"
+          ],
+          "4": [
+            "A1",
+            "B1",
+            "E1",
+            "F1"
+          ],
+          "6": [
+            "A1",
+            "B1",
+            "C1",
+            "E1",
+            "F1",
+            "G1"
+          ],
+          "8": "all A1-H1",
+          "rule": "same CAS latency; same vendor/date code recommended"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+        "locator": "PDF p.20, Recommended memory configurations",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Manual does not describe NUMA/NPS options."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIEX16(G5)_1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": "P0[0:15]",
+          "shares_with": null,
+          "atx_position": 1,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+        "locator": "PDF p.69, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_2",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": "P1[0:15]",
+          "shares_with": null,
+          "atx_position": 2,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+        "locator": "PDF p.69, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": "P2[0:15]",
+          "shares_with": null,
+          "atx_position": 3,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+        "locator": "PDF p.69, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_4",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": "P3[0:15]",
+          "shares_with": null,
+          "atx_position": 4,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+        "locator": "PDF p.69, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_5",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": "G1[0:15] (redriver)",
+          "shares_with": null,
+          "atx_position": 5,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+        "locator": "PDF p.69, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_6",
+          "mechanical": "x16",
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": "G0[0:7] (redriver)",
+          "shares_with": null,
+          "atx_position": 6,
+          "conditional": [],
+          "notes": "x16 slot in x8 mode"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+        "locator": "PDF p.69, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "PCIEX16(G5)_7",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": "G2[0:15] (redriver)",
+          "shares_with": null,
+          "atx_position": 7,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+        "locator": "PDF p.69, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M.2_1",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2242/2260/2280/22110",
+          "shares_with": null,
+          "notes": "root G3[4:7]"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+        "locator": "PDF p.69, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_2",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2242/2260/2280/22110",
+          "shares_with": null,
+          "notes": "root G3[8:11]"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+        "locator": "PDF p.69, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_3",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2242/2260/2280",
+          "shares_with": null,
+          "notes": "root G0[8:11]"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+        "locator": "PDF p.69, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M.2_4",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2242/2260/2280",
+          "shares_with": null,
+          "notes": "root G0[12:15]"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+        "locator": "PDF p.69, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "SlimSAS_1",
+          "connector": "SlimSAS x4",
+          "count": 1,
+          "lanes_each": 4,
+          "gen": 4,
+          "root": "chipset",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": "WRX90 GPP[0:3]; NVMe PCIe 4.0 x4"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+        "locator": "PDF p.69, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "SlimSAS_2",
+          "connector": "SlimSAS x4",
+          "count": 1,
+          "lanes_each": 4,
+          "gen": 4,
+          "root": "chipset",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": "WRX90 GPP[8:11]; NVMe PCIe 4.0 x4"
+        },
+        "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+        "locator": "PDF p.69, Appendix block diagram",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": "No slot/M.2 sharing: all 7 slots and 4 M.2 have dedicated CPU lanes (block diagram). Chipset (2x PCIe 4.0 x4 uplinks from CPU G3[0:3] and G3[12:15]) serves SlimSAS, SATA, USB.",
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+      "locator": "PDF p.69, Appendix block diagram",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": {
+        "PCIEX16(G5)_1": "x4+x4+x4+x4",
+        "PCIEX16(G5)_2": "x4+x4+x4+x4",
+        "PCIEX16(G5)_3": "x4+x4+x4+x4",
+        "PCIEX16(G5)_4": "x4+x4+x4+x4",
+        "PCIEX16(G5)_5": "x4+x4+x4+x4",
+        "PCIEX16(G5)_6": "x4+x4",
+        "PCIEX16(G5)_7": "x4+x4+x4+x4"
+      },
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+      "locator": "PDF p.22, PCIe bifurcation & M.2 settings table",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "Also ASUS FAQ 1037507."
+    },
+    "max_gpus_double_width": {
+      "value": 4,
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+      "locator": "PDF p.22, Recommended VGA configuration",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "ASUS recommended: 3-way slots 1/4/7; 4-way slots 1/3/5/7. Connect PCIE_8P_PWR when installing 2+ graphics cards (BIOS prompt otherwise)."
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "gpu_slot_gap_positions": {
+          "1->3": 2,
+          "3->5": 2,
+          "5->7": 2
+        }
+      },
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+      "locator": "PDF p.22",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "7 slots in 7 ATX positions inferred from 7-slot EEB layout and 4-way recommendation; pitch is ATX standard."
+    },
+    "networking": {
+      "value": [
+        "Intel X710 dual 10GbE",
+        "Realtek 1GbE dedicated BMC LAN"
+      ],
+      "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "ASPEED AST2600",
+      "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "power_connectors": {
+      "value": [
+        "24-pin ATX",
+        "2x 8-pin +12V CPU",
+        "2x 8-pin PCIe-to-CPU power",
+        "2x 8-pin PCIe power (PCIE_8P_PWR)"
+      ],
+      "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+      "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 17 fact(s). Record sampled in the 2026-12-03 spot check (SPOTCHECKS.md)."
+    },
+    {
+      "source_uri": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 21 fact(s). Record sampled in the 2026-12-03 spot check (SPOTCHECKS.md)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

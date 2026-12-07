@@ -1,0 +1,495 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asrock-rack-w890-ws",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "ASRock Rack W890 WS",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASRock Rack",
+    "model": "W890 WS",
+    "revision": null,
+    "segment": "workstation",
+    "platform": {
+      "value": "Intel Xeon 600 for Workstations LGA4710 / W890",
+      "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "LGA4710 (Socket E2)",
+      "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "Intel W890",
+      "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "Xeon 600 for workstations (690/670/650/630)"
+      ],
+      "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_tdp_max": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not in spec table excerpt."
+    },
+    "form_factor": {
+      "value": "CEB-like",
+      "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 304.8,
+        "d": 276.9
+      },
+      "unit": "mm",
+      "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 RDIMM / RDIMM-3DS / MRDIMM",
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 8,
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 8,
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Xeon 630 series: 4 channels (A,C,E,G)."
+      },
+      "dimms_per_channel": {
+        "value": 1,
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "max_capacity": {
+        "value": "RDIMM 128GB / 3DS 256GB / MRDIMM 64GB per DIMM",
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "Xeon 600 WS",
+            "dpc": 1,
+            "module": "RDIMM/3DS",
+            "ranks": "any",
+            "mt_s": 6400,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "Xeon 670/690 WS",
+            "dpc": 1,
+            "module": "MRDIMM",
+            "ranks": "any",
+            "mt_s": 8000,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Memory support is to be validated."
+      },
+      "mrdimm": {
+        "value": {
+          "mt_s": 8000,
+          "conditions": "Xeon 670/690 series only"
+        },
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "population_rules": {
+        "value": null,
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not transcribed."
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not described."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "SLOT7",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 1,
+          "conditional": [
+            {
+              "when": "Xeon 630 series",
+              "width": 0
+            }
+          ],
+          "notes": "PCIe 5.0/CXL 2.0 x16"
+        },
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Root CPU inferred (only M.2/MCIO3 marked [PCH]); position from 'SLOT7 close to CPU' numbering [inferred]."
+      },
+      {
+        "value": {
+          "id": "SLOT6",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 2,
+          "conditional": [],
+          "notes": "PCIe 5.0/CXL 2.0 x16"
+        },
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Root CPU inferred (only M.2/MCIO3 marked [PCH]); position from 'SLOT7 close to CPU' numbering [inferred]."
+      },
+      {
+        "value": {
+          "id": "SLOT5",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 3,
+          "conditional": [],
+          "notes": "PCIe 5.0/CXL 2.0 x16"
+        },
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Root CPU inferred (only M.2/MCIO3 marked [PCH]); position from 'SLOT7 close to CPU' numbering [inferred]."
+      },
+      {
+        "value": {
+          "id": "SLOT4",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 4,
+          "conditional": [
+            {
+              "when": "Xeon 630 series",
+              "width": 0
+            }
+          ],
+          "notes": "PCIe 5.0/CXL 2.0 x16"
+        },
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Root CPU inferred (only M.2/MCIO3 marked [PCH]); position from 'SLOT7 close to CPU' numbering [inferred]."
+      },
+      {
+        "value": {
+          "id": "SLOT3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 5,
+          "conditional": [
+            {
+              "when": "Xeon 630 series",
+              "width": 0
+            }
+          ],
+          "notes": "PCIe 5.0/CXL 2.0 x16"
+        },
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Root CPU inferred (only M.2/MCIO3 marked [PCH]); position from 'SLOT7 close to CPU' numbering [inferred]."
+      },
+      {
+        "value": {
+          "id": "SLOT2",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 6,
+          "conditional": [],
+          "notes": "PCIe 5.0/CXL 2.0 x16"
+        },
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Root CPU inferred (only M.2/MCIO3 marked [PCH]); position from 'SLOT7 close to CPU' numbering [inferred]."
+      },
+      {
+        "value": {
+          "id": "SLOT1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 7,
+          "conditional": [],
+          "notes": "PCIe 5.0/CXL 2.0 x16"
+        },
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "Root CPU inferred (only M.2/MCIO3 marked [PCH]); position from 'SLOT7 close to CPU' numbering [inferred]."
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M2_1",
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "chipset",
+          "cpu_socket": null,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_2",
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "chipset",
+          "cpu_socket": null,
+          "size": "2280/22110",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "mcio_slimsas": [
+      {
+        "value": {
+          "id": "MCIO (CPU)",
+          "connector": "MCIO x8",
+          "count": 2,
+          "lanes_each": 8,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "alt_modes": null,
+          "notes": "PCIe 5.0/CXL 2.0 x8"
+        },
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "MCIO (PCH)",
+          "connector": "MCIO x4",
+          "count": 1,
+          "lanes_each": 4,
+          "gen": 4,
+          "root": "chipset",
+          "cpu_socket": null,
+          "alt_modes": [
+            "4x SATA"
+          ],
+          "notes": null
+        },
+        "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+        "locator": "PDF p.11, 1.2 Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": "Xeon 630 series: only SLOT1, 2, 5, 6 supported; all 7 x16 with 650/670/690.",
+      "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not transcribed."
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated; 7 consecutive x16 slots → 4 double-width physically (SLOT7/5/3/1) with 650+ CPUs; with 630 only SLOT6/5/2/1 → 2 double-width [inference]."
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "gpu_slot_gap_positions": {
+          "SLOT7->SLOT5": 2,
+          "SLOT5->SLOT3": 2,
+          "SLOT3->SLOT1": 2
+        }
+      },
+      "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+      "locator": "PDF p.11, 1.2 Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "networking": {
+      "value": [
+        "2x 10GbE Intel E610",
+        "2x 1GbE Intel I210"
+      ],
+      "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+      "locator": "PDF p.12",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+      "locator": "PDF p.12",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No BMC in the W890 WS spec excerpt read."
+    },
+    "power_connectors": {
+      "value": [
+        "1x Micro-Fit 4-pin ATX PSU signal (24-pin adapter)",
+        "4x 8-pin ATX 12V"
+      ],
+      "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+      "locator": "PDF p.12",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://download.asrock.com/Manual/W890%20WS.pdf",
+      "https://www.asrockrack.com/general/productdetail.asp?Model=W890%20WS"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://download.asrock.com/Manual/W890%20WS.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 36 fact(s)."
+    },
+    {
+      "source_uri": "https://www.asrockrack.com/general/productdetail.asp?Model=W890%20WS",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Listed as a record source on 2026-12-03; no single fact cites it."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

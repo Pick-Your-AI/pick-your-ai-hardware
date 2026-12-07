@@ -1,0 +1,362 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "asrock-x670e-taichi",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "ASRock X670E Taichi",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "ASRock",
+    "model": "X670E Taichi",
+    "revision": "unspecified",
+    "segment": "consumer-desktop",
+    "manual": {
+      "value": "ASRock X670E Taichi User Manual (English)",
+      "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "vendor user manual used as primary source"
+    },
+    "socket": {
+      "value": "AM5",
+      "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "unit": "count",
+      "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "AMD X670E (spec table writes 'AMD X670'; dual Promontory 21 per block diagram)",
+      "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": "AMD Ryzen 7000 series (manual edition); later CPUs via CPU support list",
+      "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "form_factor": {
+      "value": "EATX",
+      "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 267
+      },
+      "unit": "mm",
+      "source_uri": "https://www.asrock.com/mb/AMD/X670E%20Taichi/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "12.0 in x 10.5 in, 30.5 cm x 26.7 cm"
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 UDIMM",
+        "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 4,
+        "unit": "count",
+        "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 2,
+        "unit": "count",
+        "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "DIMM slots / channels as stated in the manual"
+      },
+      "max_capacity": {
+        "value": 192,
+        "unit": "GB",
+        "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "dimms": null,
+            "dpc": null,
+            "ranks": null,
+            "mt_s": 7800,
+            "oc": true,
+            "cpu": "Ryzen 7000"
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "ASRock states only the maximum overclocked rate; no DIMM-count/rank table in this manual"
+      },
+      "ecc": {
+        "value": "non-ECC unbuffered only",
+        "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "manual lists non-ECC un-buffered memory only"
+      },
+      "population_rules": {
+        "value": "Recommended Memory Configuration table for 1/2/4 DIMMs (graphic, slots A1/A2/B1/B2); dual channel needs identical pairs; dual channel cannot be activated with one or three modules",
+        "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+        "locator": "p.27",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "manual p.27 also lists first-boot memory training times: 2x16GB 90 s, 2x32GB 150 s, 4x16GB 170 s, 4x32GB 315 s"
+      }
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIE1",
+          "mechanical": 16,
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCIE2"
+          ],
+          "notes": "",
+          "conditional": [
+            {
+              "when": "PCIE2 in use",
+              "lanes": 8
+            }
+          ],
+          "atx_position": 3,
+          "layout_offset_from_bottom_edge_mm": 101.3
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download.asrock.com/Manual/X670E%20Taichi.pdf p.11); inferred"
+      },
+      {
+        "value": {
+          "id": "PCIE2",
+          "mechanical": 16,
+          "electrical_lanes": 8,
+          "gen": 5,
+          "root": "CPU",
+          "root_port": null,
+          "shares_with": [
+            "PCIE1"
+          ],
+          "notes": "x0/x8 via PCIe switch + redriver (block diagram)",
+          "conditional": [],
+          "atx_position": 6,
+          "layout_offset_from_bottom_edge_mm": 40.4
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+        "locator": "p.6",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "atx_position measured from manual layout drawing (https://download.asrock.com/Manual/X670E%20Taichi.pdf p.11); inferred"
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M2_1",
+          "gen": 5,
+          "electrical_lanes": 4,
+          "root": "CPU",
+          "size": "2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_2",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2230-22110",
+          "shares_with": [
+            "SATA3_A1"
+          ],
+          "notes": "SATA-type M.2 disables SATA3_A1"
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_3",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2_4",
+          "gen": 4,
+          "electrical_lanes": 4,
+          "root": "chipset",
+          "size": "2280",
+          "shares_with": [],
+          "notes": ""
+        },
+        "unit": "lanes",
+        "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+        "locator": "p.8",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "lane_sharing": {
+      "value": [
+        "Single card PCIE1 Gen5 x16; two cards Gen5 x8/x8"
+      ],
+      "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+      "locator": "p.38",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bifurcation": {
+      "value": "x16 or x8/x8 (PCIE1/PCIE2)",
+      "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "positions": {
+          "PCIE1": 3,
+          "PCIE2": 6
+        },
+        "gpu_slot_gap_positions": {
+          "PCIE1->PCIE2": 3
+        },
+        "gap_mm": {
+          "PCIE1->PCIE2": 61.0
+        }
+      },
+      "unit": "mm",
+      "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+      "locator": "p.11",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "slot positions counted on the manual's to-scale layout drawing; ATX pitch 0.8 in = 20.32 mm; a card of N slots fits above the next slot if gap >= N"
+    },
+    "max_gpus_double_width": {
+      "value": 2,
+      "unit": "count",
+      "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+      "locator": "p.11",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "x16-mechanical slots with >=2-position spacing: PCIE1@pos3(CPU x16 max), PCIE2@pos6(CPU x8 max); 2 of them CPU-attached; a dual-slot card in position 7 needs an 8-slot case; electrical width per slot_conditional table"
+    },
+    "networking": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "not transcribed"
+    },
+    "bmc": {
+      "value": null,
+      "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+      "locator": "p.6",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "no BMC listed in the specifications summary"
+    },
+    "power_connectors": {
+      "value": {
+        "atx_24pin": 1,
+        "eps_8pin": 2,
+        "eps_4pin": 0,
+        "pcie_aux": 0
+      },
+      "unit": "count",
+      "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+      "locator": "p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "2 x 8-pin 12V (Hi-Density)"
+    },
+    "price": {
+      "value": null,
+      "unit": "USD",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "ASRock has no direct store; no MSRP found"
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://download.asrock.com/Manual/X670E%20Taichi.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 26 fact(s)."
+    },
+    {
+      "source_uri": "https://www.asrock.com/mb/AMD/X670E%20Taichi/index.asp#Specification",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

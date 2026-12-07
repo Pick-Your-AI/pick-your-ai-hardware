@@ -1,0 +1,388 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "gigabyte-trx50-aero-d",
+  "kind": "motherboard",
+  "tier": "T2",
+  "name": "Gigabyte TRX50 AERO D",
+  "version": "2026-12-03",
+  "spec": {
+    "vendor": "Gigabyte",
+    "model": "TRX50 AERO D",
+    "revision": null,
+    "segment": "workstation",
+    "platform": {
+      "value": "AMD Threadripper sTR5 / TRX50",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+      "locator": "PDF p.8, Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "socket": {
+      "value": "sTR5",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+      "locator": "PDF p.8, Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "sockets_count": {
+      "value": 1,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+      "locator": "PDF p.8, Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "chipset": {
+      "value": "AMD TRX50",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+      "locator": "PDF p.8, Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_support": {
+      "value": [
+        "Ryzen Threadripper PRO 9000 WX",
+        "Ryzen Threadripper 9000",
+        "Ryzen Threadripper PRO 7000 WX",
+        "Ryzen Threadripper 7000"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+      "locator": "PDF p.8, Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "cpu_tdp_max": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+      "locator": "PDF p.8, Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated."
+    },
+    "form_factor": {
+      "value": "E-ATX",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+      "locator": "PDF p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "dimensions_mm": {
+      "value": {
+        "w": 305,
+        "d": 264
+      },
+      "unit": "mm",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+      "locator": "PDF p.10",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "30.5 x 26.4 cm."
+    },
+    "memory": {
+      "type": {
+        "value": "DDR5 ECC RDIMM / RDIMM-3DS",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+        "locator": "PDF p.8, Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimm_slots": {
+        "value": 4,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+        "locator": "PDF p.8, Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "channels_per_socket": {
+        "value": 4,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+        "locator": "PDF p.8, Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "dimms_per_channel": {
+        "value": 1,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+        "locator": "PDF p.8, Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "4 slots, quad channel."
+      },
+      "max_capacity": {
+        "value": "1TB (512GB per DIMM)",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+        "locator": "PDF p.8, Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "speed_by_population": {
+        "value": [
+          {
+            "cpu": "Threadripper 7000/9000",
+            "dpc": 1,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 5200,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          }
+        ],
+        "unit": "MT/s",
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+        "locator": "PDF p.8, Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "'DDR5 5200/4800 MT/s ECC Registered'; EXPO/XMP supported (overclock, not guaranteed); see Memory Support List."
+      },
+      "mrdimm": {
+        "value": null,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+        "locator": "PDF p.8, Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not listed."
+      },
+      "ecc": {
+        "value": true,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+        "locator": "PDF p.8, Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "population_rules": {
+        "value": null,
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "Not transcribed."
+      }
+    },
+    "numa_notes": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not described."
+    },
+    "pcie_slots": [
+      {
+        "value": {
+          "id": "PCIEX16_1",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 1,
+          "conditional": [],
+          "notes": "Install single GPU here; slot supports a graphics card or NVMe SSD"
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+        "locator": "PDF p.8, Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Positions from layout label y-coordinates (296/360/405 pt) [inferred]."
+      },
+      {
+        "value": {
+          "id": "PCIEX16_2",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 4,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+        "locator": "PDF p.8, Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position inferred from layout coordinates."
+      },
+      {
+        "value": {
+          "id": "PCIEX16_3",
+          "mechanical": "x16",
+          "electrical_lanes": 16,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": 1,
+          "root_port": null,
+          "shares_with": null,
+          "atx_position": 6,
+          "conditional": [],
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+        "locator": "PDF p.8, Product Specifications",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "Position inferred from layout coordinates."
+      }
+    ],
+    "m2_slots": [
+      {
+        "value": {
+          "id": "M2C_CPU",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "25110/2280",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+        "locator": "PDF p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2A_CPU",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "22110/2280",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+        "locator": "PDF p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2B_CPU",
+          "electrical_lanes": 4,
+          "gen": 5,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "22110/2280",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+        "locator": "PDF p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      {
+        "value": {
+          "id": "M2D_CPU",
+          "electrical_lanes": 4,
+          "gen": 4,
+          "root": "CPU",
+          "cpu_socket": null,
+          "size": "2280",
+          "shares_with": null,
+          "notes": null
+        },
+        "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+        "locator": "PDF p.9",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      }
+    ],
+    "mcio_slimsas": [],
+    "lane_sharing": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+      "locator": "PDF p.8, Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No sharing footnotes in spec."
+    },
+    "bifurcation": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not transcribed."
+    },
+    "max_gpus_double_width": {
+      "value": null,
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+      "locator": "PDF p.8, Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "Not stated as a count. Three x16 slots at positions 1,4,6 [inferred] fit three double-width cards physically (third card on Gen4 x16) [inference]."
+    },
+    "slot_spacing": {
+      "value": {
+        "pitch_mm": 20.32,
+        "gpu_slot_gap_positions": {
+          "PCIEX16_1->PCIEX16_2": 3,
+          "PCIEX16_2->PCIEX16_3": 2
+        }
+      },
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+      "locator": "PDF p.4, layout label coordinates",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "networking": {
+      "value": [
+        "Marvell AQtion AQC113C 10GbE",
+        "Realtek 2.5GbE",
+        "Qualcomm Wi-Fi 7 QCNCM865 + BT 5.3"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+      "locator": "PDF p.8, Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "bmc": {
+      "value": "None",
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+      "locator": "PDF p.8, Product Specifications",
+      "checked_at": "2026-12-03",
+      "basis": "inferred",
+      "note": "No BMC listed."
+    },
+    "power_connectors": {
+      "value": [
+        "1x 24-pin ATX",
+        "2x 8-pin ATX 12V"
+      ],
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+      "locator": "PDF p.9",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "price": {
+      "value": null,
+      "checked_at": "2026-12-03",
+      "basis": "unknown",
+      "note": "No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task)."
+    },
+    "sources": [
+      "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+      "https://www.gigabyte.com/Motherboard/TRX50-AERO-D-rev-10"
+    ]
+  },
+  "provenance": [
+    {
+      "source_uri": "https://download.gigabyte.com/FileList/Manual/mb_manual_trx50-aero-d_1004_e.pdf",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 32 fact(s)."
+    },
+    {
+      "source_uri": "https://www.gigabyte.com/Motherboard/TRX50-AERO-D-rev-10",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Listed as a record source on 2026-12-03; no single fact cites it."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

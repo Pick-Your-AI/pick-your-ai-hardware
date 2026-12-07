@@ -10,6 +10,12 @@ The hardware catalog behind Pick Your AI: GPUs and other accelerators, PC parts,
 - **Here:** hardware records and research: accelerators across vendors, PC build parts (CPU, motherboard, RAM, power supply, case and cooling), prebuilt systems, retail prices and GPU-hour rates, and measurements linked to hardware.
 - **Not here:** the shared data contract. Component types and their fields stay in [pick-your-ai-research](https://github.com/Pick-Your-AI/pick-your-ai-research) (`contracts/v1`), and changes go through research #40. The database design is in [pick-your-ai-schema](https://github.com/Pick-Your-AI/pick-your-ai-schema).
 
+## Data
+
+- [`catalog/proposed/`](catalog/proposed/README.md): draft records for kinds the contract does not have yet (`cpu`, `motherboard`, `system`, `gpu`, `psu`, `memory_module`, `chassis`, `cooler`, `storage`, `offer`, `build`), one JSON file per item. Each stated fact carries its source URL and check date; unknowns are marked `unknown`, not guessed. Not v1 catalog items; see #45.
+- Large or raw source material (manual PDFs, page captures, bulk samples) is kept out of git. It will go to external object storage (Cloudflare R2); records cite the vendor URL.
+- Check: `python scripts/validate_proposed.py` and `python scripts/check_builds.py` (both run in CI; the second recomputes the reference builds and asserts the build-model fixtures).
+
 ## Open work
 
 Tracked in internal-discussion:

@@ -1,0 +1,125 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "b10-dgx-spark",
+  "kind": "build",
+  "tier": "T2",
+  "name": "NVIDIA DGX Spark (GB10, 128 GB unified, 4 TB)",
+  "version": "2026-12-03",
+  "spec": {
+    "title": "NVIDIA DGX Spark (GB10, 128 GB unified, 4 TB)",
+    "covers": "GB10 / DGX Spark",
+    "build_kind": "prebuilt",
+    "settings": {
+      "class": "desktop"
+    },
+    "parts": {
+      "system": "nvidia-dgx-spark",
+      "soc": null
+    },
+    "requirements": [],
+    "notes": "",
+    "system_facts": {
+      "unified_memory_gb": {
+        "value": 128,
+        "unit": "GB",
+        "source_uri": "https://marketplace.nvidia.com/en-us/enterprise/personal-ai-supercomputers/dgx-spark/",
+        "locator": "'128GB coherent unified memory'",
+        "checked_at": "2026-12-02",
+        "basis": "published",
+        "note": "via onprem-hardware.json; docs.nvidia.com lists 128 GB shared"
+      },
+      "memory_bandwidth_gbs": {
+        "value": 273,
+        "unit": "GB/s",
+        "source_uri": "https://docs.nvidia.com/dgx/dgx-spark/hardware.html",
+        "checked_at": "2026-12-02",
+        "basis": "published",
+        "note": "as cited in BUILD_MODEL.md section 3"
+      },
+      "gpu_allocatable_max_gb": {
+        "value": null,
+        "unit": "GB",
+        "source_uri": "https://docs.nvidia.com/dgx/dgx-spark/hardware.html",
+        "checked_at": "2026-12-02",
+        "basis": "unknown",
+        "note": "no separate GPU cap published; CUDA allocations come from the same 128 GB"
+      },
+      "psu_w": {
+        "value": 240,
+        "unit": "W",
+        "source_uri": "https://docs.nvidia.com/dgx/dgx-spark/hardware.html",
+        "checked_at": "2026-12-02",
+        "basis": "published",
+        "note": "external supply; GB10 TDP 140 W (via onprem-hardware.json)"
+      }
+    },
+    "derived": {
+      "memory": {
+        "kind": "unified",
+        "capacity_gb": 128,
+        "peak_bandwidth_gbs": 273,
+        "derivation": "vendor-stated 273 GB/s"
+      },
+      "accelerator_memory": {
+        "dedicated_vram_gb": 0,
+        "per_gpu_vram_gb": [],
+        "unified_pool_gb": 128,
+        "gpu_allocatable_max_gb": null,
+        "host_ram_gb": 0,
+        "total_memory_gb": 128,
+        "derivation": "one 128 GB pool shared by CPU and GPU, counted once"
+      },
+      "power": {
+        "psu_w": 240,
+        "note": "vendor-integrated power path"
+      }
+    },
+    "validity": {
+      "status": "valid",
+      "reasons": [],
+      "unknowns": [
+        {
+          "name": "GPU-allocatable share of the unified pool (runtime/BIOS dependent; not published as a fixed cap)",
+          "blocks": false
+        }
+      ],
+      "warnings": [],
+      "requirements": []
+    },
+    "price": {
+      "status": "complete",
+      "currency": "USD",
+      "total": 6950,
+      "known_subtotal": 6950,
+      "missing": [],
+      "lines": [
+        {
+          "item": "system",
+          "ref": "nvidia-dgx-spark",
+          "qty": 1,
+          "unit_usd": 6950.0,
+          "price_type": "offer",
+          "source_uri": "https://marketplace.nvidia.com/en-us/enterprise/personal-ai-supercomputers/dgx-spark/",
+          "checked_at": "2026-12-02",
+          "availability": null
+        }
+      ]
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://marketplace.nvidia.com/en-us/enterprise/personal-ai-supercomputers/dgx-spark/",
+      "checked_at": "2026-12-02",
+      "verification_status": "unverified",
+      "notes": "cited by 1 system fact(s)"
+    },
+    {
+      "source_uri": "https://docs.nvidia.com/dgx/dgx-spark/hardware.html",
+      "checked_at": "2026-12-02",
+      "verification_status": "unverified",
+      "notes": "cited by 3 system fact(s)"
+    }
+  ],
+  "updated_at": "2026-12-03"
+}
