@@ -1,0 +1,27 @@
+name: Validate accelerator vendor records
+
+on:
+  pull_request:
+    paths:
+      - "catalog/accelerator-vendors/**"
+      - "scripts/validate_accelerator_vendors.py"
+      - "tests/test_accelerator_vendors.py"
+      - ".github/workflows/accelerator-vendors.yml"
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  accelerator-vendors:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate records, crosswalk and v1 projections
+        run: python scripts/validate_accelerator_vendors.py
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v

@@ -1,0 +1,197 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "nvidia-jetson-agx-orin-64gb",
+  "kind": "accelerator",
+  "tier": "T2",
+  "name": "NVIDIA Jetson AGX Orin 64GB module",
+  "version": "2026-12-03",
+  "description": "The Jetson AGX Orin Developer Kit contains a module of this family (system kind, #45).",
+  "spec": {
+    "vendor": "NVIDIA",
+    "model_name": "Jetson AGX Orin 64GB",
+    "accelerator_type": "gpu",
+    "physical_form": "som_module",
+    "memory_kind": "unified",
+    "shared_pool": {
+      "owner": {
+        "repo": "pick-your-ai-hardware",
+        "kind": "accelerator",
+        "id": "nvidia-jetson-agx-orin-64gb"
+      },
+      "counted_in_owner": false,
+      "capacity_gb_options": {
+        "value": [
+          64
+        ],
+        "unit": "GB",
+        "source_uri": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+        "locator": "Technical specifications, Memory, '64GB 256-bit LPDDR5 204.8GB/s'",
+        "checked_at": "2026-12-03",
+        "basis": "published",
+        "note": "module memory shared by the Arm CPU, GPU and other engines; carrier boards and developer kits must not add it again"
+      },
+      "gpu_allocatable_max_gb": {
+        "value": null,
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "NVIDIA publishes no GPU allocation limit"
+      }
+    },
+    "memory_bus_bits": {
+      "value": 256,
+      "source_uri": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+      "locator": "Technical specifications, Memory, '64GB 256-bit LPDDR5 204.8GB/s'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_bandwidth_gbs": {
+      "value": 204.8,
+      "unit": "GB/s",
+      "source_uri": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+      "locator": "Technical specifications, Memory, '64GB 256-bit LPDDR5 204.8GB/s'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "peak_compute": {
+      "value": [
+        {
+          "precision": "int8",
+          "tops": 275,
+          "sparse": true,
+          "scope": "GPU + DLA"
+        },
+        {
+          "precision": "int8",
+          "tops": 85,
+          "sparse": false,
+          "scope": "GPU Tensor"
+        },
+        {
+          "precision": "fp16",
+          "tflops": 43,
+          "sparse": false,
+          "scope": "GPU Tensor"
+        },
+        {
+          "precision": "fp32",
+          "tflops": 5.3,
+          "scope": "CUDA cores"
+        }
+      ],
+      "source_uri": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+      "locator": "Jetson Orin Compute Comparison table",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "columns read from the page table; NVIDIA gives no separate 64GB module datasheet on this page"
+    },
+    "gpu": {
+      "value": {
+        "architecture": "Ampere",
+        "cuda_cores": 2048,
+        "tensor_cores": 64
+      },
+      "source_uri": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+      "locator": "Technical specifications, GPU",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "module_power_w": {
+      "value": {
+        "min": 15,
+        "max": 60
+      },
+      "source_uri": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+      "locator": "Technical specifications, Power",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "configurable power modes"
+    },
+    "backends": {
+      "value": [
+        "cuda"
+      ],
+      "source_uri": "https://developer.nvidia.com/embedded/jetpack",
+      "locator": "JetPack page, CUDA in the JetPack 7 stack for Jetson Thor and Orin",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "lifecycle": {
+      "value": "active",
+      "source_uri": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+      "locator": "current product page",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "precision_assessment": {
+      "fp32": {
+        "value": "supported",
+        "source_uri": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+        "locator": "Compute Comparison, CUDA '5.3 FP32 TFLOPs'",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "tf32": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "no figure or statement for this format on the Orin page"
+      },
+      "bf16": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "no figure or statement for this format on the Orin page"
+      },
+      "fp16": {
+        "value": "supported",
+        "source_uri": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+        "locator": "Compute Comparison, GPU Tensor 'DENSE FP16 TFLOPs'",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "fp8": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "no figure or statement for this format on the Orin page"
+      },
+      "int8": {
+        "value": "supported",
+        "source_uri": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+        "locator": "Compute Comparison, 'SPARSE INT8 TOPS'",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "int4": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "no figure or statement for this format on the Orin page"
+      }
+    },
+    "v1_projection": {
+      "eligible": false,
+      "blockers": [
+        "unified memory: v1 vram_gb means dedicated device memory and has no shared-pool field (#46)",
+        "precision list not settled by a published source: tf32, bf16, fp8, int4 (frozen evaluator treats omission as unsupported)"
+      ],
+      "spec": null
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 10 fact(s)."
+    },
+    {
+      "source_uri": "https://developer.nvidia.com/embedded/jetpack",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 1 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}

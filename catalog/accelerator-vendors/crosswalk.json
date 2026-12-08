@@ -1,0 +1,262 @@
+{
+  "description": "Maps each accelerator record to identities in other Pick Your AI sources. same_device: the external record describes this exact device. contains_device: the external record is a system or builder option that contains this device; it must reference this record, not restate its specs. owns_shared_pool: the external record owns the unified memory pool this accelerator shares. related_note: research context only.",
+  "sources": {
+    "hardware_pr2": "https://github.com/Pick-Your-AI/pick-your-ai-hardware/pull/2 at 27969803ab491435f59d1fb87a26ff5d9edea21d (catalog/proposed/<kind>/<id>.json)",
+    "website_pr365": "https://github.com/Pick-Your-AI/pick-your-ai-website/pull/365 at c920729b48b5c2c664f97e90a70829f09976bc5e",
+    "research_main": "https://github.com/Pick-Your-AI/pick-your-ai-research at 01608126652bd67bafd61763039a2e2d9ffaf8e1",
+    "research_pr533": "https://github.com/Pick-Your-AI/pick-your-ai-research/pull/533 at 9e5f8c17e4414f6eb44e86a830aa2fb99d701159"
+  },
+  "records": [
+    {
+      "id": "amd-radeon-ai-pro-r9700",
+      "links": []
+    },
+    {
+      "id": "amd-radeon-rx-9070-xt",
+      "links": []
+    },
+    {
+      "id": "amd-instinct-mi355x",
+      "links": [
+        {
+          "source": "research_main",
+          "external_id": "amd-mi300x",
+          "relation": "related_note",
+          "note": "previous-generation AMD module, note-only in gpu-compute.md since the 2026-10-18 precision correction; not recreated here"
+        }
+      ]
+    },
+    {
+      "id": "amd-radeon-8060s-ryzen-ai-max-395",
+      "links": [
+        {
+          "source": "hardware_pr2",
+          "external_id": "cpu/amd-ryzen-ai-max-395",
+          "relation": "owns_shared_pool",
+          "note": "SoC record owns the 128 GB pool and CPU facts"
+        },
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/gmktec-evo-x2-128gb-1tb",
+          "relation": "contains_device"
+        },
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/gmktec-evo-x2-128gb-2tb-zai",
+          "relation": "contains_device"
+        },
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/gmktec-evo-x2-128gb-2tb",
+          "relation": "contains_device"
+        },
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/gmktec-evo-x2-64gb-1tb",
+          "relation": "contains_device"
+        },
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/minisforum-ms-s1-max-128gb-2tb",
+          "relation": "contains_device"
+        },
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/minisforum-ms-s1-max-128gb-4tb",
+          "relation": "contains_device"
+        },
+        {
+          "source": "website_pr365",
+          "external_id": "demo/voice-builder/catalog.json#hardware/strixhalo",
+          "relation": "contains_device",
+          "note": "builder option 'Mini PC · Ryzen AI Max+ 395', unifiedGb 128, gpuShare 0.75"
+        },
+        {
+          "source": "research_pr533",
+          "external_id": "research/T2-infrastructure/measurements/ryzen-ai-max-395-llamacpp-2026-10-06.json",
+          "relation": "related_note",
+          "note": "unverified contributor measurements (Vulkan, MS-S1 MAX); stays note-only"
+        }
+      ]
+    },
+    {
+      "id": "apple-m5-max-40c-gpu",
+      "links": [
+        {
+          "source": "hardware_pr2",
+          "external_id": "cpu/apple-m5-max-18c-40g",
+          "relation": "owns_shared_pool"
+        },
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/apple-mac-studio-m5max-18c-40g-48gb",
+          "relation": "contains_device"
+        },
+        {
+          "source": "website_pr365",
+          "external_id": "demo/voice-builder/catalog.json#hardware/m5max",
+          "relation": "contains_device",
+          "note": "MacBook Pro M5 Max 40-core GPU, 128 GB"
+        }
+      ]
+    },
+    {
+      "id": "apple-m5-ultra-80c-gpu",
+      "links": [
+        {
+          "source": "hardware_pr2",
+          "external_id": "cpu/apple-m5-ultra-36c-80g",
+          "relation": "owns_shared_pool"
+        },
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/apple-mac-studio-m5ultra-36c-80g",
+          "relation": "contains_device"
+        },
+        {
+          "source": "website_pr365",
+          "external_id": "demo/voice-builder/catalog.json#hardware/studiom5u",
+          "relation": "related_note",
+          "note": "builder option does not pin the GPU core count; the 64-core base (hardware PR #2 cpu/apple-m5-ultra-30c-64g) has no accelerator record yet"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-gb10-gpu",
+      "links": [
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/nvidia-dgx-spark",
+          "relation": "contains_device"
+        },
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/asus-ascent-gx10-90ms0371-m000h0",
+          "relation": "contains_device"
+        },
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/dell-pro-precision-gb10-fcm1253-128gb-2tb",
+          "relation": "contains_device"
+        },
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/hp-zgx-nano-g1n-128gb-2tb",
+          "relation": "contains_device"
+        },
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/hp-zgx-nano-g1n-128gb-4tb",
+          "relation": "contains_device"
+        },
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/msi-edgexpert-014us",
+          "relation": "contains_device"
+        },
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/msi-edgexpert-015us",
+          "relation": "contains_device"
+        },
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/msi-edgexpert-02skus",
+          "relation": "contains_device"
+        },
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/msi-edgexpert-101kus",
+          "relation": "contains_device"
+        },
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/msi-edgexpert-12sus",
+          "relation": "contains_device"
+        },
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/msi-edgexpert-13sus",
+          "relation": "contains_device"
+        },
+        {
+          "source": "hardware_pr2",
+          "external_id": "system/puget-ai-dev-gb10-edgexpert",
+          "relation": "contains_device"
+        },
+        {
+          "source": "website_pr365",
+          "external_id": "demo/voice-builder/offers/onprem.json#systems/nvidia-dgx-spark",
+          "relation": "contains_device",
+          "note": "authoritative DGX Spark system record (price, power)"
+        },
+        {
+          "source": "website_pr365",
+          "external_id": "demo/voice-builder/catalog.json#hardware/dgxspark",
+          "relation": "contains_device"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-jetson-agx-thor-t5000",
+      "links": []
+    },
+    {
+      "id": "nvidia-jetson-agx-orin-64gb",
+      "links": []
+    },
+    {
+      "id": "nvidia-jetson-orin-nano-8gb",
+      "links": []
+    },
+    {
+      "id": "intel-arc-pro-b60",
+      "links": []
+    },
+    {
+      "id": "intel-arc-b580",
+      "links": []
+    },
+    {
+      "id": "intel-gaudi-3-hl-338",
+      "links": []
+    },
+    {
+      "id": "hailo-10h-m2",
+      "links": [
+        {
+          "source": "research_main",
+          "external_id": "research/T2-infrastructure/edge-attachable-accelerators.md",
+          "relation": "related_note",
+          "note": "prior edge evidence; this record supplies the catalog shape that note proposed"
+        }
+      ]
+    },
+    {
+      "id": "asus-ugen300-usb-8g",
+      "links": [
+        {
+          "source": "research_main",
+          "external_id": "research/T2-infrastructure/edge-attachable-accelerators.md",
+          "relation": "related_note",
+          "note": "prior edge evidence; this record supplies the catalog shape that note proposed"
+        }
+      ]
+    },
+    {
+      "id": "hailo-8-m2",
+      "links": []
+    },
+    {
+      "id": "google-coral-usb-accelerator",
+      "links": [
+        {
+          "source": "research_main",
+          "external_id": "research/T2-infrastructure/edge-attachable-accelerators.md",
+          "relation": "related_note",
+          "note": "prior edge evidence; this record supplies the catalog shape that note proposed"
+        }
+      ]
+    }
+  ]
+}

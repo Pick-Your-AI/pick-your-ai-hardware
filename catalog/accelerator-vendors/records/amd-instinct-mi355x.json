@@ -1,0 +1,208 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "id": "amd-instinct-mi355x",
+  "kind": "accelerator",
+  "tier": "T2",
+  "name": "AMD Instinct MI355X",
+  "version": "2026-12-03",
+  "description": "Successor to amd-mi300x, which research gpu-compute.md keeps note-only for the same incomplete-precision reason; MI300X is not recreated here.",
+  "spec": {
+    "vendor": "AMD",
+    "model_name": "Instinct MI355X",
+    "accelerator_type": "gpu",
+    "physical_form": "oam_module",
+    "memory_kind": "dedicated",
+    "memory_gb": {
+      "value": 288,
+      "unit": "GB",
+      "source_uri": "https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html",
+      "locator": "Memory, size / type",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "HBM3E"
+    },
+    "memory_type": {
+      "value": "HBM3E",
+      "source_uri": "https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html",
+      "locator": "Memory",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "memory_bandwidth_gbs": {
+      "value": 8000,
+      "unit": "GB/s",
+      "source_uri": "https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html",
+      "locator": "Memory, peak bandwidth '8 TB/s'",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "host_interface": {
+      "value": {
+        "bus": "pcie",
+        "gen": 5,
+        "lanes": 16,
+        "fabric": "7 Infinity Fabric links at 144 GB/s"
+      },
+      "source_uri": "https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html",
+      "locator": "Board specifications",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "board_power_w": {
+      "value": 1400,
+      "unit": "W",
+      "source_uri": "https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html",
+      "locator": "Board specifications, TBP",
+      "checked_at": "2026-12-03",
+      "basis": "published",
+      "note": "MI350X is a separate 1000 W passive OAM part"
+    },
+    "peak_compute": {
+      "value": [
+        {
+          "precision": "mxfp4",
+          "pflops": 10.1
+        },
+        {
+          "precision": "fp8",
+          "pflops": 5,
+          "sparse": false
+        },
+        {
+          "precision": "bf16",
+          "pflops": 2.5,
+          "sparse": false
+        },
+        {
+          "precision": "fp16",
+          "pflops": 2.5,
+          "sparse": false
+        },
+        {
+          "precision": "fp32",
+          "tflops": 157.3
+        },
+        {
+          "precision": "int8",
+          "pops": 5,
+          "sparse": false
+        }
+      ],
+      "source_uri": "https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html",
+      "locator": "AI performance rows",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "architecture": {
+      "value": "CDNA 4, 256 CUs",
+      "source_uri": "https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html",
+      "locator": "Product basics",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "launch": {
+      "value": "2025-06-12",
+      "source_uri": "https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html",
+      "locator": "Product Basics, launch date",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "rocm_target": {
+      "value": "gfx950",
+      "source_uri": "https://rocm.docs.amd.com/projects/install-on-linux/en/latest/reference/system-requirements.html",
+      "locator": "supported GPUs table, MI350 series",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "backends": {
+      "value": [
+        "rocm"
+      ],
+      "source_uri": "https://rocm.docs.amd.com/projects/install-on-linux/en/latest/reference/system-requirements.html",
+      "locator": "supported GPUs table, gfx950",
+      "checked_at": "2026-12-03",
+      "basis": "published"
+    },
+    "lifecycle": {
+      "value": "active",
+      "source_uri": "https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html",
+      "locator": "current product page",
+      "checked_at": "2026-12-03",
+      "basis": "inferred"
+    },
+    "precision_assessment": {
+      "fp32": {
+        "value": "supported",
+        "source_uri": "https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html",
+        "locator": "FP32 matrix/vector TFLOPs",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "tf32": {
+        "value": "supported",
+        "source_uri": "https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html",
+        "locator": "footnote '*TF32 support through software emulation'",
+        "checked_at": "2026-12-03",
+        "basis": "inferred",
+        "note": "conflict: the product page says software emulation while the ROCm precision page marks CDNA4 matrix tf32 supported; left unsettled"
+      },
+      "bf16": {
+        "value": "supported",
+        "source_uri": "https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html",
+        "locator": "BF16 matrix PFLOPs",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "fp16": {
+        "value": "supported",
+        "source_uri": "https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html",
+        "locator": "FP16 matrix PFLOPs",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "fp8": {
+        "value": "supported",
+        "source_uri": "https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html",
+        "locator": "OCP-FP8 (E5M2, E4M3) PFLOPs",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "int8": {
+        "value": "supported",
+        "source_uri": "https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html",
+        "locator": "INT8 matrix POPs",
+        "checked_at": "2026-12-03",
+        "basis": "published"
+      },
+      "int4": {
+        "value": "unstated",
+        "checked_at": "2026-12-03",
+        "basis": "unknown",
+        "note": "not stated on the product page or in the CDNA4 precision tables"
+      }
+    },
+    "v1_projection": {
+      "eligible": false,
+      "blockers": [
+        "precision list not settled by a published source: tf32, int4 (frozen evaluator treats omission as unsupported)"
+      ],
+      "spec": null
+    }
+  },
+  "provenance": [
+    {
+      "source_uri": "https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 15 fact(s)."
+    },
+    {
+      "source_uri": "https://rocm.docs.amd.com/projects/install-on-linux/en/latest/reference/system-requirements.html",
+      "checked_at": "2026-12-03",
+      "verification_status": "unverified",
+      "notes": "Official manufacturer source, read by hand; cited by 2 fact(s)."
+    }
+  ],
+  "updated_at": "2026-12-03"
+}
