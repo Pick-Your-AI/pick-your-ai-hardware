@@ -1,0 +1,695 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pick-Your-AI/pick-your-ai-hardware/pc-compatibility/compat-fields.vnext.schema.json",
+  "title": "Proposed typed PC compatibility block (vNext, not contracts/v1)",
+  "description": "A derived `compat` object for the proposed PC part kinds. It holds canonical ids and plain numbers generated from the sourced facts of a record (never hand-entered), so compatibility rules compare typed values instead of vendor text. Every value is nullable; a null value must appear in `unresolved` with the raw text and the reason. Canonical ids come from vocab.json.",
+  "type": "object",
+  "required": [
+    "kind",
+    "item_ref",
+    "unresolved"
+  ],
+  "properties": {
+    "kind": {
+      "enum": [
+        "cpu",
+        "motherboard",
+        "memory_module",
+        "cooler",
+        "chassis",
+        "psu",
+        "gpu"
+      ]
+    },
+    "item_ref": {
+      "$ref": "#/$defs/id"
+    },
+    "unresolved": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "field",
+          "reason"
+        ],
+        "properties": {
+          "field": {
+            "type": "string"
+          },
+          "raw": {},
+          "reason": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "cpu"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "compat": {
+            "$ref": "#/$defs/cpu"
+          }
+        },
+        "required": [
+          "compat"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "motherboard"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "compat": {
+            "$ref": "#/$defs/motherboard"
+          }
+        },
+        "required": [
+          "compat"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "memory_module"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "compat": {
+            "$ref": "#/$defs/memory_module"
+          }
+        },
+        "required": [
+          "compat"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "cooler"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "compat": {
+            "$ref": "#/$defs/cooler"
+          }
+        },
+        "required": [
+          "compat"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "chassis"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "compat": {
+            "$ref": "#/$defs/chassis"
+          }
+        },
+        "required": [
+          "compat"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "psu"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "compat": {
+            "$ref": "#/$defs/psu"
+          }
+        },
+        "required": [
+          "compat"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "gpu"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "compat": {
+            "$ref": "#/$defs/gpu"
+          }
+        },
+        "required": [
+          "compat"
+        ]
+      }
+    }
+  ],
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9._:-]{2,119}$"
+    },
+    "socket": {
+      "enum": [
+        "am4",
+        "am5",
+        "sp3",
+        "sp5",
+        "sp6",
+        "str5",
+        "fp11",
+        "lga1700",
+        "lga1851",
+        "lga4677",
+        "lga4710",
+        "lga7529",
+        "soldered_soc"
+      ]
+    },
+    "generation": {
+      "enum": [
+        "ddr4",
+        "ddr5",
+        "lpddr5",
+        "lpddr5x",
+        "unified_on_package"
+      ]
+    },
+    "module_form": {
+      "enum": [
+        "udimm",
+        "cudimm",
+        "sodimm",
+        "rdimm",
+        "rdimm_3ds",
+        "lrdimm",
+        "mrdimm",
+        "nvdimm",
+        "on_package"
+      ]
+    },
+    "board_form_factor": {
+      "enum": [
+        "atx",
+        "micro_atx",
+        "deep_micro_atx",
+        "mini_itx",
+        "e_atx",
+        "ssi_ceb",
+        "ssi_eeb",
+        "nonstandard",
+        "proprietary"
+      ]
+    },
+    "psu_form_factor": {
+      "enum": [
+        "atx",
+        "sfx",
+        "sfx_l",
+        "crps"
+      ]
+    },
+    "watts": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "mm": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "wd_mm": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "w",
+        "d"
+      ],
+      "properties": {
+        "w": {
+          "type": "number",
+          "minimum": 0
+        },
+        "d": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "cpu": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "socket",
+        "memory",
+        "power"
+      ],
+      "properties": {
+        "socket": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/socket"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "memory": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "generations",
+            "module_forms",
+            "ecc"
+          ],
+          "properties": {
+            "generations": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/generation"
+              },
+              "uniqueItems": true
+            },
+            "module_forms": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/module_form"
+              },
+              "uniqueItems": true,
+              "description": "Empty when the CPU vendor does not state module forms; the board's list then decides."
+            },
+            "ecc": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "channels": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1
+            }
+          }
+        },
+        "power": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "tdp_w",
+            "ppt_w"
+          ],
+          "properties": {
+            "tdp_w": {
+              "$ref": "#/$defs/watts",
+              "description": "Vendor TDP or processor base power. Not a peak draw."
+            },
+            "ppt_w": {
+              "$ref": "#/$defs/watts",
+              "description": "Package power limit or maximum turbo power when published; used for power budgets in preference to TDP."
+            }
+          }
+        }
+      }
+    },
+    "motherboard": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "socket",
+        "socket_count",
+        "form_factor",
+        "board_mm",
+        "memory",
+        "power"
+      ],
+      "properties": {
+        "socket": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/socket"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "socket_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "form_factor": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/board_form_factor"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "board_mm": {
+          "$ref": "#/$defs/wd_mm"
+        },
+        "memory": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "generations",
+            "module_forms",
+            "ecc",
+            "slots"
+          ],
+          "properties": {
+            "generations": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/generation"
+              },
+              "uniqueItems": true
+            },
+            "module_forms": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/module_form"
+              },
+              "uniqueItems": true
+            },
+            "ecc": {
+              "enum": [
+                "supported",
+                "inactive",
+                "unsupported",
+                "required",
+                null
+              ]
+            },
+            "slots": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "channels_per_socket": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1
+            },
+            "dimms_per_channel_max": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1
+            }
+          }
+        },
+        "power": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "cpu_tdp_max_w"
+          ],
+          "properties": {
+            "cpu_tdp_max_w": {
+              "$ref": "#/$defs/watts"
+            }
+          }
+        }
+      }
+    },
+    "memory_module": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "generation",
+        "module_form",
+        "ecc",
+        "capacity_gb",
+        "ranks",
+        "rated_mts"
+      ],
+      "properties": {
+        "generation": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/generation"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "module_form": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/module_form"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "ecc": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "capacity_gb": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "ranks": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "rated_mts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        }
+      }
+    },
+    "cooler": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sockets",
+        "cooler_type",
+        "height_mm",
+        "radiator_mm"
+      ],
+      "properties": {
+        "sockets": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/socket"
+          },
+          "uniqueItems": true
+        },
+        "cooler_type": {
+          "enum": [
+            "air",
+            "aio",
+            null
+          ]
+        },
+        "height_mm": {
+          "$ref": "#/$defs/mm"
+        },
+        "radiator_mm": {
+          "$ref": "#/$defs/mm"
+        }
+      }
+    },
+    "chassis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "board_form_factors",
+        "max_board_mm",
+        "max_gpu_length_mm",
+        "max_psu_length_mm",
+        "max_cooler_height_mm",
+        "psu_form_factors"
+      ],
+      "properties": {
+        "board_form_factors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/board_form_factor"
+          },
+          "uniqueItems": true,
+          "description": "Board form factors the case vendor lists. Empty when not captured."
+        },
+        "max_board_mm": {
+          "$ref": "#/$defs/wd_mm"
+        },
+        "max_gpu_length_mm": {
+          "$ref": "#/$defs/mm"
+        },
+        "max_psu_length_mm": {
+          "$ref": "#/$defs/mm"
+        },
+        "max_cooler_height_mm": {
+          "$ref": "#/$defs/mm"
+        },
+        "psu_form_factors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/psu_form_factor"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "psu": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "form_factor",
+        "continuous_w",
+        "length_mm"
+      ],
+      "properties": {
+        "form_factor": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/psu_form_factor"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "continuous_w": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "input_v_min",
+              "input_v_max",
+              "watts"
+            ],
+            "properties": {
+              "input_v_min": {
+                "type": "number"
+              },
+              "input_v_max": {
+                "type": "number"
+              },
+              "watts": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          },
+          "description": "Continuous output per AC input range. No rating exists outside these ranges."
+        },
+        "length_mm": {
+          "$ref": "#/$defs/mm"
+        }
+      }
+    },
+    "gpu": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "accelerator_ref",
+        "board_power_w",
+        "required_system_power_w",
+        "length_mm"
+      ],
+      "properties": {
+        "accelerator_ref": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "contracts/v1 `accelerator` CatalogItem id for the GPU chip (its rated_power_w is the reference-design value; this card's board_power_w may differ)."
+        },
+        "board_power_w": {
+          "$ref": "#/$defs/watts"
+        },
+        "required_system_power_w": {
+          "$ref": "#/$defs/watts"
+        },
+        "length_mm": {
+          "$ref": "#/$defs/mm"
+        }
+      }
+    }
+  }
+}
