@@ -7,7 +7,7 @@ The hardware catalog behind Pick Your AI: GPUs and other accelerators, PC parts,
 
 ## Scope
 
-- **Here:** hardware records and research: accelerators across vendors, PC build parts (CPU, motherboard, RAM, power supply, case and cooling), prebuilt systems, retail prices and GPU-hour rates, and measurements linked to hardware.
+- **Here:** hardware records and research: [accelerator specifications](accelerator-specs/) across vendors, PC build parts (CPU, motherboard, RAM, power supply, case and cooling), prebuilt systems, retail prices and GPU-hour rates, and measurements linked to hardware.
 - **Not here:** the shared data contract. Component types and their fields stay in [pick-your-ai-research](https://github.com/Pick-Your-AI/pick-your-ai-research) (`contracts/v1`), and changes go through research #40. The database design is in [pick-your-ai-schema](https://github.com/Pick-Your-AI/pick-your-ai-schema).
 
 ## Data

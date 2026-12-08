@@ -1,0 +1,163 @@
+{
+  "schema_version": "accelerator-specs-proposed-0.1",
+  "contract_status": "proposed",
+  "catalog_id": "nvidia-geforce-rtx-5060",
+  "target": {
+    "repository": "Pick-Your-AI/pick-your-ai-research",
+    "commit": "01608126652bd67bafd61763039a2e2d9ffaf8e1",
+    "path": "catalog/proposals/t2-compute-nvidia-geforce-rtx-5060-2026-10-18.json",
+    "blob": "ba73d80318d3ab7953dc44ddb85f4e0b6675d030",
+    "catalog_version": "2026-10-18",
+    "v1_spec": {
+      "vram_gb": 8,
+      "rated_power_w": 145,
+      "interconnect": "pcie"
+    }
+  },
+  "checked_at": "2026-12-04",
+  "facts": {
+    "architecture": {
+      "value": "Blackwell",
+      "basis": "published",
+      "source_id": "nvidia-geforce-rtx-5060-family-page",
+      "locator": "'RTX 5060' column, 'NVIDIA Architecture'"
+    },
+    "compute_capability": {
+      "value": "12.0",
+      "basis": "published",
+      "source_id": "nvidia-cuda-gpus",
+      "locator": "heading 12.0, entry 'GeForce RTX 5060'"
+    },
+    "memory_kind": {
+      "value": "dedicated",
+      "basis": "inferred",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060' column, 'Standard Memory Config'",
+      "note": "Discrete add-in card with its own GDDR7 memory; 'dedicated' is our classification, not a vendor term."
+    },
+    "memory_installed_gb": {
+      "value": 8,
+      "unit": "GB",
+      "basis": "published",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060' column, 'Standard Memory Config'"
+    },
+    "memory_technology": {
+      "value": "GDDR7",
+      "basis": "published",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060' column, 'Standard Memory Config'"
+    },
+    "memory_bus_width_bits": {
+      "value": 128,
+      "unit": "bit",
+      "basis": "published",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060' column, 'Memory Interface Width'"
+    },
+    "memory_data_rate_gbps": {
+      "value": null,
+      "unit": "Gbps",
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-rtx-5060-family-page",
+      "locator": "'RTX 5060' column, 'Memory Specs'",
+      "note": "No NVIDIA source checked states the memory data rate for this GPU; not derived from bandwidth."
+    },
+    "memory_bandwidth_gb_s": {
+      "value": 448,
+      "unit": "GB/s",
+      "rate_basis": "vendor_peak",
+      "basis": "published",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060' column, 'Memory Bandwidth: 448 GB/sec'"
+    },
+    "pcie_generation": {
+      "value": 5,
+      "basis": "published",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060' column, 'PCI Express: Gen 5'"
+    },
+    "pcie_link_lanes": {
+      "value": null,
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060' column, 'PCI Express'",
+      "note": "NVIDIA compare and product pages state the PCIe generation only, not the link width."
+    },
+    "physical_form": {
+      "value": "pcie_card",
+      "basis": "inferred",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060' column, 'PCI Express: Gen 5'",
+      "note": "GeForce desktop graphics card; add-in-card form is our classification."
+    },
+    "slot_width": {
+      "value": null,
+      "unit": "slot",
+      "variant_scope": "partner_cards_vary",
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-rtx-5060-family-page",
+      "locator": "'RTX 5060' column, 'Card Dimensions'",
+      "note": "NVIDIA lists card dimensions/slots for this GPU as 'Varies by manufacturer'; no NVIDIA-built card dimensions to record."
+    },
+    "height_class": {
+      "value": null,
+      "variant_scope": "partner_cards_vary",
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-rtx-5060-family-page",
+      "locator": "'RTX 5060' column, 'Card Dimensions'",
+      "note": "NVIDIA lists card dimensions/slots for this GPU as 'Varies by manufacturer'; no NVIDIA-built card dimensions to record."
+    },
+    "card_length": {
+      "value": null,
+      "unit": "mm",
+      "variant_scope": "partner_cards_vary",
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-rtx-5060-family-page",
+      "locator": "'RTX 5060' column, 'Card Dimensions'",
+      "note": "NVIDIA lists card dimensions/slots for this GPU as 'Varies by manufacturer'; no NVIDIA-built card dimensions to record."
+    },
+    "card_height": {
+      "value": null,
+      "unit": "mm",
+      "variant_scope": "partner_cards_vary",
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-rtx-5060-family-page",
+      "locator": "'RTX 5060' column, 'Card Dimensions'",
+      "note": "NVIDIA lists card dimensions/slots for this GPU as 'Varies by manufacturer'; no NVIDIA-built card dimensions to record."
+    },
+    "thermal_solution": {
+      "value": null,
+      "variant_scope": "partner_cards_vary",
+      "basis": "unknown",
+      "source_id": "nvidia-geforce-rtx-5060-family-page",
+      "locator": "'RTX 5060' column",
+      "note": "NVIDIA lists card dimensions/slots for this GPU as 'Varies by manufacturer'; no NVIDIA-built card dimensions to record."
+    },
+    "rated_power": {
+      "value": 145,
+      "unit": "W",
+      "power_scope": "board",
+      "basis": "published",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060' column, 'Total Graphics Power (W)'"
+    }
+  },
+  "throughput": [
+    {
+      "precision": "unspecified",
+      "pipeline": "tensor",
+      "accumulate": "unspecified",
+      "sparsity": "unspecified",
+      "value": 614,
+      "unit": "TOPS",
+      "rate_basis": "vendor_peak",
+      "clock_basis": "unspecified",
+      "label": "AI TOPS",
+      "basis": "published",
+      "source_id": "nvidia-geforce-compare-page",
+      "locator": "'RTX 5060' column, 'Tensor Cores (AI): 614 AI TOPS'",
+      "note": "The page gives no precision, accumulate or sparsity for 'AI TOPS'. For other RTX 50 GPUs NVIDIA's whitepaper equates the same marketing figure with FP4 with sparsity, but that is not stated for this GPU and is not assumed here."
+    }
+  ]
+}

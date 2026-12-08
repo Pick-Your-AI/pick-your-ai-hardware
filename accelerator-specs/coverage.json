@@ -1,0 +1,25 @@
+{
+  "schema_version": "accelerator-specs-coverage-0.1",
+  "description": "The accelerator CatalogItem proposals that exist in pick-your-ai-research at the pinned commit. Every entry must have exactly one record in records/.",
+  "repository": "Pick-Your-AI/pick-your-ai-research",
+  "commit": "01608126652bd67bafd61763039a2e2d9ffaf8e1",
+  "directory": "catalog/proposals",
+  "catalog_ids": [
+    "nvidia-a100-80gb",
+    "nvidia-geforce-rtx-4090",
+    "nvidia-geforce-rtx-5060",
+    "nvidia-geforce-rtx-5060-ti-16gb",
+    "nvidia-geforce-rtx-5060-ti-8gb",
+    "nvidia-geforce-rtx-5070",
+    "nvidia-geforce-rtx-5070-ti",
+    "nvidia-geforce-rtx-5080",
+    "nvidia-geforce-rtx-5090",
+    "nvidia-l40s",
+    "nvidia-rtx-pro-2000-blackwell",
+    "nvidia-rtx-pro-4000-blackwell",
+    "nvidia-rtx-pro-4000-blackwell-sff",
+    "nvidia-rtx-pro-5000-blackwell-48gb",
+    "nvidia-rtx-pro-5000-blackwell-72gb",
+    "nvidia-rtx-pro-6000-blackwell-workstation"
+  ]
+}
