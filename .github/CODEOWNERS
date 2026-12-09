@@ -2,3 +2,7 @@
 # Align with the Knowledge-Base hardware team rule and require code-owner review
 # before treating this mapping as an enforced merge gate.
 * @Miliwal
+
+# Brand-check exceptions need a review from this repository's lead maintainers
+# and the brand kit owners (pick-your-ai-brand-kit decision 0005).
+/.brand-check.yml    @Pick-Your-AI/lead-maintainers-hardware @zabyxc01 @3x3xX3N0N
