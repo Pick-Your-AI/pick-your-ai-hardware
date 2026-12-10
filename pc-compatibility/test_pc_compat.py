@@ -152,6 +152,17 @@ class IllustrativeFixtureTest(unittest.TestCase):
         self.assertEqual(result["status"], "conditional", result)
         self.assertTrue(any(u["blocks"] and "AIO radiator" in u["name"] for u in result["unknowns"]), result["unknowns"])
 
+    def test_unresolved_cooler_type_is_a_blocking_unknown(self):
+        # A cooler that states neither air nor aio gets no fit check, so it must not return valid.
+        base = next(b for b in FIXTURES["builds"] if b["id"] == "am5-baseline")
+        items = {d["id"]: d for d in FIXTURES["items"]}
+        ref = base["parts"]["cooler"]
+        ref = ref["ref"] if isinstance(ref, dict) else ref
+        odd = {**items[ref], "spec": {**items[ref]["spec"], "cooler_type": "passive"}}
+        result = pc.check(*pc.resolve_build(base, {**items, ref: odd}))
+        self.assertEqual(result["status"], "conditional", result)
+        self.assertTrue(any(u["blocks"] and "cooler type not resolved" in u["name"] for u in result["unknowns"]), result["unknowns"])
+
     def test_builds(self):
         items = {d["id"]: d for d in FIXTURES["items"]}
         for b in FIXTURES["builds"]:

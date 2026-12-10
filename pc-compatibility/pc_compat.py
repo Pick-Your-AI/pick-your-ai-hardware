@@ -428,6 +428,8 @@ def check(parts: dict, settings: dict | None = None) -> dict:
         elif cooler and cooler["compat"]["cooler_type"] == "aio":
             # The chassis block has no radiator-mount field, so AIO fit cannot be shown.
             unknown("AIO radiator fit not modelled: the case has no radiator mount field")
+        elif cooler:
+            unknown("cooler type not resolved: case cooler fit not checked")
     else:
         unknown("case not selected")
 
