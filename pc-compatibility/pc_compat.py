@@ -425,6 +425,9 @@ def check(parts: dict, settings: dict | None = None) -> dict:
                 unknown("air cooler height or case cooler height limit not stated")
             elif h > hmax:
                 reasons.append(f"cooler {h} mm exceeds case limit {hmax} mm")
+        elif cooler and cooler["compat"]["cooler_type"] == "aio":
+            # The chassis block has no radiator-mount field, so AIO fit cannot be shown.
+            unknown("AIO radiator fit not modelled: the case has no radiator mount field")
     else:
         unknown("case not selected")
 
