@@ -142,7 +142,7 @@ class IllustrativeFixtureTest(unittest.TestCase):
                 )
 
     def test_aio_cooler_is_a_blocking_unknown(self):
-        # No chassis field records radiator mounts, so an AIO build must not return valid.
+        # The fixture case states no top radiator sizes, so an AIO build must not return valid.
         base = next(b for b in FIXTURES["builds"] if b["id"] == "am5-baseline")
         items = {d["id"]: d for d in FIXTURES["items"]}
         ref = base["parts"]["cooler"]
@@ -150,7 +150,23 @@ class IllustrativeFixtureTest(unittest.TestCase):
         aio = {**items[ref], "spec": {**items[ref]["spec"], "cooler_type": "aio", "height_mm": None, "radiator_mm": 360}}
         result = pc.check(*pc.resolve_build(base, {**items, ref: aio}))
         self.assertEqual(result["status"], "conditional", result)
-        self.assertTrue(any(u["blocks"] and "AIO radiator" in u["name"] for u in result["unknowns"]), result["unknowns"])
+        self.assertTrue(any(u["blocks"] and "AIO radiator size or case top radiator sizes" in u["name"] for u in result["unknowns"]), result["unknowns"])
+
+    def test_aio_radiator_is_checked_against_case_top_mounts(self):
+        base = next(b for b in FIXTURES["builds"] if b["id"] == "am5-baseline")
+        items = {d["id"]: d for d in FIXTURES["items"]}
+        ref = base["parts"]["cooler"]
+        ref = ref["ref"] if isinstance(ref, dict) else ref
+        case_ref = base["parts"]["case"]
+        case_ref = case_ref["ref"] if isinstance(case_ref, dict) else case_ref
+        case = {**items[case_ref], "spec": {**items[case_ref]["spec"], "top_radiator_mm": [240, 280]}}
+        for size, status in ((280, "valid"), (360, "invalid")):
+            with self.subTest(radiator_mm=size):
+                aio = {**items[ref], "spec": {**items[ref]["spec"], "cooler_type": "aio", "height_mm": None, "radiator_mm": size}}
+                result = pc.check(*pc.resolve_build(base, {**items, ref: aio, case_ref: case}))
+                self.assertEqual(result["status"], status, result)
+                self.assertFalse(any("AIO radiator" in u["name"] for u in result["unknowns"]), result["unknowns"])
+        self.assertTrue(any("no top mount for a 360 mm radiator" in x for x in result["reasons"]), result["reasons"])
 
     def test_unresolved_cooler_type_is_a_blocking_unknown(self):
         # A cooler that states neither air nor aio gets no fit check, so it must not return valid.

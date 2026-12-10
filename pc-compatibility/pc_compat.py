@@ -272,6 +272,9 @@ def normalize(doc: dict) -> dict:
         c["max_gpu_length_mm"] = _num(fv(spec.get("max_gpu_length_mm")))
         c["max_psu_length_mm"] = _num(fv(spec.get("max_psu_length_mm")))
         c["max_cooler_height_mm"] = _num(fv(spec.get("max_cooler_height_mm")))
+        tr = fv(spec.get("top_radiator_mm"))
+        trs = sorted({_num(x) for x in tr if _num(x) is not None}) if isinstance(tr, list) else []
+        c["top_radiator_mm"] = trs or out.miss("top_radiator_mm", tr, "no top radiator sizes stated")
         pforms = [PSU_FORMS[_key(x)] for x in fv(spec.get("psu_form_factors")) or [] if _key(x) in PSU_FORMS]
         if spec.get("psu_form_factors") is None:
             out.miss("psu_form_factors", None, "no supported PSU form factor list in the record (proposed field)")
@@ -426,8 +429,12 @@ def check(parts: dict, settings: dict | None = None) -> dict:
             elif h > hmax:
                 reasons.append(f"cooler {h} mm exceeds case limit {hmax} mm")
         elif cooler and cooler["compat"]["cooler_type"] == "aio":
-            # The chassis block has no radiator-mount field, so AIO fit cannot be shown.
-            unknown("AIO radiator fit not modelled: the case has no radiator mount field")
+            # Only the top mount is modelled; front and side mounts are not fields yet.
+            r, tops = cooler["compat"].get("radiator_mm"), kc.get("top_radiator_mm")
+            if r is None or not tops:
+                unknown("AIO radiator size or case top radiator sizes not stated")
+            elif r not in tops:
+                reasons.append(f"case has no top mount for a {r} mm radiator")
         elif cooler:
             unknown("cooler type not resolved: case cooler fit not checked")
     else:
