@@ -18,6 +18,8 @@ jobs:
           python-version: "3.12"
       - name: Validate catalog/proposed
         run: python scripts/validate_proposed.py
+      - name: Validator unit tests
+        run: python -m unittest discover -s tests -p test_validate_proposed.py -v
       - name: Recompute reference builds and assert fixtures
         run: python scripts/check_builds.py
       - name: Check whitespace
