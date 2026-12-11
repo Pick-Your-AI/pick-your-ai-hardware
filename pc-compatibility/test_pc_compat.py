@@ -216,35 +216,46 @@ class Pr2RecordsTest(unittest.TestCase):
 
     def test_ddr5_module_on_ddr4_board_is_caught(self):
         """PR #2 check_builds.py compares only UDIMM vs RDIMM text, so this pair passes there."""
-        board = self.items.get("asrock-x570-taichi")
-        module = self.items.get("kingston-kvr56u46bd8-48")
-        if not board or not module:
-            self.skipTest("records renamed")
+        # Picked by what the records say, not by id, so a rename cannot turn this into a skip.
         # PR #2 rule (check_builds.py, evaluate_diy): UDIMM module ok iff board type text contains UDIMM.
-        board_type = str(pc.fv(board["spec"]["memory"]["type"]))
-        self.assertTrue(re.search(r"UDIMM", board_type, re.I))
-        b, m = pc.normalize(board), pc.normalize(module)
-        self.assertEqual(b["compat"]["memory"]["generations"], ["ddr4"])
-        self.assertEqual(m["compat"]["generation"], "ddr5")
+        boards = [pc.normalize(d) for _, d in sorted(self.items.items()) if d["kind"] == "motherboard"
+                  and re.search(r"UDIMM", str(pc.fv(d["spec"]["memory"]["type"])), re.I)]
+        modules = [pc.normalize(d) for _, d in sorted(self.items.items()) if d["kind"] == "memory_module"]
+        b = next((x for x in boards if x["compat"]["memory"]["generations"] == ["ddr4"]), None)
+        m = next((x for x in modules if x["compat"]["generation"] == "ddr5"
+                  and x["compat"]["module_form"] == "udimm"), None)
+        self.assertIsNotNone(b, "no DDR4 UDIMM board record in the catalog")
+        self.assertIsNotNone(m, "no DDR5 UDIMM module record in the catalog")
         cpu = {"kind": "cpu", "item_ref": "x", "unresolved": [], "compat": {
-            "socket": "am4", "memory": {"generations": [], "module_forms": [], "ecc": None, "channels": 2},
-            "power": {"tdp_w": 65, "ppt_w": None}}}  # stand-in: PR #2 has no AM4 CPU record
+            "socket": b["compat"]["socket"], "memory": {"generations": [], "module_forms": [], "ecc": None, "channels": 2},
+            "power": {"tdp_w": 65, "ppt_w": None}}}  # stand-in: PR #2 has no CPU record for the DDR4 boards
         r = pc.check({"cpu": cpu, "board": b, "memory": {"module": m, "count": 2}})
         self.assertEqual(r["status"], "invalid")
         self.assertTrue(any("ddr5 module on a board that takes ddr4" in x for x in r["reasons"]))
 
-    def test_real_records_build(self):
-        # b01-style AM5 parts from PR #2, checked through the typed fields.
-        need = ["amd-ryzen-9-9950x", "asus-proart-x870e-creator-wifi", "kingston-kvr56u46bd8-48",
-                "corsair-nautilus-360-rs", "corsair-icue-link-3500x", "corsair-hx1000i-2025", "nvidia-rtx-5090-fe"]
-        if any(x not in self.items for x in need):
-            self.skipTest("records renamed")
-        build = {"parts": {"cpu": need[0], "board": need[1], "memory": {"module": need[2], "count": 2},
-                           "cooler": need[3], "case": need[4], "psu": {"ref": need[5]}, "gpus": [need[6]]},
-                 "settings": {"class": "desktop", "input_voltage_v": 115}}
-        r = pc.check(*pc.resolve_build(build, self.items))
-        self.assertEqual(r["reasons"], [])
-        self.assertEqual(r["power"]["demand_w"], 575 + 170 + 75)
+    def test_reference_builds_agree_with_check_builds(self):
+        # Every DIY reference build in catalog/proposed/build/, checked through the typed fields.
+        # The parts come from the build records, so renaming a part (which check_builds.py makes
+        # the build follow) cannot turn this into a skip. Power demand must equal the stored
+        # check_builds.py figure, and only builds stored as invalid may have reasons.
+        builds = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((CATALOG / "build").glob("*.json"))]
+        diy = [d for d in builds if d["spec"].get("build_kind") == "diy"]
+        self.assertTrue(any(d["spec"]["validity"]["status"] == "valid" for d in diy),
+                        "no valid DIY reference build in catalog/proposed/build")
+        for doc in diy:
+            spec, p = doc["spec"], doc["spec"]["parts"]
+            build = {"parts": {"cpu": p["cpu"]["ref"], "cpu_count": p["cpu"].get("count", 1), "board": p["board"],
+                               "memory": {"module": p["memory"]["module"], "count": p["memory"]["modules"]},
+                               "cooler": p.get("cooler"), "case": p.get("case"), "psu": p.get("psu"),
+                               "gpus": [g["ref"] for g in p.get("gpus", [])]},
+                     "settings": spec["settings"]}
+            with self.subTest(build=doc["id"]):
+                r = pc.check(*pc.resolve_build(build, self.items))
+                self.assertEqual(r["power"]["demand_w"], spec["derived"]["power"]["demand_w"])
+                if spec["validity"]["status"] == "invalid":
+                    self.assertNotEqual(r["reasons"], [])
+                else:
+                    self.assertEqual(r["reasons"], [])
 
 
 if __name__ == "__main__":
