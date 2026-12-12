@@ -1,0 +1,354 @@
+{
+  "schema_version": "proposed-0.1",
+  "contract_status": "proposed",
+  "catalog_source": {
+    "repo": "https://github.com/Pick-Your-AI/pick-your-ai-research",
+    "commit": "01608126652bd67bafd61763039a2e2d9ffaf8e1",
+    "path": "catalog/proposals/",
+    "note": "Targets are every T2 accelerator and compute_profile CatalogItem proposal at this commit, with its exact version."
+  },
+  "external_sources": {
+    "research-pr-532": {
+      "url": "https://github.com/Pick-Your-AI/pick-your-ai-research/pull/532",
+      "commit": "bb95bce54e83cb81379894a175b924da22300b1b",
+      "state": "open"
+    },
+    "hardware-pr-2": {
+      "url": "https://github.com/Pick-Your-AI/pick-your-ai-hardware/pull/2",
+      "commit": "27969803ab491435f59d1fb87a26ff5d9edea21d",
+      "state": "open"
+    }
+  },
+  "requirements": {
+    "accelerator": [
+      "retail: at least one dated retail_offer, or unavailable observations naming each retailer checked",
+      "msrp: a launch_msrp observation, or msrp_gap stating why none is recorded"
+    ],
+    "compute_profile": [
+      "instance_hour observation with gpus_per_instance equal to accelerator_count",
+      "per-GPU-hour derived from it (export), matching any external derived_gpu_hour amount"
+    ]
+  },
+  "targets": [
+    {
+      "catalog_item_id": "nvidia-a100-80gb",
+      "catalog_item_version": "2026-10-18",
+      "kind": "accelerator",
+      "msrp_gap": "No NVIDIA list price: data-center part sold through OEMs and partners; discontinued at retail (see unavailable observations)."
+    },
+    {
+      "catalog_item_id": "nvidia-geforce-rtx-4090",
+      "catalog_item_version": "2026-10-18",
+      "kind": "accelerator"
+    },
+    {
+      "catalog_item_id": "nvidia-geforce-rtx-5060",
+      "catalog_item_version": "2026-10-18",
+      "kind": "accelerator"
+    },
+    {
+      "catalog_item_id": "nvidia-geforce-rtx-5060-ti-16gb",
+      "catalog_item_version": "2026-10-18",
+      "kind": "accelerator"
+    },
+    {
+      "catalog_item_id": "nvidia-geforce-rtx-5060-ti-8gb",
+      "catalog_item_version": "2026-10-18",
+      "kind": "accelerator"
+    },
+    {
+      "catalog_item_id": "nvidia-geforce-rtx-5070",
+      "catalog_item_version": "2026-10-18",
+      "kind": "accelerator"
+    },
+    {
+      "catalog_item_id": "nvidia-geforce-rtx-5070-ti",
+      "catalog_item_version": "2026-10-18",
+      "kind": "accelerator"
+    },
+    {
+      "catalog_item_id": "nvidia-geforce-rtx-5080",
+      "catalog_item_version": "2026-10-18",
+      "kind": "accelerator"
+    },
+    {
+      "catalog_item_id": "nvidia-geforce-rtx-5090",
+      "catalog_item_version": "2026-10-18",
+      "kind": "accelerator"
+    },
+    {
+      "catalog_item_id": "nvidia-l40s",
+      "catalog_item_version": "2026-10-16",
+      "kind": "accelerator",
+      "msrp_gap": "No NVIDIA list price: data-center part sold through OEMs and partners."
+    },
+    {
+      "catalog_item_id": "nvidia-rtx-pro-2000-blackwell",
+      "catalog_item_version": "2026-10-18",
+      "kind": "accelerator",
+      "msrp_gap": "No manufacturer list price found on NVIDIA pages; RTX PRO boards are sold through PNY and other partners. Retailer-shown 'list' prices are retailer data, not an MSRP."
+    },
+    {
+      "catalog_item_id": "nvidia-rtx-pro-4000-blackwell",
+      "catalog_item_version": "2026-10-18",
+      "kind": "accelerator",
+      "msrp_gap": "No manufacturer list price found on NVIDIA pages; RTX PRO boards are sold through PNY and other partners. Retailer-shown 'list' prices are retailer data, not an MSRP."
+    },
+    {
+      "catalog_item_id": "nvidia-rtx-pro-4000-blackwell-sff",
+      "catalog_item_version": "2026-10-18",
+      "kind": "accelerator",
+      "msrp_gap": "No manufacturer list price found on NVIDIA pages; RTX PRO boards are sold through PNY and other partners. Retailer-shown 'list' prices are retailer data, not an MSRP."
+    },
+    {
+      "catalog_item_id": "nvidia-rtx-pro-5000-blackwell-48gb",
+      "catalog_item_version": "2026-10-18",
+      "kind": "accelerator",
+      "msrp_gap": "No manufacturer list price found on NVIDIA pages; RTX PRO boards are sold through PNY and other partners. Retailer-shown 'list' prices are retailer data, not an MSRP."
+    },
+    {
+      "catalog_item_id": "nvidia-rtx-pro-5000-blackwell-72gb",
+      "catalog_item_version": "2026-10-18",
+      "kind": "accelerator",
+      "msrp_gap": "No manufacturer list price found on NVIDIA pages; RTX PRO boards are sold through PNY and other partners. Retailer-shown 'list' prices are retailer data, not an MSRP."
+    },
+    {
+      "catalog_item_id": "nvidia-rtx-pro-6000-blackwell-workstation",
+      "catalog_item_version": "2026-10-18",
+      "kind": "accelerator",
+      "msrp_gap": "No manufacturer list price found on NVIDIA pages; RTX PRO boards are sold through PNY and other partners. Retailer-shown 'list' prices are retailer data, not an MSRP."
+    },
+    {
+      "catalog_item_id": "aws-ec2-g6e-xlarge-us-east-1",
+      "catalog_item_version": "2026-10-16",
+      "kind": "compute_profile",
+      "accelerator_ref": "nvidia-l40s",
+      "accelerator_count": 1
+    },
+    {
+      "catalog_item_id": "aws-ec2-p4de-24xlarge-us-east-1",
+      "catalog_item_version": "2026-10-18",
+      "kind": "compute_profile",
+      "accelerator_ref": "nvidia-a100-80gb",
+      "accelerator_count": 8
+    }
+  ],
+  "external_observations": [
+    {
+      "source": "research-pr-532",
+      "file": "pricing/proposals/t2-accelerator-retail-2026-12-03.json",
+      "rate_id": "retail-geforce-rtx-5090-central-computer-2026-12-03",
+      "catalog_item_id": "nvidia-geforce-rtx-5090",
+      "kind": "retail_offer",
+      "meter": "one_time",
+      "amount": "6999.99",
+      "currency": "USD",
+      "availability": "out_of_stock"
+    },
+    {
+      "source": "research-pr-532",
+      "file": "pricing/proposals/t2-accelerator-retail-2026-12-03.json",
+      "rate_id": "retail-geforce-rtx-5080-central-computer-2026-12-03",
+      "catalog_item_id": "nvidia-geforce-rtx-5080",
+      "kind": "retail_offer",
+      "meter": "one_time",
+      "amount": "1999.99",
+      "currency": "USD",
+      "availability": "unavailable_online_in_store_only"
+    },
+    {
+      "source": "research-pr-532",
+      "file": "pricing/proposals/t2-accelerator-retail-2026-12-03.json",
+      "rate_id": "retail-geforce-rtx-5070-ti-central-computer-2026-12-03",
+      "catalog_item_id": "nvidia-geforce-rtx-5070-ti",
+      "kind": "retail_offer",
+      "meter": "one_time",
+      "amount": "1299.99",
+      "currency": "USD",
+      "availability": "out_of_stock"
+    },
+    {
+      "source": "research-pr-532",
+      "file": "pricing/proposals/t2-accelerator-retail-2026-12-03.json",
+      "rate_id": "retail-geforce-rtx-5070-central-computer-2026-12-03",
+      "catalog_item_id": "nvidia-geforce-rtx-5070",
+      "kind": "retail_offer",
+      "meter": "one_time",
+      "amount": "899.99",
+      "currency": "USD",
+      "availability": "in_stock"
+    },
+    {
+      "source": "research-pr-532",
+      "file": "pricing/proposals/t2-accelerator-retail-2026-12-03.json",
+      "rate_id": "retail-geforce-rtx-5060-ti-16gb-central-computer-2026-12-03",
+      "catalog_item_id": "nvidia-geforce-rtx-5060-ti-16gb",
+      "kind": "retail_offer",
+      "meter": "one_time",
+      "amount": "789.99",
+      "currency": "USD",
+      "availability": "out_of_stock"
+    },
+    {
+      "source": "research-pr-532",
+      "file": "pricing/proposals/t2-accelerator-retail-2026-12-03.json",
+      "rate_id": "retail-geforce-rtx-5060-ti-8gb-central-computer-2026-12-03",
+      "catalog_item_id": "nvidia-geforce-rtx-5060-ti-8gb",
+      "kind": "retail_offer",
+      "meter": "one_time",
+      "amount": "519.99",
+      "currency": "USD",
+      "availability": "in_stock"
+    },
+    {
+      "source": "research-pr-532",
+      "file": "pricing/proposals/t2-accelerator-retail-2026-12-03.json",
+      "rate_id": "retail-geforce-rtx-5060-central-computer-2026-12-03",
+      "catalog_item_id": "nvidia-geforce-rtx-5060",
+      "kind": "retail_offer",
+      "meter": "one_time",
+      "amount": "489.99",
+      "currency": "USD",
+      "availability": "in_stock"
+    },
+    {
+      "source": "research-pr-532",
+      "file": "pricing/proposals/t2-accelerator-retail-2026-12-03.json",
+      "rate_id": "retail-rtx-pro-2000-blackwell-central-computer-2026-12-03",
+      "catalog_item_id": "nvidia-rtx-pro-2000-blackwell",
+      "kind": "retail_offer",
+      "meter": "one_time",
+      "amount": "1499.99",
+      "currency": "USD",
+      "availability": "in_stock"
+    },
+    {
+      "source": "research-pr-532",
+      "file": "pricing/proposals/t2-accelerator-retail-2026-12-03.json",
+      "rate_id": "retail-rtx-pro-4000-blackwell-central-computer-2026-12-03",
+      "catalog_item_id": "nvidia-rtx-pro-4000-blackwell",
+      "kind": "retail_offer",
+      "meter": "one_time",
+      "amount": "2999.99",
+      "currency": "USD",
+      "availability": "in_stock"
+    },
+    {
+      "source": "research-pr-532",
+      "file": "pricing/proposals/t2-accelerator-retail-2026-12-03.json",
+      "rate_id": "retail-rtx-pro-4000-blackwell-sff-central-computer-2026-12-03",
+      "catalog_item_id": "nvidia-rtx-pro-4000-blackwell-sff",
+      "kind": "retail_offer",
+      "meter": "one_time",
+      "amount": "2999.99",
+      "currency": "USD",
+      "availability": "out_of_stock"
+    },
+    {
+      "source": "research-pr-532",
+      "file": "pricing/proposals/t2-accelerator-retail-2026-12-03.json",
+      "rate_id": "retail-rtx-pro-5000-blackwell-48gb-central-computer-2026-12-03",
+      "catalog_item_id": "nvidia-rtx-pro-5000-blackwell-48gb",
+      "kind": "retail_offer",
+      "meter": "one_time",
+      "amount": "7999.99",
+      "currency": "USD",
+      "availability": "in_stock"
+    },
+    {
+      "source": "research-pr-532",
+      "file": "pricing/proposals/t2-accelerator-retail-2026-12-03.json",
+      "rate_id": "retail-rtx-pro-5000-blackwell-72gb-central-computer-2026-12-03",
+      "catalog_item_id": "nvidia-rtx-pro-5000-blackwell-72gb",
+      "kind": "retail_offer",
+      "meter": "one_time",
+      "amount": "8999.99",
+      "currency": "USD",
+      "availability": "in_stock"
+    },
+    {
+      "source": "research-pr-532",
+      "file": "pricing/proposals/t2-accelerator-retail-2026-12-03.json",
+      "rate_id": "retail-rtx-pro-6000-blackwell-workstation-central-computer-2026-12-03",
+      "catalog_item_id": "nvidia-rtx-pro-6000-blackwell-workstation",
+      "kind": "retail_offer",
+      "meter": "one_time",
+      "amount": "14999.99",
+      "currency": "USD",
+      "availability": "out_of_stock"
+    },
+    {
+      "source": "research-pr-532",
+      "file": "pricing/proposals/t2-accelerator-retail-2026-12-03.json",
+      "rate_id": "retail-l40s-cdw-2026-12-03",
+      "catalog_item_id": "nvidia-l40s",
+      "kind": "retail_offer",
+      "meter": "one_time",
+      "amount": "10497.99",
+      "currency": "USD",
+      "availability": "lead_time_9_11_days"
+    },
+    {
+      "source": "hardware-pr-2",
+      "file": "catalog/proposed/gpu/nvidia-rtx-5090-fe.json",
+      "rate_id": "nvidia-rtx-5090-fe#spec.price",
+      "catalog_item_id": "nvidia-geforce-rtx-5090",
+      "kind": "launch_msrp",
+      "meter": "one_time",
+      "amount": "1999",
+      "currency": "USD",
+      "availability": "announced",
+      "crosswalk": "PR #2 records the Founders Edition board as nvidia-rtx-5090-fe; the research catalog item is nvidia-geforce-rtx-5090. Same NVIDIA newsroom source (2025-01-06)."
+    },
+    {
+      "source": "hardware-pr-2",
+      "file": "catalog/proposed/gpu/nvidia-rtx-pro-6000-blackwell-workstation.json",
+      "rate_id": "nvidia-rtx-pro-6000-blackwell-workstation#spec.price",
+      "catalog_item_id": "nvidia-rtx-pro-6000-blackwell-workstation",
+      "kind": "retail_offer",
+      "meter": "one_time",
+      "amount": "17135.99",
+      "currency": "USD",
+      "availability": null,
+      "crosswalk": "CDW 8326705 (PNY VCNRTXPRO6000B-PB), advertised price, checked 2026-12-03."
+    },
+    {
+      "source": "research-pr-532",
+      "file": "pricing/proposals/t2-compute-gpu-hour-2026-12-03.json",
+      "rate_id": "aws-ec2-g6e-xlarge-us-east-1-ondemand-2026-12-03",
+      "catalog_item_id": "aws-ec2-g6e-xlarge-us-east-1",
+      "kind": "derived_gpu_hour",
+      "meter": "gpu_hour",
+      "amount": "1.861",
+      "currency": "USD",
+      "availability": "on_demand_published"
+    },
+    {
+      "source": "research-pr-532",
+      "file": "pricing/proposals/t2-compute-gpu-hour-2026-12-03.json",
+      "rate_id": "aws-ec2-p4de-24xlarge-us-east-1-ondemand-2026-12-03",
+      "catalog_item_id": "aws-ec2-p4de-24xlarge-us-east-1",
+      "kind": "derived_gpu_hour",
+      "meter": "gpu_hour",
+      "amount": "3.43088125",
+      "currency": "USD",
+      "availability": "on_demand_published"
+    }
+  ],
+  "unverified_leads": [
+    {
+      "catalog_item_id": "nvidia-a100-80gb",
+      "reported_by": "lead review of #48 (2026-12-04)",
+      "source_uri": "https://www.serversupply.com/GPU/EXPANSION%20MODULE/APPLICATION%20ACCELERATOR/NVIDIA/900-21001-0020-100_395853.htm",
+      "reported": "USD 25,775.00, 'brand new', NVIDIA part 900-21001-0020-100 (PCIe add-in board), US seller",
+      "why_unverified": "HTTP 403 to a plain request at 2026-12-04T00:42:57Z and the automated fetch was refused; not worked around. Not counted as coverage until read and recorded as an observation."
+    },
+    {
+      "catalog_item_id": "nvidia-geforce-rtx-4090",
+      "reported_by": "lead review of #48 (2026-12-04)",
+      "source_uri": "https://www.newegg.com/pny-technologies-inc-verto-vcg409024tfxpb1-geforce-rtx-4090-24gb-graphics-card-triple-fans/p/N82E16814133849",
+      "reported": "USD 4,999.00 for PNY VCG409024TFXPB1 (add-in board), sold and shipped by marketplace seller Alliance Group (USA), not by Newegg",
+      "why_unverified": "HTTP 403 to a plain request at 2026-12-04T00:42:57Z and the automated fetch was refused; not worked around. A marketplace advertised offer, not a Newegg first-party price or a completed sale. Not counted as coverage until read and recorded as an observation."
+    }
+  ]
+}
