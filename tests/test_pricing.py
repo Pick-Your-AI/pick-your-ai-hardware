@@ -120,10 +120,16 @@ class RepositoryData(unittest.TestCase):
                 self.assertNotIn("/current/", o["source_uri"])
 
     def test_external_gpu_hour_references_match_derivation(self):
-        inst = {o["catalog_item_id"]: o for o in self.obs if o["kind"] == "instance_hour"}
-        for e in self.cov["external_observations"]:
-            if e["kind"] == "derived_gpu_hour":
-                self.assertEqual(Decimal(e["amount"]), pricing.per_gpu_hour(inst[e["catalog_item_id"]]))
+        for ref in self.cov["external_observations"]:
+            if ref["kind"] != "derived_gpu_hour":
+                continue
+            with self.subTest(rate_id=ref["rate_id"]):
+                derived = {
+                    (pricing.per_gpu_hour(obs), obs["price"]["currency"])
+                    for obs in self.obs
+                    if obs["kind"] == "instance_hour" and obs["catalog_item_id"] == ref["catalog_item_id"]
+                }
+                self.assertIn((Decimal(ref["amount"]), ref["currency"]), derived)
 
 
 class Rejections(unittest.TestCase):
