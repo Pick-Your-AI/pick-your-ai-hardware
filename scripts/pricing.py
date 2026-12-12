@@ -10,7 +10,7 @@ Standard library only (Python 3.11+). Run from the repository root:
 
 Inputs: pricing/observations/*.json (proposed observation ledgers) and
 pricing/coverage.json (targets pinned to research catalog versions plus
-observations that other open pull requests already hold, by reference).
+references to pricebooks and board records at their pinned revisions).
 
 `export` writes a contracts/v1 Pricebook. v1 cannot express everything the
 ledger records, so it loses information on purpose and says so in each rate's
