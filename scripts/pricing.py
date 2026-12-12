@@ -269,6 +269,11 @@ def per_gpu_hour(o: dict) -> Decimal:
     return value
 
 
+def matches_gpu_hour(price: dict, observation: dict) -> bool:
+    return (price["currency"] == observation["price"]["currency"]
+            and Decimal(price["amount"]) == per_gpu_hour(observation))
+
+
 def fmt(d: Decimal) -> str:
     return format(d.normalize(), "f")
 
@@ -302,7 +307,7 @@ def coverage_report(cov: dict, observations: list[dict]) -> list[dict]:
             for e in ext:
                 if e["kind"] != "derived_gpu_hour":
                     continue
-                if not any(Decimal(e["amount"]) == per_gpu_hour(o) and e["currency"] == o["price"]["currency"] for o in inst):
+                if not any(matches_gpu_hour(e, o) for o in inst):
                     row["gaps"].append(f"external {e['rate_id']} {e['amount']} does not match any derived per-GPU-hour")
         rows.append(row)
     return rows
@@ -448,7 +453,10 @@ def crosscheck(cov: dict, observations: list[dict], pricebooks: list[pathlib.Pat
             continue
         names.add(name)
     by_file = _load_pricebook_rates(names, pricebooks, out)
-    inst = {o["catalog_item_id"]: o for o in observations if o["kind"] == "instance_hour"}
+    inst = {}
+    for o in observations:
+        if o["kind"] == "instance_hour":
+            inst.setdefault(o["catalog_item_id"], []).append(o)
     for e in refs:
         if e.get("file") not in by_file or not e.get("rate_id"):
             continue  # The reference error was already reported.
@@ -470,11 +478,16 @@ def crosscheck(cov: dict, observations: list[dict], pricebooks: list[pathlib.Pat
         if r.get("catalog_item_version") != target.get("catalog_item_version"):
             out.append(f"{e['rate_id']}: catalog_item_version {r.get('catalog_item_version')} != target {target.get('catalog_item_version')}")
         if e["kind"] == "derived_gpu_hour":
-            o = inst.get(e["catalog_item_id"])
-            if o is None:
+            candidates = inst.get(e["catalog_item_id"], [])
+            price = r["unit_price"]
+            if not candidates:
                 out.append(f"{e['rate_id']}: no local instance_hour observation to derive from")
-            elif Decimal(r["unit_price"]["amount"]) != per_gpu_hour(o):
-                out.append(f"{e['rate_id']}: {r['unit_price']['amount']} != {o['price']['amount']} / {o['gpus_per_instance']}")
+            elif not any(matches_gpu_hour(price, o) for o in candidates):
+                derivations = sorted(
+                    f"{o['price']['amount']} / {o['gpus_per_instance']} {o['price']['currency']}"
+                    for o in candidates
+                )
+                out.append(f"{e['rate_id']}: {price['amount']} {price['currency']} != {', '.join(derivations)}")
     return out
 
 
