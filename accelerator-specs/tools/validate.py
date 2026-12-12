@@ -18,6 +18,7 @@ coverage of every accelerator record at the pinned research commit.
 from __future__ import annotations
 
 import argparse
+import datetime
 import hashlib
 import json
 import os
@@ -90,6 +91,17 @@ V1_SPEC_KEYS = ("vram_gb", "rated_power_w", "interconnect")
 
 def canonical(obj) -> str:
     return json.dumps(obj, indent=2, ensure_ascii=False) + "\n"
+
+
+def is_date(s) -> bool:
+    """A real calendar date written YYYY-MM-DD (the regex alone accepts 2026-02-30)."""
+    if not isinstance(s, str) or not DATE_RE.match(s):
+        return False
+    try:
+        datetime.date.fromisoformat(s)
+    except ValueError:
+        return False
+    return True
 
 
 def _is_number(v) -> bool:
@@ -295,7 +307,7 @@ def check_record(rec, filename: str, source_ids: set, coverage: dict, errors: li
         errors.append(f"{where}: catalog_id must match the v1 id pattern")
     elif filename != cid + ".json":
         errors.append(f"{where}: file name must be <catalog_id>.json")
-    if not isinstance(rec.get("checked_at"), str) or not DATE_RE.match(rec["checked_at"]):
+    if not is_date(rec.get("checked_at")):
         errors.append(f"{where}: checked_at must be YYYY-MM-DD")
 
     target = rec.get("target")
@@ -418,7 +430,7 @@ def check_sources(doc, errors: list) -> dict:
             errors.append(f"{w}: url must be https")
         if not SHA256_RE.match(str(s["sha256"])):
             errors.append(f"{w}: sha256 must be 64 lowercase hex characters")
-        if not DATE_RE.match(str(s["retrieved_at"])):
+        if not is_date(s["retrieved_at"]):
             errors.append(f"{w}: retrieved_at must be YYYY-MM-DD")
         for k in ("publisher", "title", "notes"):
             if not isinstance(s[k], str) or not s[k].strip():

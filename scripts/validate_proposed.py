@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Validate the proposed (not yet contract v1) records under catalog/proposed/.
 
-Checks record shape, ids, dates, fact provenance, references between records
-and file sizes. It does not fetch sources or judge whether a fact is right.
+Checks record shape, ids, dates, fact provenance, numeric values and prices,
+references between records, file placement and file sizes. It does not fetch sources or judge whether a fact is right.
 Standard library only; run from the repository root:
 
     python scripts/validate_proposed.py
@@ -33,6 +33,10 @@ ID_RE = re.compile(r"^[a-z][a-z0-9._:-]{2,119}$")
 VERIFICATION_STATUSES = {"verified", "user_supplied", "estimated", "unverified"}
 PRICE_TYPES = {"offer", "launch_msrp", "reference_1ku"}
 PROVENANCE_KEYS = {"source_uri", "checked_at", "verification_status", "notes"}
+# A numeric fact value is never negative. In these units (physical quantities and prices) it
+# must also be above 0; counts such as cores, lanes or slots may be 0.
+POSITIVE_UNITS = {"W", "mm", "GB", "TB", "MB", "GB/s", "GHz", "MT/s", "bit", "USD"}
+CURRENCIES = {"USD"}  # check_builds.py sums price amounts and labels the total USD
 
 errors: list[str] = []
 
@@ -108,6 +112,17 @@ def check_facts(path: pathlib.Path, node, where: str, cited: set[str], updated_a
         for key in ("unit", "locator", "note"):
             if key in node and (not isinstance(node[key], str) or not node[key].strip()):
                 err(path, f"{where}: {key} must be nonempty text when present")
+        value = node.get("value")
+        if isinstance(value, (int, float)) and not isinstance(value, bool):
+            if value < 0 or (value == 0 and node.get("unit") in POSITIVE_UNITS):
+                bound = "above 0" if node.get("unit") in POSITIVE_UNITS else "0 or more"
+                err(path, f"{where}: value {value} must be {bound}")
+        elif isinstance(value, dict) and "amount" in value:
+            amount = value["amount"]
+            if isinstance(amount, bool) or not isinstance(amount, (int, float)) or amount <= 0:
+                err(path, f"{where}: amount {amount!r} must be a number above 0")
+            if value.get("currency") not in CURRENCIES:
+                err(path, f"{where}: currency {value.get('currency')!r} not in {sorted(CURRENCIES)}")
         return
     if isinstance(node, dict):
         for k, v in node.items():
@@ -134,6 +149,9 @@ def main() -> int:
                 err(path, f"only {sorted(ALLOWED_SUFFIXES)} files belong under catalog/proposed")
             if path.stat().st_size > MAX_FILE_BYTES:
                 err(path, f"{path.stat().st_size} bytes exceeds {MAX_FILE_BYTES}; split it or keep it out of git")
+            if path.suffix == ".json" and (path.parent.parent != PROPOSED or path.parent.name not in KINDS):
+                # check_builds.py loads every catalog/proposed/*/*.json, but only kind directories are checked here.
+                err(path, f"JSON outside a kind directory; records belong in catalog/proposed/<kind>/ for kind in {list(KINDS)}")
 
     records: dict[str, tuple[str, pathlib.Path, dict]] = {}
     for kind in KINDS:
