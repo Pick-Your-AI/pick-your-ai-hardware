@@ -114,6 +114,33 @@ class IllustrativeFixtureTest(unittest.TestCase):
                 if expected == "conditional":
                     self.assertTrue(any(u["blocks"] and "cooler" in u["name"] for u in result["unknowns"]))
 
+    def test_missing_fit_dimension_is_a_blocking_unknown(self):
+        # A null length or height (or a null case limit) must not pass silently.
+        base = next(b for b in FIXTURES["builds"] if b["id"] == "am5-baseline")
+        items = {d["id"]: d for d in FIXTURES["items"]}
+        self.assertEqual(pc.check(*pc.resolve_build(base, items))["status"], "valid")
+        cases = [
+            ("gpu length", "gpus", "length_mm", "GPU", "length"),
+            ("psu length", "psu", "length_mm", "PSU length", None),
+            ("cooler height", "cooler", "height_mm", "cooler height", None),
+            ("case gpu limit", "case", "max_gpu_length_mm", "GPU", "length"),
+            ("case psu limit", "case", "max_psu_length_mm", "PSU length", None),
+            ("case cooler limit", "case", "max_cooler_height_mm", "cooler height", None),
+        ]
+        for label, slot, field, needle, needle2 in cases:
+            with self.subTest(missing=label):
+                ref = base["parts"][slot]
+                ref = ref[0] if isinstance(ref, list) else ref["ref"] if isinstance(ref, dict) else ref
+                self.assertIn(field, items[ref]["spec"], f"fixture {ref} lacks {field}")
+                changed = {**items[ref], "spec": {**items[ref]["spec"], field: None}}
+                result = pc.check(*pc.resolve_build(base, {**items, ref: changed}))
+                self.assertEqual(result["status"], "conditional", result)
+                self.assertTrue(
+                    any(u["blocks"] and needle in u["name"] and (needle2 is None or needle2 in u["name"])
+                        for u in result["unknowns"]),
+                    result["unknowns"],
+                )
+
     def test_builds(self):
         items = {d["id"]: d for d in FIXTURES["items"]}
         for b in FIXTURES["builds"]:
