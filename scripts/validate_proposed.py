@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import datetime
 import json
+import math
 import pathlib
 import re
 import sys
@@ -114,15 +115,25 @@ def check_facts(path: pathlib.Path, node, where: str, cited: set[str], updated_a
                 err(path, f"{where}: {key} must be nonempty text when present")
         value = node.get("value")
         if isinstance(value, (int, float)) and not isinstance(value, bool):
-            if value < 0 or (value == 0 and node.get("unit") in POSITIVE_UNITS):
-                bound = "above 0" if node.get("unit") in POSITIVE_UNITS else "0 or more"
+            unit = node.get("unit")
+            unit_is_positive = isinstance(unit, str) and unit in POSITIVE_UNITS
+            if not math.isfinite(value):
+                err(path, f"{where}: value {value} must be a finite number")
+            elif value < 0 or (value == 0 and unit_is_positive):
+                bound = "above 0" if unit_is_positive else "0 or more"
                 err(path, f"{where}: value {value} must be {bound}")
         elif isinstance(value, dict) and "amount" in value:
             amount = value["amount"]
-            if isinstance(amount, bool) or not isinstance(amount, (int, float)) or amount <= 0:
-                err(path, f"{where}: amount {amount!r} must be a number above 0")
-            if value.get("currency") not in CURRENCIES:
-                err(path, f"{where}: currency {value.get('currency')!r} not in {sorted(CURRENCIES)}")
+            if (
+                isinstance(amount, bool)
+                or not isinstance(amount, (int, float))
+                or not math.isfinite(amount)
+                or amount <= 0
+            ):
+                err(path, f"{where}: amount {amount!r} must be a finite number above 0")
+            currency = value.get("currency")
+            if not isinstance(currency, str) or currency not in CURRENCIES:
+                err(path, f"{where}: currency {currency!r} not in {sorted(CURRENCIES)}")
         return
     if isinstance(node, dict):
         for k, v in node.items():
