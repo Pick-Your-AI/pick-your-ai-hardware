@@ -285,6 +285,8 @@ def coverage_report(cov: dict, observations: list[dict]) -> list[dict]:
             retail = [f"{e['source']}:{e['rate_id']} {e['amount']} {e['currency']}" for e in ext if e["kind"] == "retail_offer"]
             retail += [f"local:{o['id']} {o['price']['amount']} {o['price']['currency']}" for o in local if o["kind"] == "retail_offer"]
             unavailable = [f"local:{o['id']} ({o['availability']})" for o in local if o["kind"] == "unavailable"]
+            unavailable += [f"{e['source']}:{e.get('rate_id')} ({e.get('availability', 'unavailable')})"
+                            for e in ext if e["kind"] == "unavailable"]
             msrp = [f"{e['source']}:{e['rate_id']} {e['amount']} {e['currency']}" for e in ext if e["kind"] == "launch_msrp"]
             msrp += [f"local:{o['id']} {o['price']['amount']} {o['price']['currency']}" for o in local if o["kind"] == "launch_msrp"]
             row.update(retail=retail, unavailable=unavailable, msrp=msrp, msrp_gap=t.get("msrp_gap"))
