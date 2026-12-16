@@ -3,20 +3,20 @@
   "contract_status": "proposed",
   "catalog_source": {
     "repo": "https://github.com/Pick-Your-AI/pick-your-ai-research",
-    "commit": "01608126652bd67bafd61763039a2e2d9ffaf8e1",
+    "commit": "713d22060594552e6d541aa086af9079e22427d0",
     "path": "catalog/proposals/",
     "note": "Targets are every T2 accelerator and compute_profile CatalogItem proposal at this commit, with its exact version."
   },
   "external_sources": {
     "research-pr-532": {
       "url": "https://github.com/Pick-Your-AI/pick-your-ai-research/pull/532",
-      "commit": "bb95bce54e83cb81379894a175b924da22300b1b",
-      "state": "open"
+      "commit": "ce48ef4e24f8ecfe11d8820ed3751b96fef36ba8",
+      "state": "merged"
     },
     "hardware-pr-2": {
       "url": "https://github.com/Pick-Your-AI/pick-your-ai-hardware/pull/2",
-      "commit": "27969803ab491435f59d1fb87a26ff5d9edea21d",
-      "state": "open"
+      "commit": "6524541018ae085a85caff3cd6e1bed761b3d7b8",
+      "state": "merged"
     }
   },
   "requirements": {
