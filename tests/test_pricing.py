@@ -120,10 +120,16 @@ class RepositoryData(unittest.TestCase):
                 self.assertNotIn("/current/", o["source_uri"])
 
     def test_external_gpu_hour_references_match_derivation(self):
-        inst = {o["catalog_item_id"]: o for o in self.obs if o["kind"] == "instance_hour"}
-        for e in self.cov["external_observations"]:
-            if e["kind"] == "derived_gpu_hour":
-                self.assertEqual(Decimal(e["amount"]), pricing.per_gpu_hour(inst[e["catalog_item_id"]]))
+        for ref in self.cov["external_observations"]:
+            if ref["kind"] != "derived_gpu_hour":
+                continue
+            with self.subTest(rate_id=ref["rate_id"]):
+                derived = {
+                    (pricing.per_gpu_hour(obs), obs["price"]["currency"])
+                    for obs in self.obs
+                    if obs["kind"] == "instance_hour" and obs["catalog_item_id"] == ref["catalog_item_id"]
+                }
+                self.assertIn((Decimal(ref["amount"]), ref["currency"]), derived)
 
 
 class Rejections(unittest.TestCase):
@@ -247,6 +253,33 @@ class Rejections(unittest.TestCase):
                          "valid_from": "2026-12-04T00:00:00Z", "price_type": "list",
                          "provenance": {"checked_at": "2026-12-04T00:00:00Z", "verification_status": "unverified"}}]}
         self.assertTrue(any("meter 'instance_hour' not in v1" in p for p in pricing.check_v1_pricebook(pb)))
+
+
+class DerivedRateCrosscheck(unittest.TestCase):
+    def check_rates(self, prices):
+        ref = {"source": "research-pr-532", "file": "compute.json", "rate_id": "rate.test",
+               "catalog_item_id": "profile.test", "meter": "gpu_hour", "kind": "derived_gpu_hour",
+               "amount": "2.50", "currency": "USD"}
+        cov = {"external_observations": [ref], "_targets": {"profile.test": {"catalog_item_version": "v1"}}}
+        rate = {"id": "rate.test", "catalog_item_id": "profile.test", "catalog_item_version": "v1",
+                "meter": "gpu_hour", "unit_price": {"amount": "2.50", "currency": "USD"}}
+        obs = [{"kind": "instance_hour", "catalog_item_id": "profile.test", "gpus_per_instance": 2,
+                "price": {"amount": amount, "currency": currency}} for amount, currency in prices]
+        with tempfile.TemporaryDirectory() as folder:
+            path = pathlib.Path(folder) / ref["file"]
+            path.write_text(json.dumps({"rates": [rate]}), encoding="utf-8")
+            return pricing.crosscheck(cov, obs, [path])
+
+    def test_amount_and_currency_must_match_the_same_observation(self):
+        prices = [("6.00", "USD"), ("5.00", "CAD")]
+        problems = self.check_rates(prices)
+        self.assertTrue(any("rate.test" in p and "CAD" in p and "USD" in p for p in problems), problems)
+        self.assertEqual(problems, self.check_rates(reversed(prices)))
+
+    def test_matching_observation_is_independent_of_ledger_order(self):
+        prices = [("5.00", "USD"), ("6.00", "USD")]
+        self.assertEqual(self.check_rates(prices), [])
+        self.assertEqual(self.check_rates(reversed(prices)), [])
 
 
 class Crosscheck(unittest.TestCase):
