@@ -411,6 +411,33 @@ class CoverageReport(unittest.TestCase):
             s.close()
 
 
+class DerivedRateCrosscheck(unittest.TestCase):
+    def check_rates(self, prices):
+        ref = {"source": "research-pr-532", "file": "compute.json", "rate_id": "rate.test",
+               "catalog_item_id": "profile.test", "meter": "gpu_hour", "kind": "derived_gpu_hour",
+               "amount": "2.50", "currency": "USD"}
+        cov = {"external_observations": [ref], "_targets": {"profile.test": {"catalog_item_version": "v1"}}}
+        rate = {"id": "rate.test", "catalog_item_id": "profile.test", "catalog_item_version": "v1",
+                "meter": "gpu_hour", "unit_price": {"amount": "2.50", "currency": "USD"}}
+        obs = [{"kind": "instance_hour", "catalog_item_id": "profile.test", "gpus_per_instance": 2,
+                "price": {"amount": amount, "currency": currency}} for amount, currency in prices]
+        with tempfile.TemporaryDirectory() as folder:
+            path = pathlib.Path(folder) / ref["file"]
+            path.write_text(json.dumps({"rates": [rate]}), encoding="utf-8")
+            return pricing.crosscheck(cov, obs, [path])
+
+    def test_amount_and_currency_must_match_the_same_observation(self):
+        prices = [("6.00", "USD"), ("5.00", "CAD")]
+        problems = self.check_rates(prices)
+        self.assertTrue(any("rate.test" in p and "CAD" in p and "USD" in p for p in problems), problems)
+        self.assertEqual(problems, self.check_rates(reversed(prices)))
+
+    def test_matching_observation_is_independent_of_ledger_order(self):
+        prices = [("5.00", "USD"), ("6.00", "USD")]
+        self.assertEqual(self.check_rates(prices), [])
+        self.assertEqual(self.check_rates(reversed(prices)), [])
+
+
 class Crosscheck(unittest.TestCase):
     compute = "pricing/proposals/compute.json"
     retail_book = "pricing/proposals/retail.json"
