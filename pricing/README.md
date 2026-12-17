@@ -1,11 +1,11 @@
 # Hardware price observations
 
-**Status: proposed.** Dated retail, MSRP and cloud-rate observations for the T2 accelerators and AWS compute profiles in [pick-your-ai-research](https://github.com/Pick-Your-AI/pick-your-ai-research) `catalog/proposals/` (commit `01608126`). This is not a v1 Pricebook. `scripts/pricing.py export` turns it into one, and research #40 owns contract changes.
+**Proposed observations.** The target list follows [Research catalog proposals at `713d2206`](https://github.com/Pick-Your-AI/pick-your-ai-research/tree/713d22060594552e6d541aa086af9079e22427d0/catalog/proposals). The export command produces a v1 Pricebook for review. Research #40 owns contract changes.
 
 | File | What |
 |---|---|
 | `observations/*.json` | observation ledgers (`proposed-0.1`), one entry per observed price or confirmed absence |
-| `coverage.json` | the 18 targets (16 accelerators, 2 compute profiles) with exact catalog versions, plus observations other open PRs already hold, by reference |
+| `coverage.json` | the 18 versioned targets (16 accelerators, 2 compute profiles) and references to merged pricebooks and board records |
 | `../scripts/pricing.py` | validate, coverage report, v1 export, cross-check against external pricebooks |
 | `../tests/test_pricing.py` | unit tests (stdlib `unittest`) |
 
@@ -15,7 +15,7 @@
 python scripts/pricing.py validate
 python scripts/pricing.py coverage            # exits 1 on any gap
 python scripts/pricing.py export --out /tmp/pricebook.json
-python scripts/pricing.py crosscheck research-pr532/pricing/proposals/t2-*.json
+python scripts/pricing.py crosscheck ../pick-your-ai-research/pricing/proposals/t2-accelerator-retail-2026-12-03.json ../pick-your-ai-research/pricing/proposals/t2-compute-gpu-hour-2026-12-03.json
 python -m unittest discover -s tests -v
 ```
 
@@ -71,6 +71,14 @@ Retail offers use each seller's displayed currency. The EliteHubs RTX 4090 listi
 | A100 80GB PCIe | ServerSupply, USD 25,775.00, "brand new", NVIDIA 900-21001-0020-100 | HTTP 403; automated fetch refused |
 | RTX 4090 (PNY VCG409024TFXPB1 add-in board) | Newegg listing, USD 4,999.00, sold and shipped by marketplace seller Alliance Group (USA), not Newegg | HTTP 403; automated fetch refused |
 
+## Source reconciliation (2026-12-12)
+
+Research [#532](https://github.com/Pick-Your-AI/pick-your-ai-research/pull/532) merged at `ce48ef4e` and includes [#541](https://github.com/Pick-Your-AI/pick-your-ai-research/pull/541) at `68fa601d`. Hardware [#2](https://github.com/Pick-Your-AI/pick-your-ai-hardware/pull/2) merged at `65245410`. The full commits are in `coverage.json`. The observation dates and the two AWS offer versions above remain unchanged.
+
+Merged retail coverage is 14 of 16 accelerators. The two remaining observations are proposals in this draft. SabrePC listed an A100 PCIe board and EliteHubs listed a PNY RTX 4090, both out of stock. Neither listing establishes a buyable price or the total with tax and shipping. The A100 observation applies only to the PCIe SKU. Keep it separate from SXM and cloud pricing. Both AWS profiles have merged GPU-hour rates. The eight-GPU instance is billed as a whole.
+
+Request scope and source-rights review before proposing additional v1 rates. [Research #40](https://github.com/Pick-Your-AI/pick-your-ai-research/issues/40#issuecomment-7644849697) records the recommendation to discuss future contract changes in [draft #538](https://github.com/Pick-Your-AI/pick-your-ai-research/pull/538). Recount the versioned targets if the catalog changes.
+
 ## Review notes on the upstream work
 
 - **research #532** has one retail observation for 14 of 16 accelerators and covers both AWS profiles. A100 80GB and RTX 4090 are missing, and it has no MSRPs. Every retail row is `price_type: list`, which v1 allows, but that label can't tell a shelf price from an MSRP: the only distinction is the conditions text. The RTX 5090 row is an out-of-stock list price (all 13 boards were unavailable), and the RTX 5080 row conflicts between markup and visible stock text. The p4de `gpu_hour` is derived (÷8), which the conditions say. The instance-hour price is recorded only in prose.
@@ -83,4 +91,4 @@ Retail offers use each seller's displayed currency. The EliteHubs RTX 4090 listi
 3. **No way to record "checked, no price".** v1 rates need `unit_price`. Proposal: a separate availability observation, outside `rates`, so a missing price never enters arithmetic. Migration: additive, new optional array.
 4. **No retailer, availability or vendor effective-date fields.** These are in `conditions` free text today. Proposal: optional `seller`, `availability`, `vendor_effective_at`. Migration: additive.
 
-Until #40 decides, `export` keeps all of this in `conditions` and `provenance.notes`.
+The frozen v1 export keeps the extra detail in `conditions` and `provenance.notes`.
