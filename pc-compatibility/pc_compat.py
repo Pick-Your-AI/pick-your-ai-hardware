@@ -400,14 +400,20 @@ def check(parts: dict, settings: dict | None = None) -> dict:
                 warnings.append(f"{ff} board fits by size; mounting-hole pattern is not modelled")
         elif not (kc["board_form_factors"] and ff):
             unknown("board size or case board limit not stated")
-        if kc.get("max_gpu_length_mm") is not None:
-            for g in gpus:
-                gl = g["compat"].get("length_mm")
-                if gl is not None and gl > kc["max_gpu_length_mm"]:
-                    reasons.append(f"GPU {g['item_ref']} {gl} mm exceeds case limit {kc['max_gpu_length_mm']} mm")
-        if psu and kc.get("max_psu_length_mm") is not None and psu["item"]["compat"].get("length_mm") is not None:
-            if psu["item"]["compat"]["length_mm"] > kc["max_psu_length_mm"]:
-                reasons.append(f"PSU {psu['item']['compat']['length_mm']} mm exceeds case limit {kc['max_psu_length_mm']} mm")
+        # A missing measurement or limit is a blocking unknown, never a silent pass.
+        gmax = kc.get("max_gpu_length_mm")
+        for g in gpus:
+            gl = g["compat"].get("length_mm")
+            if gl is None or gmax is None:
+                unknown(f"GPU {g['item_ref']} length or case GPU length limit not stated")
+            elif gl > gmax:
+                reasons.append(f"GPU {g['item_ref']} {gl} mm exceeds case limit {gmax} mm")
+        if psu:
+            pl, pmax = psu["item"]["compat"].get("length_mm"), kc.get("max_psu_length_mm")
+            if pl is None or pmax is None:
+                unknown("PSU length or case PSU length limit not stated")
+            elif pl > pmax:
+                reasons.append(f"PSU {pl} mm exceeds case limit {pmax} mm")
         pf = psu["item"]["compat"].get("form_factor") if psu else None
         if psu and kc["psu_form_factors"] and pf and pf not in kc["psu_form_factors"]:
             reasons.append(f"case does not take a {pf} PSU")
@@ -415,7 +421,9 @@ def check(parts: dict, settings: dict | None = None) -> dict:
             unknown("PSU form factor or case PSU form factors not stated", blocks=False)
         if cooler and cooler["compat"]["cooler_type"] == "air":
             h, hmax = cooler["compat"].get("height_mm"), kc.get("max_cooler_height_mm")
-            if h is not None and hmax is not None and h > hmax:
+            if h is None or hmax is None:
+                unknown("air cooler height or case cooler height limit not stated")
+            elif h > hmax:
                 reasons.append(f"cooler {h} mm exceeds case limit {hmax} mm")
     else:
         unknown("case not selected")
