@@ -226,6 +226,12 @@ class RecordRules(unittest.TestCase):
         self.assertError(errs, "must equal the pinned coverage commit")
 
 
+    def test_checked_at_must_be_a_real_date(self):
+        rec = copy.deepcopy(self.r5090)
+        rec["checked_at"] = "2026-02-30"
+        self.assertError(errors_for(rec), "checked_at must be YYYY-MM-DD")
+
+
 class TreeRules(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp(prefix="accel-specs-test-")
@@ -255,6 +261,15 @@ class TreeRules(unittest.TestCase):
         errors, _, _ = self.run_validate()
         self.assertTrue(any("not cited by any record ['zz-unused-source']" in e for e in errors), errors)
         self.assertTrue(any("sources.json: not in canonical form" in e for e in errors), errors)
+
+    def test_retrieved_at_must_be_a_real_date(self):
+        path = os.path.join(self.root, "sources.json")
+        doc = load(path)
+        doc["sources"][0]["retrieved_at"] = "2031-02-30"
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(V.canonical(doc))
+        errors, _, _ = self.run_validate()
+        self.assertTrue(any("retrieved_at must be YYYY-MM-DD" in e for e in errors), errors)
 
     def test_evidence_hashes(self):
         ev = os.path.join(self.tmp, "evidence")

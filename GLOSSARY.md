@@ -1,5 +1,7 @@
 # Hardware glossary
 
+**Branded copies:** [PDF, Word and web page](https://github.com/Pick-Your-AI/Knowledge-Base/tree/main/documents/glossaries/hardware)
+
 Draft mapping for review, based on current records and validators. Existing IDs reuse Knowledge-Base definitions verbatim; new `term.hardware.*` IDs are proposals, not frozen concepts. Every entry attaches to an existing upper class. Local field bindings below do not change the shared contract or validate vendor claims.
 
 | Label / ID | Definition | Upper class | Source |

@@ -1,5 +1,7 @@
 # Hardware vocabulary roadmap
 
+**Branded copies:** [PDF, Word and web page](https://github.com/Pick-Your-AI/Knowledge-Base/tree/main/documents/roadmaps/hardware)
+
 This is a review proposal for issues [#10](https://github.com/Pick-Your-AI/pick-your-ai-hardware/issues/10)–[#14](https://github.com/Pick-Your-AI/pick-your-ai-hardware/issues/14), rolling up to [Knowledge-Base #10](https://github.com/Pick-Your-AI/Knowledge-Base/issues/10).
 
 | Milestone | Status | Exit evidence |
