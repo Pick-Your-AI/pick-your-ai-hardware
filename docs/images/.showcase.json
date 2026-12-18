@@ -1,8 +1,9 @@
 {
+ "config_sha256": "300b5450ece5975a6c6b35a7550fd3e8921fad5cd5d31a727fdd69af2f4db4e1",
  "evidence": {
   "config_sha256": "300b5450ece5975a6c6b35a7550fd3e8921fad5cd5d31a727fdd69af2f4db4e1",
   "inputs": {
-   "description": "Hardware catalog for Pick Your AI: GPUs, accelerators, PC parts and complete systems, with specs, prices and measurements, built on the shared contract in pick-your-ai-research.",
+   "description": "Source-cited hardware catalog proposals, compatibility checks, and accelerator specs for Pick Your AI.",
    "icon_sha256": "53cfc576f201e0e806290cd4473a0440fb18f0764c0b23b72d48df70b2733e9a",
    "language": "Python",
    "license": "MIT",
@@ -12,7 +13,9 @@
    "topics": [
     "ai-accelerators",
     "ai-stack",
+    "contract",
     "data-catalog",
+    "dataset",
     "gpu",
     "hardware",
     "pc-parts",
@@ -22,13 +25,7 @@
    "type": "dataset",
    "visibility": "public"
   },
-  "missing": [
-   "generation:docs/images/banner.png",
-   "generation:docs/images/card.svg",
-   "staged:README.md",
-   "staged:docs/images/banner.png",
-   "staged:docs/images/card.svg"
-  ],
+  "missing": [],
   "outputs": {
    "README.md": {
     "sha256": "d8004879d455bdb4f12e64aab9460e721e2e2f876b333a1c6114e76311be517e"
@@ -44,19 +41,31 @@
   "scope": "recorded-outputs",
   "version": 1
  },
+ "fingerprint": "475ab2f84f9b083a10eb472aacbd0a7051fb6b37a46f12bda12f5892aeff5450",
+ "inputs": {
+  "description": "Source-cited hardware catalog proposals, compatibility checks, and accelerator specs for Pick Your AI.",
+  "icon_sha256": "53cfc576f201e0e806290cd4473a0440fb18f0764c0b23b72d48df70b2733e9a",
+  "language": "Python",
+  "license": "MIT",
+  "override_sha256": "8667031a7650edf751a1662323cb2adfd20cb6bc08370ea447dc9c9538a84b52",
+  "owner": "Pick-Your-AI",
+  "repo": "pick-your-ai-hardware",
+  "topics": [
+   "ai-accelerators",
+   "ai-stack",
+   "contract",
+   "data-catalog",
+   "dataset",
+   "gpu",
+   "hardware",
+   "pc-parts",
+   "pick-your-ai",
+   "pricing"
+  ],
+  "type": "dataset",
+  "visibility": "public"
+ },
  "outputs": {
-  "README.md": {
-   "bytes": 8256,
-   "fingerprint": "03e53b140d596a9479a42f86cb443c78929b4a17033cd7d58c5184fd72caf5d5",
-   "repository_id": 1481587224,
-   "sha256": "d8004879d455bdb4f12e64aab9460e721e2e2f876b333a1c6114e76311be517e",
-   "staged_description": {
-    "live_description_sha256": "b63dc2742e16fb29674ef2ae52748663c89c88e6f800cdaa864db55441526f60",
-    "sha256": "af6bc30ed6ed27ce98ee6cccecb646991bf8a9e3e5b168d16ee3f20f34e25c85",
-    "text": "Source-cited hardware catalog proposals, compatibility checks, and accelerator specs for Pick Your AI."
-   },
-   "tagline_sha256": "93dfe6a5296e1aed16391f08eaf4e3087fa581b317b952519a5a2058a7746846"
-  },
   "banner.png": {
    "bytes": 158668,
    "chips": [
@@ -94,7 +103,7 @@
      "text": "Python"
     }
    ],
-   "fingerprint": "fc6fbd41d9abe6b4945a770fbfdceac68570dd9c8140357917d4c86da1c1bf7e",
+   "fingerprint": "475ab2f84f9b083a10eb472aacbd0a7051fb6b37a46f12bda12f5892aeff5450",
    "icon_source": "repo",
    "px": [
     2560,
@@ -102,30 +111,20 @@
    ],
    "repository_id": 1481587224,
    "scale": 2,
-   "sha256": "be6387a62fb090becf42b19ac24f8bf8d2612b0394011312a14228006b78f9d5",
-   "staged_description": {
-    "live_description_sha256": "b63dc2742e16fb29674ef2ae52748663c89c88e6f800cdaa864db55441526f60",
-    "sha256": "af6bc30ed6ed27ce98ee6cccecb646991bf8a9e3e5b168d16ee3f20f34e25c85",
-    "text": "Source-cited hardware catalog proposals, compatibility checks, and accelerator specs for Pick Your AI."
-   }
+   "sha256": "be6387a62fb090becf42b19ac24f8bf8d2612b0394011312a14228006b78f9d5"
   },
   "card.svg": {
    "bytes": 32045,
-   "fingerprint": "fc6fbd41d9abe6b4945a770fbfdceac68570dd9c8140357917d4c86da1c1bf7e",
+   "fingerprint": "475ab2f84f9b083a10eb472aacbd0a7051fb6b37a46f12bda12f5892aeff5450",
    "repository_id": 1481587224,
-   "sha256": "9202b526d6fd1a998328f810dd5bd1f9e8bafce433f42de8ca7d63fcc5c33ad5",
-   "staged_description": {
-    "live_description_sha256": "b63dc2742e16fb29674ef2ae52748663c89c88e6f800cdaa864db55441526f60",
-    "sha256": "af6bc30ed6ed27ce98ee6cccecb646991bf8a9e3e5b168d16ee3f20f34e25c85",
-    "text": "Source-cited hardware catalog proposals, compatibility checks, and accelerator specs for Pick Your AI."
-   }
+   "sha256": "9202b526d6fd1a998328f810dd5bd1f9e8bafce433f42de8ca7d63fcc5c33ad5"
   }
  },
  "provenance": {
-  "fingerprint": "03e53b140d596a9479a42f86cb443c78929b4a17033cd7d58c5184fd72caf5d5",
-  "first_run_at": "2026-12-18T02:10:30Z",
-  "last_changed_at": "2026-12-18T02:10:30Z",
-  "last_run_at": "2026-12-18T02:10:30Z",
+  "fingerprint": "475ab2f84f9b083a10eb472aacbd0a7051fb6b37a46f12bda12f5892aeff5450",
+  "first_run_at": "2026-12-18T20:19:55Z",
+  "last_changed_at": "2026-12-18T20:19:55Z",
+  "last_run_at": "2026-12-18T20:19:55Z",
   "publisher": "CompleteTech LLC",
   "run_count": 1,
   "skill": "github-showcase-skill",
