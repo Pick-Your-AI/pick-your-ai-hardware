@@ -1,6 +1,6 @@
 # Contributing
 
-Follow the [organization contribution rules](https://github.com/Pick-Your-AI/.github/blob/main/CONTRIBUTING.md) and [AGENTS.md](AGENTS.md). Changes use branches and pull requests (`contrib/<handle>/<topic>` or a short topic branch). An independent approval of the latest push is required before merge. Never bypass reviews or branch protections.
+Follow the [organization contribution rules](https://github.com/Pick-Your-AI/.github/blob/main/CONTRIBUTING.md) for branch naming, required checks, independent review and merging. See [AGENTS.md](AGENTS.md) for repository-specific guidance.
 
 Search the repository (`README.md`, [INDEX.md](INDEX.md), [GLOSSARY.md](GLOSSARY.md), [ROADMAP.md](ROADMAP.md), and [llms.txt](llms.txt)) before proposing changes. Preserve `catalog/proposed/` vs. accepted-record boundaries: do not invent specs, prices, or compatibility claims without primary sources. Do not commit secrets, private data, or unverified commercial claims.
 
