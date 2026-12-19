@@ -1,0 +1,147 @@
+{
+ "config_sha256": "300b5450ece5975a6c6b35a7550fd3e8921fad5cd5d31a727fdd69af2f4db4e1",
+ "evidence": {
+  "config_sha256": "300b5450ece5975a6c6b35a7550fd3e8921fad5cd5d31a727fdd69af2f4db4e1",
+  "inputs": {
+   "description": "Source-cited hardware catalog proposals, compatibility checks, and accelerator specs for Pick Your AI.",
+   "icon_sha256": "53cfc576f201e0e806290cd4473a0440fb18f0764c0b23b72d48df70b2733e9a",
+   "language": "Python",
+   "license": "MIT",
+   "override_sha256": "8667031a7650edf751a1662323cb2adfd20cb6bc08370ea447dc9c9538a84b52",
+   "owner": "Pick-Your-AI",
+   "repo": "pick-your-ai-hardware",
+   "topics": [
+    "ai-accelerators",
+    "ai-stack",
+    "contract",
+    "data-catalog",
+    "dataset",
+    "gpu",
+    "hardware",
+    "pc-parts",
+    "pick-your-ai",
+    "pricing"
+   ],
+   "type": "dataset",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "d8004879d455bdb4f12e64aab9460e721e2e2f876b333a1c6114e76311be517e"
+   },
+   "docs/images/banner.png": {
+    "sha256": "be6387a62fb090becf42b19ac24f8bf8d2612b0394011312a14228006b78f9d5"
+   },
+   "docs/images/card.svg": {
+    "sha256": "9202b526d6fd1a998328f810dd5bd1f9e8bafce433f42de8ca7d63fcc5c33ad5"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "475ab2f84f9b083a10eb472aacbd0a7051fb6b37a46f12bda12f5892aeff5450",
+ "inputs": {
+  "description": "Source-cited hardware catalog proposals, compatibility checks, and accelerator specs for Pick Your AI.",
+  "icon_sha256": "53cfc576f201e0e806290cd4473a0440fb18f0764c0b23b72d48df70b2733e9a",
+  "language": "Python",
+  "license": "MIT",
+  "override_sha256": "8667031a7650edf751a1662323cb2adfd20cb6bc08370ea447dc9c9538a84b52",
+  "owner": "Pick-Your-AI",
+  "repo": "pick-your-ai-hardware",
+  "topics": [
+   "ai-accelerators",
+   "ai-stack",
+   "contract",
+   "data-catalog",
+   "dataset",
+   "gpu",
+   "hardware",
+   "pc-parts",
+   "pick-your-ai",
+   "pricing"
+  ],
+  "type": "dataset",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 158668,
+   "chips": [
+    {
+     "box": [
+      520,
+      240.8,
+      156.5,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "240+ Records"
+    },
+    {
+     "box": [
+      688.5,
+      240.8,
+      160.7,
+      38
+     ],
+     "kind": "attr",
+     "source": "override",
+     "text": "JSON Schema"
+    },
+    {
+     "box": [
+      861.3,
+      240.8,
+      96.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "override",
+     "text": "Python"
+    }
+   ],
+   "fingerprint": "475ab2f84f9b083a10eb472aacbd0a7051fb6b37a46f12bda12f5892aeff5450",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1481587224,
+   "scale": 2,
+   "sha256": "be6387a62fb090becf42b19ac24f8bf8d2612b0394011312a14228006b78f9d5"
+  },
+  "card.svg": {
+   "bytes": 32045,
+   "fingerprint": "475ab2f84f9b083a10eb472aacbd0a7051fb6b37a46f12bda12f5892aeff5450",
+   "repository_id": 1481587224,
+   "sha256": "9202b526d6fd1a998328f810dd5bd1f9e8bafce433f42de8ca7d63fcc5c33ad5"
+  }
+ },
+ "provenance": {
+  "fingerprint": "475ab2f84f9b083a10eb472aacbd0a7051fb6b37a46f12bda12f5892aeff5450",
+  "first_run_at": "2026-12-18T20:19:55Z",
+  "last_changed_at": "2026-12-18T20:19:55Z",
+  "last_run_at": "2026-12-18T20:19:55Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "Pick-Your-AI/pick-your-ai-hardware",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
