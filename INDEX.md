@@ -9,6 +9,7 @@ The local data and schema extensions remain proposals. The shared contract lives
 | [scripts/validate_proposed.py](scripts/validate_proposed.py) | Local proposed-kind, basis, provenance and reference validation |
 | [scripts/check_builds.py](scripts/check_builds.py) | Build memory accounting, compatibility outcomes and price derivations |
 | [catalog/proposed/](catalog/proposed/) | Source-cited provisional component, system, offer and reference-build records |
+| [pc-compatibility/README.md](pc-compatibility/README.md) | Typed compatibility proposal, rule meanings and source-backed versus illustrative vocabulary |
 | [pc-compatibility/vocab.json](pc-compatibility/vocab.json) | Typed socket, memory and form-factor IDs and aliases |
 | [pc-compatibility/compat-fields.vnext.schema.json](pc-compatibility/compat-fields.vnext.schema.json) | Proposed typed compatibility blocks |
 | [pc-compatibility/pc_compat.py](pc-compatibility/pc_compat.py) | Typed compatibility normalizer and checker |
