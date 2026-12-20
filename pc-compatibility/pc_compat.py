@@ -257,6 +257,8 @@ def normalize(doc: dict) -> dict:
         ct = fv(spec.get("cooler_type"))
         c["cooler_type"] = ct if ct in ("air", "aio") else out.miss("cooler_type", ct, "not air or aio")
         c["height_mm"] = _num(fv(spec.get("height_mm")))
+        if c["height_mm"] is None and c["cooler_type"] == "air":
+            out.miss("height_mm", fv(spec.get("height_mm")), "not stated")
         c["radiator_mm"] = _num(fv(spec.get("radiator_mm")))
     elif kind == "chassis":
         forms = []
@@ -270,8 +272,14 @@ def normalize(doc: dict) -> dict:
         mb = fv(spec.get("max_board_mm"))
         c["max_board_mm"] = {"w": mb["w"], "d": mb["d"]} if isinstance(mb, dict) else out.miss("max_board_mm", mb, "not stated")
         c["max_gpu_length_mm"] = _num(fv(spec.get("max_gpu_length_mm")))
+        if c["max_gpu_length_mm"] is None:
+            out.miss("max_gpu_length_mm", fv(spec.get("max_gpu_length_mm")), "not stated")
         c["max_psu_length_mm"] = _num(fv(spec.get("max_psu_length_mm")))
+        if c["max_psu_length_mm"] is None:
+            out.miss("max_psu_length_mm", fv(spec.get("max_psu_length_mm")), "not stated")
         c["max_cooler_height_mm"] = _num(fv(spec.get("max_cooler_height_mm")))
+        if c["max_cooler_height_mm"] is None:
+            out.miss("max_cooler_height_mm", fv(spec.get("max_cooler_height_mm")), "not stated")
         tr = fv(spec.get("top_radiator_mm"))
         trs = sorted({_num(x) for x in tr if _num(x) is not None}) if isinstance(tr, list) else []
         c["top_radiator_mm"] = trs or out.miss("top_radiator_mm", tr, "no top radiator sizes stated")
@@ -287,6 +295,8 @@ def normalize(doc: dict) -> dict:
         if not rows:
             out.miss("continuous_w", None, "no continuous rating")
         c["length_mm"] = _num(fv(spec.get("length_mm")))
+        if c["length_mm"] is None:
+            out.miss("length_mm", fv(spec.get("length_mm")), "not stated")
     elif kind == "gpu":
         c["accelerator_ref"] = spec.get("accelerator_ref")
         if c["accelerator_ref"] is None:
@@ -294,6 +304,8 @@ def normalize(doc: dict) -> dict:
         c["board_power_w"] = _num(fv(spec.get("board_power_w")))
         c["required_system_power_w"] = _num(fv(spec.get("required_system_power_w")))
         c["length_mm"] = _num(fv(spec.get("length_mm")))
+        if c["length_mm"] is None:
+            out.miss("length_mm", fv(spec.get("length_mm")), "not stated")
     else:
         raise ValueError(f"no compat block defined for kind {kind!r}")
     return out.doc

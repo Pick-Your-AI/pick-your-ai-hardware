@@ -228,6 +228,29 @@ class IllustrativeFixtureTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             pc.check({"cpu": None, "board": None})
 
+    def test_null_fit_dimensions_are_recorded_in_unresolved(self):
+        import copy
+
+        items = {d["id"]: d for d in FIXTURES["items"]}
+        base = next(x for x in FIXTURES["builds"] if x["id"] == "am5-baseline")
+        cases = [
+            ("cooler", "height_mm"),
+            ("case", "max_gpu_length_mm"),
+            ("case", "max_psu_length_mm"),
+            ("case", "max_cooler_height_mm"),
+            ("psu", "length_mm"),
+            ("gpus", "length_mm"),
+        ]
+        for slot, field in cases:
+            with self.subTest(slot=slot, field=field):
+                ref = base["parts"][slot]
+                ref = ref[0] if isinstance(ref, list) else ref["ref"] if isinstance(ref, dict) else ref
+                doc = copy.deepcopy(items[ref])
+                doc["spec"][field] = None
+                normalized = pc.normalize(doc)
+                self.assertIsNone(normalized["compat"][field])
+                self.assertTrue(any(u["field"] == field for u in normalized["unresolved"]))
+
 
 class CrosswalkTest(unittest.TestCase):
     def test_crosswalk_shape(self):
