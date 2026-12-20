@@ -10,7 +10,7 @@ Run the repository validation checks with Python 3.12 before opening a pull requ
 
 ```sh
 python scripts/validate_proposed.py
-python -m unittest discover -s tests -p test_validate_proposed.py -v
+python -m unittest discover -s tests -p 'test_*.py' -v
 python scripts/check_builds.py
 python -m unittest discover -s pc-compatibility -v
 ```
