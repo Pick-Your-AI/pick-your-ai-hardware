@@ -274,7 +274,13 @@ def evaluate_diy(build):
 
     # PCIe lanes
     gpus = [dict(g, rec=get(g["ref"], "gpu")) for g in P["gpus"]]
-    ctx = {"slots": {g["slot"] for g in gpus}, "m2": {m["slot"] for m in P.get("m2") or []},
+    m2 = P.get("m2") or []
+    # Lane predicates only see sets, so check for duplicate assignments first.
+    for kind, devices in (("PCIe", gpus), ("M.2", m2)):
+        for slot, count in grouped(device["slot"] for device in devices):
+            if count > 1:
+                reasons.append(f"{count} devices assigned to {kind} slot {slot}")
+    ctx = {"slots": {g["slot"] for g in gpus}, "m2": {m["slot"] for m in m2},
            "cpu_model": cpu.get("model") or "", "settings": S}
 
     def slot_of(sid):
@@ -318,7 +324,7 @@ def evaluate_diy(build):
                           "lanes": lanes, "cpu_direct": cpu_direct, "counts_as_cpu_x16": cpu_direct and lanes == 16,
                           "one_way_gbs": one_way_gbps(gen, lanes) if lanes else 0, "conditions_applied": lk["applied"]})
     m2_links = []
-    for m in P.get("m2") or []:
+    for m in m2:
         get(m["ref"], "storage")
         sl = next((x["value"] for x in board["m2_slots"] if x["value"]["id"] == m["slot"]), None)
         if sl is None:
@@ -479,7 +485,7 @@ def evaluate_diy(build):
         price_line("PSU", P["psu"]["ref"], psu, P["psu"].get("count", 1)),
         price_line("case", P.get("case"), case, 1),
         price_line("CPU cooler", P.get("cooler"), cooler, 1),
-        *(price_line("storage", ref, get(ref), q) for ref, q in grouped(m["ref"] for m in P.get("m2") or [])),
+        *(price_line("storage", ref, get(ref), q) for ref, q in grouped(m["ref"] for m in m2)),
     ]
     derived = {"memory": memory, "pcie": pcie, "accelerator_memory": accel, "mechanical": mechanical, "power": power}
     return finish(derived, reasons, unknowns, warnings, build.get("requirements"), price_summary(lines))
