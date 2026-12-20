@@ -198,6 +198,11 @@ def evaluate_diy(build):
     b_sock, c_sock = norm_socket(fv(board["socket"])), norm_socket(fv(cpu["socket"]))
     if not (c_sock in b_sock or b_sock in c_sock):
         reasons.append(f"socket mismatch: board {fv(board['socket'])} vs CPU {fv(cpu['socket'])}")
+    sockets = fv(board.get("sockets_count"))
+    if sockets is None:
+        unknown("board CPU socket count not in catalog", True)
+    elif cpu_count > sockets:
+        reasons.append(f"{cpu_count} CPUs on a {sockets}-socket board")
     sup = fv(board.get("cpu_support"))
     support = "; ".join(sup if isinstance(sup, list) else [] if sup is None else [sup])
     if P["cpu"]["support_match"] not in support:
@@ -208,8 +213,7 @@ def evaluate_diy(build):
 
     # memory
     mod, n, bm = get(P["memory"]["module"], "memory_module"), P["memory"]["modules"], board["memory"]
-    sockets = fv(board.get("sockets_count")) or 1
-    ch_wired = fv(bm["channels_per_socket"]) * sockets
+    ch_wired = fv(bm["channels_per_socket"]) * (sockets or 1)
     cpu_ch = fv(cpu.get("memory_channels"))
     ch_usable = min(ch_wired, cpu_ch * cpu_count) if cpu_ch else ch_wired
     mod_type, board_type = fv(mod["module_type"]), str(fv(bm["type"]))
