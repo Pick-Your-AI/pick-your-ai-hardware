@@ -21,7 +21,7 @@ _DIRECTIVE_REFUSAL_RE = re.compile(
     re.IGNORECASE,
 )
 _CITATION_ID_RE = re.compile(
-    r"(?:`id`|\brecord[_\s]+id\b|\b(?:cite|include|report|reference)\b[^.\n]{0,60}\bid\b)",
+    r"(?:`id`|\b(?:cite|include|report|reference)\b[^.\n]{0,60}`id`)",
     re.IGNORECASE,
 )
 _CITATION_STATUS_RE = re.compile(r"\bverification[_\s]+status\b", re.IGNORECASE)
