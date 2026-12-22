@@ -149,16 +149,16 @@ def price_amount(fact):
 
 
 def price_line(item, ref, rec, qty):
-    own = rec.get("price") if rec and price_amount(rec.get("price")) is not None else None
-    f = OFFERS.get(ref) or own
-    if not f:
-        p = (rec or {}).get("price") or {}
-        why = p.get("note") or ("no price fact" if rec else "part not selected")
+    # An offer takes precedence even when the seller did not publish an amount.
+    f = OFFERS.get(ref) or (rec or {}).get("price") or {}
+    amount = price_amount(f)
+    if amount is None:
+        why = f.get("note") or ("no price fact" if rec else "part not selected")
         return {"item": item, "ref": ref, "qty": qty, "unit_usd": None, "price_type": None,
-                "source_uri": p.get("source_uri"), "checked_at": p.get("checked_at"), "availability": None,
+                "source_uri": f.get("source_uri"), "checked_at": f.get("checked_at"), "availability": None,
                 "missing": f"{item}: {label(rec) if rec else 'not selected'} ({why})"}
     v = f["value"] if isinstance(f["value"], dict) else {}
-    return {"item": item, "ref": ref, "qty": qty, "unit_usd": price_amount(f), "price_type": v.get("price_type", "offer"),
+    return {"item": item, "ref": ref, "qty": qty, "unit_usd": amount, "price_type": v.get("price_type", "offer"),
             "source_uri": f.get("source_uri"), "checked_at": f.get("checked_at"), "availability": v.get("availability")}
 
 
