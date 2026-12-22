@@ -142,15 +142,25 @@ class IllustrativeFixtureTest(unittest.TestCase):
                 )
 
     def test_aio_cooler_is_a_blocking_unknown(self):
-        # The fixture case states no top radiator sizes, so an AIO build must not return valid.
+        # Missing radiator_mm or case top_radiator_mm must yield a blocking unknown, never valid.
         base = next(b for b in FIXTURES["builds"] if b["id"] == "am5-baseline")
         items = {d["id"]: d for d in FIXTURES["items"]}
         ref = base["parts"]["cooler"]
         ref = ref["ref"] if isinstance(ref, dict) else ref
+        case_ref = base["parts"]["case"]
+        case_ref = case_ref["ref"] if isinstance(case_ref, dict) else case_ref
+        self.assertIn("top_radiator_mm", {u["field"] for u in pc.normalize(items[case_ref])["unresolved"]})
+
         aio = {**items[ref], "spec": {**items[ref]["spec"], "cooler_type": "aio", "height_mm": None, "radiator_mm": 360}}
         result = pc.check(*pc.resolve_build(base, {**items, ref: aio}))
         self.assertEqual(result["status"], "conditional", result)
         self.assertTrue(any(u["blocks"] and "AIO radiator size or case top radiator sizes" in u["name"] for u in result["unknowns"]), result["unknowns"])
+
+        case = {**items[case_ref], "spec": {**items[case_ref]["spec"], "top_radiator_mm": [240, 280, 360]}}
+        aio_missing_rad = {**items[ref], "spec": {**items[ref]["spec"], "cooler_type": "aio", "height_mm": None, "radiator_mm": None}}
+        result_missing = pc.check(*pc.resolve_build(base, {**items, ref: aio_missing_rad, case_ref: case}))
+        self.assertEqual(result_missing["status"], "conditional", result_missing)
+        self.assertTrue(any(u["blocks"] and "AIO radiator size or case top radiator sizes" in u["name"] for u in result_missing["unknowns"]), result_missing["unknowns"])
 
     def test_aio_radiator_is_checked_against_case_top_mounts(self):
         base = next(b for b in FIXTURES["builds"] if b["id"] == "am5-baseline")
@@ -160,13 +170,21 @@ class IllustrativeFixtureTest(unittest.TestCase):
         case_ref = base["parts"]["case"]
         case_ref = case_ref["ref"] if isinstance(case_ref, dict) else case_ref
         case = {**items[case_ref], "spec": {**items[case_ref]["spec"], "top_radiator_mm": [240, 280]}}
-        for size, status in ((280, "valid"), (360, "invalid")):
-            with self.subTest(radiator_mm=size):
-                aio = {**items[ref], "spec": {**items[ref]["spec"], "cooler_type": "aio", "height_mm": None, "radiator_mm": size}}
-                result = pc.check(*pc.resolve_build(base, {**items, ref: aio, case_ref: case}))
-                self.assertEqual(result["status"], status, result)
-                self.assertFalse(any("AIO radiator" in u["name"] for u in result["unknowns"]), result["unknowns"])
-        self.assertTrue(any("no top mount for a 360 mm radiator" in x for x in result["reasons"]), result["reasons"])
+
+        aio_fit = {**items[ref], "spec": {**items[ref]["spec"], "cooler_type": "aio", "height_mm": None, "radiator_mm": 280}}
+        fit_result = pc.check(*pc.resolve_build(base, {**items, ref: aio_fit, case_ref: case}))
+        self.assertEqual(fit_result["status"], "valid", fit_result)
+        self.assertFalse(any("AIO radiator" in u["name"] or "top mount" in u["name"] for u in fit_result["unknowns"]), fit_result["unknowns"])
+
+        aio_miss = {**items[ref], "spec": {**items[ref]["spec"], "cooler_type": "aio", "height_mm": None, "radiator_mm": 360}}
+        miss_result = pc.check(*pc.resolve_build(base, {**items, ref: aio_miss, case_ref: case}))
+        self.assertEqual(miss_result["status"], "conditional", miss_result)
+        self.assertEqual(miss_result["reasons"], [], miss_result)
+        self.assertTrue(
+            any(u["blocks"] and "does not fit the case top mount; front and side mounts not modelled" in u["name"]
+                for u in miss_result["unknowns"]),
+            miss_result["unknowns"],
+        )
 
     def test_unresolved_cooler_type_is_a_blocking_unknown(self):
         # A cooler that states neither air nor aio gets no fit check, so it must not return valid.

@@ -446,7 +446,7 @@ def check(parts: dict, settings: dict | None = None) -> dict:
             if r is None or not tops:
                 unknown("AIO radiator size or case top radiator sizes not stated")
             elif r not in tops:
-                reasons.append(f"case has no top mount for a {r} mm radiator")
+                unknown(f"radiator ({r} mm) does not fit the case top mount; front and side mounts not modelled")
         elif cooler:
             unknown("cooler type not resolved: case cooler fit not checked")
     else:
