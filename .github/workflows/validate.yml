@@ -18,9 +18,11 @@ jobs:
           python-version: "3.12"
       - name: Validate catalog/proposed
         run: python scripts/validate_proposed.py
-      - name: Validator unit tests
-        run: python -m unittest discover -s tests -p test_validate_proposed.py -v
+      - name: Hardware unit tests
+        run: python -m unittest discover -s tests -p 'test_*.py' -v
       - name: Recompute reference builds and assert fixtures
         run: python scripts/check_builds.py
+      - name: PC compatibility unit tests
+        run: python -m unittest discover -s pc-compatibility -v
       - name: Check whitespace
         run: git diff --check 4b825dc642cb6eb9a060e54bf8d69288fbee4904 HEAD -- catalog scripts .github README.md

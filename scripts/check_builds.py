@@ -149,16 +149,16 @@ def price_amount(fact):
 
 
 def price_line(item, ref, rec, qty):
-    own = rec.get("price") if rec and price_amount(rec.get("price")) is not None else None
-    f = OFFERS.get(ref) or own
-    if not f:
-        p = (rec or {}).get("price") or {}
-        why = p.get("note") or ("no price fact" if rec else "part not selected")
+    # An offer takes precedence even when the seller did not publish an amount.
+    f = OFFERS.get(ref) or (rec or {}).get("price") or {}
+    amount = price_amount(f)
+    if amount is None:
+        why = f.get("note") or ("no price fact" if rec else "part not selected")
         return {"item": item, "ref": ref, "qty": qty, "unit_usd": None, "price_type": None,
-                "source_uri": p.get("source_uri"), "checked_at": p.get("checked_at"), "availability": None,
+                "source_uri": f.get("source_uri"), "checked_at": f.get("checked_at"), "availability": None,
                 "missing": f"{item}: {label(rec) if rec else 'not selected'} ({why})"}
     v = f["value"] if isinstance(f["value"], dict) else {}
-    return {"item": item, "ref": ref, "qty": qty, "unit_usd": price_amount(f), "price_type": v.get("price_type", "offer"),
+    return {"item": item, "ref": ref, "qty": qty, "unit_usd": amount, "price_type": v.get("price_type", "offer"),
             "source_uri": f.get("source_uri"), "checked_at": f.get("checked_at"), "availability": v.get("availability")}
 
 
@@ -198,6 +198,11 @@ def evaluate_diy(build):
     b_sock, c_sock = norm_socket(fv(board["socket"])), norm_socket(fv(cpu["socket"]))
     if not (c_sock in b_sock or b_sock in c_sock):
         reasons.append(f"socket mismatch: board {fv(board['socket'])} vs CPU {fv(cpu['socket'])}")
+    sockets = fv(board.get("sockets_count"))
+    if sockets is None:
+        unknown("board CPU socket count not in catalog", True)
+    elif cpu_count > sockets:
+        reasons.append(f"{cpu_count} CPUs on a {sockets}-socket board")
     sup = fv(board.get("cpu_support"))
     support = "; ".join(sup if isinstance(sup, list) else [] if sup is None else [sup])
     if P["cpu"]["support_match"] not in support:
@@ -208,8 +213,7 @@ def evaluate_diy(build):
 
     # memory
     mod, n, bm = get(P["memory"]["module"], "memory_module"), P["memory"]["modules"], board["memory"]
-    sockets = fv(board.get("sockets_count")) or 1
-    ch_wired = fv(bm["channels_per_socket"]) * sockets
+    ch_wired = fv(bm["channels_per_socket"]) * (sockets or 1)
     cpu_ch = fv(cpu.get("memory_channels"))
     ch_usable = min(ch_wired, cpu_ch * cpu_count) if cpu_ch else ch_wired
     mod_type, board_type = fv(mod["module_type"]), str(fv(bm["type"]))
@@ -274,7 +278,13 @@ def evaluate_diy(build):
 
     # PCIe lanes
     gpus = [dict(g, rec=get(g["ref"], "gpu")) for g in P["gpus"]]
-    ctx = {"slots": {g["slot"] for g in gpus}, "m2": {m["slot"] for m in P.get("m2") or []},
+    m2 = P.get("m2") or []
+    # Lane predicates only see sets, so check for duplicate assignments first.
+    for kind, devices in (("PCIe", gpus), ("M.2", m2)):
+        for slot, count in grouped(device["slot"] for device in devices):
+            if count > 1:
+                reasons.append(f"{count} devices assigned to {kind} slot {slot}")
+    ctx = {"slots": {g["slot"] for g in gpus}, "m2": {m["slot"] for m in m2},
            "cpu_model": cpu.get("model") or "", "settings": S}
 
     def slot_of(sid):
@@ -318,7 +328,7 @@ def evaluate_diy(build):
                           "lanes": lanes, "cpu_direct": cpu_direct, "counts_as_cpu_x16": cpu_direct and lanes == 16,
                           "one_way_gbs": one_way_gbps(gen, lanes) if lanes else 0, "conditions_applied": lk["applied"]})
     m2_links = []
-    for m in P.get("m2") or []:
+    for m in m2:
         get(m["ref"], "storage")
         sl = next((x["value"] for x in board["m2_slots"] if x["value"]["id"] == m["slot"]), None)
         if sl is None:
@@ -479,7 +489,7 @@ def evaluate_diy(build):
         price_line("PSU", P["psu"]["ref"], psu, P["psu"].get("count", 1)),
         price_line("case", P.get("case"), case, 1),
         price_line("CPU cooler", P.get("cooler"), cooler, 1),
-        *(price_line("storage", ref, get(ref), q) for ref, q in grouped(m["ref"] for m in P.get("m2") or [])),
+        *(price_line("storage", ref, get(ref), q) for ref, q in grouped(m["ref"] for m in m2)),
     ]
     derived = {"memory": memory, "pcie": pcie, "accelerator_memory": accel, "mechanical": mechanical, "power": power}
     return finish(derived, reasons, unknowns, warnings, build.get("requirements"), price_summary(lines))
