@@ -24,9 +24,9 @@
         "value": 1,
         "unit": "count",
         "source_uri": "https://bizon-tech.com/bizon-x5500.html",
-        "checked_at": "2026-12-03",
+        "checked_at": "2026-12-23",
         "basis": "inferred",
-        "note": "'Starting at' price; base configuration inferred from the $0 options in the page's configurator data, which lists two $0 CPU options"
+        "note": "'Starting at' $9,076; the lowest-priced options in the page's configurator data add up to it exactly: base $3,080 + 7955WX $1,399 + 2 x 32 GB $3,537 + RTX 5060 Ti $560 + 1200W PSU $350 + 500 GB SSD $150"
       },
       "gpu_model": {
         "value": "NVIDIA RTX 5060 Ti 8 GB (lowest option, $560 within the starting price)",
@@ -45,16 +45,16 @@
       "storage": {
         "value": "500 GB PCIe 4.0 NVMe SSD (lowest option)",
         "source_uri": "https://bizon-tech.com/bizon-x5500.html",
-        "checked_at": "2026-12-03",
+        "checked_at": "2026-12-23",
         "basis": "inferred",
-        "note": "'Starting at' price; base configuration inferred from the $0 options in the page's configurator data, which lists two $0 CPU options"
+        "note": "'Starting at' $9,076; the lowest-priced options in the page's configurator data add up to it exactly: base $3,080 + 7955WX $1,399 + 2 x 32 GB $3,537 + RTX 5060 Ti $560 + 1200W PSU $350 + 500 GB SSD $150"
       },
       "psu": {
         "value": "1200W (from '1 GPU-Ready' option)",
         "source_uri": "https://bizon-tech.com/bizon-x5500.html",
-        "checked_at": "2026-12-03",
+        "checked_at": "2026-12-23",
         "basis": "inferred",
-        "note": "'Starting at' price; base configuration inferred from the $0 options in the page's configurator data, which lists two $0 CPU options"
+        "note": "'Starting at' $9,076; the lowest-priced options in the page's configurator data add up to it exactly: base $3,080 + 7955WX $1,399 + 2 x 32 GB $3,537 + RTX 5060 Ti $560 + 1200W PSU $350 + 500 GB SSD $150"
       }
     },
     "price": {
@@ -84,7 +84,7 @@
       "source_uri": "https://bizon-tech.com/bizon-x5500.html",
       "checked_at": "2026-12-23",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; memory, cpu, gpu_model re-read on 2026-12-23; cited by 8 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; configuration re-read on 2026-12-23; cited by 8 fact(s)."
     }
   ],
   "updated_at": "2026-12-23"

@@ -16,7 +16,7 @@
 | `offer/` | 10 | single price observations for 5 CPUs, 2 boards and 3 link-only systems that carry no usable price of their own |
 | `build/` | 14 | reference builds: 10 DIY parts lists (AM5, TRX50, WRX90, SP5, LGA4710) and 4 priced prebuilts (Strix Halo, DGX Spark, Mac Studio, Supermicro 4-GPU server); 6 `valid`, 7 `conditional`, 1 `invalid` |
 
-Snapshot: everything was checked on **2026-12-03**, except facts and prices taken over from the linked `onprem.json` records (DGX Spark, Mac Studio, Supermicro server), which were checked on 2026-12-02, and 42 facts in 40 records that were re-read on 2026-12-23 (each fact carries its own `checked_at`). [SPOTCHECKS.md](SPOTCHECKS.md) has the same-day spot checks (0 mismatches).
+Snapshot: everything was checked on **2026-12-03**, except facts and prices taken over from the linked `onprem.json` records (DGX Spark, Mac Studio, Supermicro server), which were checked on 2026-12-02, and 45 facts in 40 records that were re-read on 2026-12-23 (each fact carries its own `checked_at`). [SPOTCHECKS.md](SPOTCHECKS.md) has the same-day spot checks (0 mismatches).
 
 ## How the data was collected
 
