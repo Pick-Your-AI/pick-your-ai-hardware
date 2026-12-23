@@ -12,6 +12,7 @@ import sys
 import tempfile
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
+from unittest.mock import patch
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO / "scripts"))
@@ -67,6 +68,23 @@ def has_offer_price(doc):
 
 
 class ValidateProposed(unittest.TestCase):
+    def test_boolean_facts_are_not_quantities(self):
+        path = v.PROPOSED / "gpu" / "synthetic.json"
+        quantities = ("W", "GB", "mm", "in", "TFLOPS", "TOPS", "Gbps", "lanes", "cores", "count", "slots", "threads", "w", " W")
+        for unit in (*quantities, "bool", None):
+            for value in (True, False):
+                with self.subTest(unit=unit, value=value):
+                    fact = {"value": value, "basis": "published", "source_uri": "https://example.invalid/spec",
+                            "checked_at": "2024-02-29"}
+                    if unit is not None:
+                        fact["unit"] = unit
+                    with patch.object(v, "errors", []):
+                        v.check_facts(path, fact, "spec.synthetic", set(), "2024-02-29")
+                        if unit in ("bool", None):
+                            self.assertEqual(v.errors, [])  # flags have unit "bool" or none
+                        else:
+                            self.assertTrue(any("spec.synthetic" in e and unit in e for e in v.errors), v.errors)
+
     def test_repository_records_pass(self):
         with Sandbox() as sb:
             code, out = sb.run()
