@@ -214,8 +214,9 @@ def check_observation(o: dict, where: str, targets: dict, probs: Problems) -> No
     unit, priced = KINDS[kind]
     if o["unit"] != unit:
         probs.add(where, f"{kind} unit must be {unit!r}, not {o['unit']!r}")
+    amount = None
     if priced:
-        parse_amount(o["price"], where, probs)
+        amount = parse_amount(o["price"], where, probs)
     elif o["price"] is not None:
         probs.add(where, "unavailable observations carry price null; a hidden or markup-only price is a condition, not a price")
     if o["availability"] not in AVAILABILITY[kind]:
@@ -229,8 +230,20 @@ def check_observation(o: dict, where: str, targets: dict, probs: Problems) -> No
         expected = "compute_profile" if kind == "instance_hour" else "accelerator"
         if target["kind"] != expected:
             probs.add(where, f"{kind} must price a {expected}, not a {target['kind']}")
-        if kind == "instance_hour" and o.get("gpus_per_instance") != target.get("accelerator_count"):
-            probs.add(where, f"gpus_per_instance {o.get('gpus_per_instance')!r} != profile accelerator_count {target.get('accelerator_count')!r}")
+        if kind == "instance_hour":
+            count = o.get("gpus_per_instance")
+            if not isinstance(count, int) or isinstance(count, bool) or count < 1:
+                probs.add(where, "gpus_per_instance must be a positive integer")
+            elif count != target.get("accelerator_count"):
+                probs.add(where, f"gpus_per_instance {count} != profile accelerator_count {target.get('accelerator_count')!r}")
+            elif amount is not None:
+                # Coverage and export both need an exact v1 rate.
+                try:
+                    per_gpu_hour(o)
+                except ValueError as exc:
+                    probs.add(where, str(exc))
+                except InvalidOperation:
+                    probs.add(where, "per-GPU-hour rate exceeds decimal precision")
     if kind == "launch_msrp" and not DATE_RE.match(str(o.get("announced_on", ""))):
         probs.add(where, "launch_msrp needs announced_on YYYY-MM-DD")
     if kind == "retail_offer":
