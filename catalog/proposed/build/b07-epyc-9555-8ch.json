@@ -5,7 +5,7 @@
   "kind": "build",
   "tier": "T2",
   "name": "EPYC 9555 on an SP5 board that wires only 8 of 12 channels, 8 x 64 GB, CPU only",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "title": "EPYC 9555 on an SP5 board that wires only 8 of 12 channels, 8 x 64 GB, CPU only",
     "covers": "EPYC SP5 single socket, 8 wired channels (pair with b06)",
@@ -277,5 +277,5 @@
       "notes": "price observation for a storage line"
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

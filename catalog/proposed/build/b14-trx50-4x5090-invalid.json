@@ -5,7 +5,7 @@
   "kind": "build",
   "tier": "T2",
   "name": "Threadripper 9970X on TRX50, four RTX 5090 FE (the common mistake)",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "title": "Threadripper 9970X on TRX50, four RTX 5090 FE (the common mistake)",
     "covers": "insufficient PSU wattage and GPUs too thick for slot spacing",
@@ -422,5 +422,5 @@
       "notes": "price observation for a storage line"
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

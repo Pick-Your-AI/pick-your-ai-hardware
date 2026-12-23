@@ -5,7 +5,7 @@
   "kind": "build",
   "tier": "T2",
   "name": "Threadripper PRO 9985WX on WRX90, four RTX PRO 6000 Blackwell Max-Q, 8 channels",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "title": "Threadripper PRO 9985WX on WRX90, four RTX PRO 6000 Blackwell Max-Q, 8 channels",
     "covers": "WRX90 4x RTX PRO 6000",
@@ -407,5 +407,5 @@
       "notes": "price observation for a storage line"
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

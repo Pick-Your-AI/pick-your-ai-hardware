@@ -5,7 +5,7 @@
   "kind": "build",
   "tier": "T2",
   "name": "AM5 desktop, two RTX 3090 FE with M.2_2 populated (second slot drops to x4); four DIMMs",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "title": "AM5 desktop, two RTX 3090 FE with M.2_2 populated (second slot drops to x4); four DIMMs",
     "covers": "board where M.2 use halves the second slot (fixture) + 2DPC on AM5",
@@ -389,5 +389,5 @@
       "notes": "price observation for a storage line"
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

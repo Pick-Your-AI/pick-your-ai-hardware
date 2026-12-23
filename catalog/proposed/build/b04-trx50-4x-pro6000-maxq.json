@@ -5,7 +5,7 @@
   "kind": "build",
   "tier": "T2",
   "name": "Threadripper 9970X on TRX50, four RTX PRO 6000 Blackwell Max-Q",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "title": "Threadripper 9970X on TRX50, four RTX PRO 6000 Blackwell Max-Q",
     "covers": "Threadripper/TRX50 4-GPU workstation",
@@ -411,5 +411,5 @@
       "notes": "price observation for a storage line"
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

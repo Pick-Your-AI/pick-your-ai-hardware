@@ -5,7 +5,7 @@
   "kind": "build",
   "tier": "T2",
   "name": "EPYC 9555, 24 x 64 GB at 2DPC (1.5 TB) + one RTX PRO 6000 Workstation for RAM-offloaded MoE",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "title": "EPYC 9555, 24 x 64 GB at 2DPC (1.5 TB) + one RTX PRO 6000 Workstation for RAM-offloaded MoE",
     "covers": "RAM-offload MoE build (high-channel DDR5 + one GPU); 2DPC lowers MT/s",
@@ -316,5 +316,5 @@
       "notes": "price observation for a storage line"
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

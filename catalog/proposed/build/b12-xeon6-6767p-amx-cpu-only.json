@@ -5,7 +5,7 @@
   "kind": "build",
   "tier": "T2",
   "name": "Xeon 6 6767P (AMX) on X14SBI-TF, 8 x 64 GB DDR5-6400, CPU only",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "title": "Xeon 6 6767P (AMX) on X14SBI-TF, 8 x 64 GB DDR5-6400, CPU only",
     "covers": "Xeon 6 / AMX CPU-only build",
@@ -268,5 +268,5 @@
       "notes": "price observation for a storage line"
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }
