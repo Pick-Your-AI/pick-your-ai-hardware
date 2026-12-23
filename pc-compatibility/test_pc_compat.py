@@ -88,6 +88,45 @@ class VocabularyTest(unittest.TestCase):
         self.assertIsNone(pc.board_ecc(None, ["udimm"]))
 
 
+class FitUnitTest(unittest.TestCase):
+    def test_fit_fields_keep_unresolved_evidence(self):
+        fields = (("gpu", "length_mm"), ("psu", "length_mm"), ("cooler", "height_mm"),
+                  ("chassis", "max_gpu_length_mm"), ("chassis", "max_psu_length_mm"),
+                  ("chassis", "max_cooler_height_mm"))
+        for kind, field in fields:
+            for fact in (None, {"value": 32, "unit": "cm"}):
+                with self.subTest(kind=kind, field=field, fact=fact):
+                    doc = {"id": "synthetic-part", "kind": kind, "spec": {field: fact, "cooler_type": "air"}}
+                    block = pc.normalize(doc)
+                    self.assertIsNone(block["compat"][field])
+                    missing = [u for u in block["unresolved"] if u["field"] == field]
+                    self.assertEqual(len(missing), 1)
+                    self.assertEqual(missing[0]["raw"], fact)
+                    self.assertTrue(missing[0]["reason"])
+
+    def test_conflicting_length_unit_cannot_prove_fit(self):
+        def part(kind, **spec):
+            return pc.normalize({"id": "synthetic-" + kind, "kind": kind, "spec": spec})
+
+        parts = {
+            "cpu": part("cpu", socket="AM5", tdp=100),
+            "board": part("motherboard", socket="AM5", form_factor="ATX"),
+            "cooler": part("cooler", cooler_type="air", sockets=["AM5"], height_mm=120),
+            "case": part("chassis", board_form_factors=["ATX"], max_gpu_length_mm=300,
+                         max_cooler_height_mm=150, max_psu_length_mm=180),
+            "psu": {"item": part("psu", length_mm=160,
+                                continuous_w=[{"input_v_min": 100, "input_v_max": 240, "watts": 800}])},
+        }
+        for length, status in ((300, "valid"), ({"value": 301, "unit": "mm"}, "invalid"),
+                               ({"value": 32, "unit": "cm"}, "conditional")):
+            with self.subTest(length=length):
+                parts["gpus"] = [part("gpu", length_mm=length, board_power_w=200)]
+                result = pc.check(parts)
+                self.assertEqual(result["status"], status, result)
+                if status == "conditional":
+                    self.assertTrue(any(u["blocks"] and "length" in u["name"] for u in result["unknowns"]))
+
+
 class IllustrativeFixtureTest(unittest.TestCase):
     def test_fixtures_are_marked_illustrative(self):
         for item in FIXTURES["items"]:

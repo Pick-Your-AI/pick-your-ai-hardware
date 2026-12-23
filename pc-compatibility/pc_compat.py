@@ -180,6 +180,18 @@ def cpu_ecc(raw) -> bool | None:
     return None
 
 
+def _fit_mm(spec: dict, field: str, out: _Out, required=True):
+    """Bare *_mm numbers are millimetres. A fact with any other unit needs review."""
+    fact = spec.get(field)
+    raw = fv(fact)
+    if isinstance(fact, dict) and fact.get("unit", "mm") != "mm":
+        return out.miss(field, {"value": raw, "unit": fact["unit"]}, "unit conflicts with mm field")
+    value = _num(raw)
+    if value is None and required:
+        out.miss(field, raw, "not stated")
+    return value
+
+
 # ---------- normalization per kind ----------
 def normalize(doc: dict) -> dict:
     kind, spec = doc["kind"], doc["spec"]
@@ -256,9 +268,7 @@ def normalize(doc: dict) -> dict:
         c["sockets"] = socks
         ct = fv(spec.get("cooler_type"))
         c["cooler_type"] = ct if ct in ("air", "aio") else out.miss("cooler_type", ct, "not air or aio")
-        c["height_mm"] = _num(fv(spec.get("height_mm")))
-        if c["height_mm"] is None and c["cooler_type"] == "air":
-            out.miss("height_mm", fv(spec.get("height_mm")), "not stated")
+        c["height_mm"] = _fit_mm(spec, "height_mm", out, required=c["cooler_type"] == "air")
         c["radiator_mm"] = _num(fv(spec.get("radiator_mm")))
     elif kind == "chassis":
         forms = []
@@ -271,15 +281,9 @@ def normalize(doc: dict) -> dict:
         c["board_form_factors"] = forms
         mb = fv(spec.get("max_board_mm"))
         c["max_board_mm"] = {"w": mb["w"], "d": mb["d"]} if isinstance(mb, dict) else out.miss("max_board_mm", mb, "not stated")
-        c["max_gpu_length_mm"] = _num(fv(spec.get("max_gpu_length_mm")))
-        if c["max_gpu_length_mm"] is None:
-            out.miss("max_gpu_length_mm", fv(spec.get("max_gpu_length_mm")), "not stated")
-        c["max_psu_length_mm"] = _num(fv(spec.get("max_psu_length_mm")))
-        if c["max_psu_length_mm"] is None:
-            out.miss("max_psu_length_mm", fv(spec.get("max_psu_length_mm")), "not stated")
-        c["max_cooler_height_mm"] = _num(fv(spec.get("max_cooler_height_mm")))
-        if c["max_cooler_height_mm"] is None:
-            out.miss("max_cooler_height_mm", fv(spec.get("max_cooler_height_mm")), "not stated")
+        c["max_gpu_length_mm"] = _fit_mm(spec, "max_gpu_length_mm", out)
+        c["max_psu_length_mm"] = _fit_mm(spec, "max_psu_length_mm", out)
+        c["max_cooler_height_mm"] = _fit_mm(spec, "max_cooler_height_mm", out)
         pforms = [PSU_FORMS[_key(x)] for x in fv(spec.get("psu_form_factors")) or [] if _key(x) in PSU_FORMS]
         if spec.get("psu_form_factors") is None:
             out.miss("psu_form_factors", None, "no supported PSU form factor list in the record (proposed field)")
@@ -291,18 +295,14 @@ def normalize(doc: dict) -> dict:
         c["continuous_w"] = [{"input_v_min": r["input_v_min"], "input_v_max": r["input_v_max"], "watts": r["watts"]} for r in rows]
         if not rows:
             out.miss("continuous_w", None, "no continuous rating")
-        c["length_mm"] = _num(fv(spec.get("length_mm")))
-        if c["length_mm"] is None:
-            out.miss("length_mm", fv(spec.get("length_mm")), "not stated")
+        c["length_mm"] = _fit_mm(spec, "length_mm", out)
     elif kind == "gpu":
         c["accelerator_ref"] = spec.get("accelerator_ref")
         if c["accelerator_ref"] is None:
             out.miss("accelerator_ref", None, "no link to a contracts/v1 accelerator item (see accelerator-crosswalk.json)")
         c["board_power_w"] = _num(fv(spec.get("board_power_w")))
         c["required_system_power_w"] = _num(fv(spec.get("required_system_power_w")))
-        c["length_mm"] = _num(fv(spec.get("length_mm")))
-        if c["length_mm"] is None:
-            out.miss("length_mm", fv(spec.get("length_mm")), "not stated")
+        c["length_mm"] = _fit_mm(spec, "length_mm", out)
     else:
         raise ValueError(f"no compat block defined for kind {kind!r}")
     return out.doc
