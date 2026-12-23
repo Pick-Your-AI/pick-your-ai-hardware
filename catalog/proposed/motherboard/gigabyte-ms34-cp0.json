@@ -5,7 +5,7 @@
   "kind": "motherboard",
   "tier": "T2",
   "name": "Gigabyte MS34-CP0",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "vendor": "Gigabyte",
     "model": "MS34-CP0",
@@ -115,7 +115,28 @@
       "speed_by_population": {
         "value": [
           {
-            "cpu": "Xeon 6 (6700/6500)",
+            "cpu": "Xeon 6 with P-cores",
+            "dpc": 1,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 8000,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null,
+            "note": "select P-core processors only"
+          },
+          {
+            "cpu": "Xeon 6 with P-cores",
+            "dpc": 2,
+            "module": "RDIMM",
+            "ranks": "any",
+            "mt_s": 6000,
+            "dimms": null,
+            "oc": false,
+            "board_rev": null
+          },
+          {
+            "cpu": "Xeon 6 with E-cores",
             "dpc": 1,
             "module": "RDIMM",
             "ranks": "any",
@@ -125,11 +146,11 @@
             "board_rev": null
           },
           {
-            "cpu": "Xeon 6 (6700/6500)",
+            "cpu": "Xeon 6 with E-cores",
             "dpc": 2,
             "module": "RDIMM",
             "ranks": "any",
-            "mt_s": 5200,
+            "mt_s": 6000,
             "dimms": null,
             "oc": false,
             "board_rev": null
@@ -142,13 +163,14 @@
             "mt_s": 8000,
             "dimms": null,
             "oc": false,
-            "board_rev": null
+            "board_rev": null,
+            "note": "select P-core processors only"
           }
         ],
         "unit": "MT/s",
         "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_ms34-cp0_e_v1.0.pdf",
         "locator": "PDF p.10, 1-2 Product Specifications",
-        "checked_at": "2026-12-03",
+        "checked_at": "2026-12-23",
         "basis": "published"
       },
       "mrdimm": {
@@ -465,9 +487,9 @@
   "provenance": [
     {
       "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_ms34-cp0_e_v1.0.pdf",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; cited by 35 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; speed_by_population re-read on 2026-12-23; cited by 35 fact(s)."
     },
     {
       "source_uri": "https://www.gigabyte.com/Enterprise/Server-Motherboard/MS34-CP0",
@@ -476,5 +498,5 @@
       "notes": "Listed as a record source on 2026-12-03; no single fact cites it."
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

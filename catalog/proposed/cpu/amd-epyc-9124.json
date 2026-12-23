@@ -5,7 +5,7 @@
   "kind": "cpu",
   "tier": "T2",
   "name": "AMD EPYC 9124",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "vendor": "AMD",
     "model": "EPYC 9124",
@@ -141,12 +141,13 @@
       "basis": "published"
     },
     "memory_max_capacity": {
-      "value": null,
+      "value": 6144,
       "unit": "GB",
-      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4th-generation-9004-and-8004-series/amd-epyc-9124.html",
-      "checked_at": "2026-12-03",
-      "basis": "unknown",
-      "note": "max memory not listed on this AMD product page (EPYC/Threadripper pages omit it)"
+      "source_uri": "https://www.amd.com/en/partner/articles/epyc-processor-overview.html",
+      "locator": "AMD EPYC 9004 Series, key specifications",
+      "checked_at": "2026-12-23",
+      "basis": "published",
+      "note": "'12 DDR5-4800 memory channels, up to 6TB'; series maximum, not listed on the model's own page"
     },
     "ecc": {
       "value": null,
@@ -241,8 +242,14 @@
       "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4th-generation-9004-and-8004-series/amd-epyc-9124.html",
       "checked_at": "2026-12-03",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; cited by 21 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 20 fact(s)."
+    },
+    {
+      "source_uri": "https://www.amd.com/en/partner/articles/epyc-processor-overview.html",
+      "checked_at": "2026-12-23",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-23; cited by 1 fact(s)."
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

@@ -5,7 +5,7 @@
   "kind": "system",
   "tier": "T2",
   "name": "Puget Systems Multi GPU Workstation (AI development, full tower)",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "vendor": "Puget Systems",
     "model": "Multi GPU Workstation (AI development, full tower)",
@@ -55,16 +55,17 @@
     },
     "price": {
       "value": {
-        "amount": 53043.8,
+        "amount": 53040.0,
         "currency": "USD",
-        "date": "2026-12-03",
+        "date": "2026-12-23",
         "promo": false,
         "promo_detail": null,
         "compare_at": null
       },
       "unit": "USD",
-      "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
-      "checked_at": "2026-12-03",
+      "source_uri": "https://www.pugetsystems.com/solutions/ai/develop/",
+      "locator": "comparison table, 'Price as Configured'",
+      "checked_at": "2026-12-23",
       "basis": "published",
       "note": "Price as Configured"
     },
@@ -82,8 +83,14 @@
       "source_uri": "https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/machine-learning-ai/buy-410",
       "checked_at": "2026-12-03",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; cited by 8 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 7 fact(s)."
+    },
+    {
+      "source_uri": "https://www.pugetsystems.com/solutions/ai/develop/",
+      "checked_at": "2026-12-23",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-23; cited by 1 fact(s)."
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

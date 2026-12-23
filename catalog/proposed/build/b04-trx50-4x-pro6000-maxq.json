@@ -274,8 +274,8 @@
     "price": {
       "status": "complete",
       "currency": "USD",
-      "total": 86131.86,
-      "known_subtotal": 86131.86,
+      "total": 86637.86,
+      "known_subtotal": 86637.86,
       "missing": [],
       "lines": [
         {
@@ -312,10 +312,10 @@
           "item": "GPU",
           "ref": "nvidia-rtx-pro-6000-blackwell-max-q",
           "qty": 4,
-          "unit_usd": 17135.99,
+          "unit_usd": 17354.99,
           "price_type": "offer",
           "source_uri": "https://www.cdw.com/product/p/8326706",
-          "checked_at": "2026-12-03",
+          "checked_at": "2026-12-23",
           "availability": null
         },
         {
@@ -352,10 +352,10 @@
           "item": "storage",
           "ref": "samsung-990-pro-2tb",
           "qty": 1,
-          "unit_usd": 839.99,
+          "unit_usd": 469.99,
           "price_type": "offer",
           "source_uri": "https://www.cdw.com/product/p/7194161",
-          "checked_at": "2026-12-03",
+          "checked_at": "2026-12-23",
           "availability": null
         }
       ]
@@ -382,7 +382,7 @@
     },
     {
       "source_uri": "https://www.cdw.com/product/p/8326706",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
       "notes": "price observation for a GPU line"
     },
@@ -406,7 +406,7 @@
     },
     {
       "source_uri": "https://www.cdw.com/product/p/7194161",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
       "notes": "price observation for a storage line"
     }

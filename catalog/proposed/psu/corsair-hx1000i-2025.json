@@ -5,7 +5,7 @@
   "kind": "psu",
   "tier": "T2",
   "name": "Corsair HX1000i (CP-9020259-NA), ATX 3.1",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "vendor": "Corsair",
     "model": "HX1000i (CP-9020259-NA), ATX 3.1",
@@ -62,16 +62,16 @@
     },
     "price": {
       "value": {
-        "amount": 289.99,
+        "amount": 231.99,
         "currency": "USD",
         "price_type": "offer",
         "availability": "InStock"
       },
       "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020259-na/hx1000i-fully-modular-ultra-low-noise-platinum-atx-1000-watt-pc-power-supply-cp-9020259-na",
-      "locator": "schema.org Offer",
-      "checked_at": "2026-12-03",
+      "locator": "'Current price: $231.99 - Original price: $289.99'",
+      "checked_at": "2026-12-23",
       "basis": "published",
-      "note": "Corsair US store"
+      "note": "Corsair US store; sale price"
     }
   },
   "provenance": [
@@ -83,10 +83,10 @@
     },
     {
       "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020259-na/hx1000i-fully-modular-ultra-low-noise-platinum-atx-1000-watt-pc-power-supply-cp-9020259-na",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source; cited by 3 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; price re-read on 2026-12-23; cited by 3 fact(s)."
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

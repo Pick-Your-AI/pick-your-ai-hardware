@@ -5,7 +5,7 @@
   "kind": "motherboard",
   "tier": "T2",
   "name": "Supermicro X14SBI-TF",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "vendor": "Supermicro",
     "model": "X14SBI-TF",
@@ -413,11 +413,15 @@
       "basis": "published"
     },
     "power_connectors": {
-      "value": null,
-      "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
-      "checked_at": "2026-12-03",
-      "basis": "unknown",
-      "note": "Not retrieved."
+      "value": [
+        "24-pin ATX (JPWR3)",
+        "2x 8-pin +12V CPU (JPWR1, JPWR2)"
+      ],
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/X14/MNL-2712.pdf",
+      "locator": "PDF p.17 and p.77, Power Connectors",
+      "checked_at": "2026-12-23",
+      "basis": "published",
+      "note": "JPWR1 and JPWR2 can also be the only 12 V DC inputs when JPWR3 is not in use (p.77)"
     },
     "price": {
       "value": null,
@@ -435,14 +439,14 @@
       "source_uri": "https://www.supermicro.com/en/products/motherboard/x14sbi-tf",
       "checked_at": "2026-12-03",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; cited by 34 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 33 fact(s)."
     },
     {
       "source_uri": "https://www.supermicro.com/manuals/motherboard/X14/MNL-2712.pdf",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; cited by 2 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; power_connectors re-read on 2026-12-23; cited by 3 fact(s)."
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

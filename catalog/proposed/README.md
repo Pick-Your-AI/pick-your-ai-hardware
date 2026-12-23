@@ -16,7 +16,7 @@
 | `offer/` | 10 | single price observations for 5 CPUs, 2 boards and 3 link-only systems that carry no usable price of their own |
 | `build/` | 14 | reference builds: 10 DIY parts lists (AM5, TRX50, WRX90, SP5, LGA4710) and 4 priced prebuilts (Strix Halo, DGX Spark, Mac Studio, Supermicro 4-GPU server); 6 `valid`, 7 `conditional`, 1 `invalid` |
 
-Snapshot: everything was checked on **2026-12-03**, except facts and prices taken over from the linked `onprem.json` records (DGX Spark, Mac Studio, Supermicro server), which were checked on 2026-12-02. [SPOTCHECKS.md](SPOTCHECKS.md) has the same-day spot checks (0 mismatches).
+Snapshot: everything was checked on **2026-12-03**, except facts and prices taken over from the linked `onprem.json` records (DGX Spark, Mac Studio, Supermicro server), which were checked on 2026-12-02, and 42 facts in 40 records that were re-read on 2026-12-23 (each fact carries its own `checked_at`). [SPOTCHECKS.md](SPOTCHECKS.md) has the same-day spot checks (0 mismatches).
 
 ## How the data was collected
 
@@ -69,7 +69,7 @@ Every leaf fact in `spec` is an object:
 
 Page numbers: on workstation/server boards, `PDF p.N` is the page index in the PDF file, not the printed page number. On desktop boards, `p.N` is the page as cited at entry time.
 
-Counts: 5,409 facts, 3,946 `published`, 437 `inferred`, 1,026 `unknown`.
+Counts: 5,409 facts, 3,971 `published`, 437 `inferred`, 1,001 `unknown`.
 
 ### Kind conventions
 
@@ -138,8 +138,8 @@ Manual PDFs, raw page captures and bulk samples stay **out of git**. They will b
 
 ## Known gaps
 
-- **Unknown, not guessed (1,026 facts).** The largest: CPU `avx_vnni` (65 of 72), `ppt` (60; AMD pages list TDP only), `launch_price` (30); desktop-board `networking` (47 of 50, not transcribed) and `price` (34); every workstation/server board `price` (43 of 43, no vendor list price), `numa_notes` (37), `memory.mrdimm` (35), `max_gpus_double_width` (35), `bifurcation` (28); system `configuration.psu` (18 of 27); GPU `memory_bandwidth_gbs` and the price of the RTX 3090 and RTX PRO 6000 Server Edition.
-- **Reference-build blocking unknowns** (why 7 builds are `conditional`): b02 power headroom 7%; PX-2200 12V-2x6 cable power class unpublished (b04, b05); TRX50 SAGE "4-pin to 24-pin" and MZ33-AR1 "6-pin ATX 12V" connectors with no PSU-side mapping; H14SSL-N and X14SBI-TF power connectors not in the records; no case or CPU cooler selected for the server builds (b06, b07, b08, b12).
+- **Unknown, not guessed (1,001 facts).** The largest: CPU `avx_vnni` (65 of 72), `ppt` (60; AMD pages list TDP only), `launch_price` (30); desktop-board `networking` (47 of 50, not transcribed) and `price` (34); every workstation/server board `price` (43 of 43, no vendor list price), `numa_notes` (37), `memory.mrdimm` (35), `max_gpus_double_width` (35), `bifurcation` (28); system `configuration.psu` (18 of 27); GPU `memory_bandwidth_gbs` and the price of the RTX 3090 and RTX PRO 6000 Server Edition.
+- **Reference-build blocking unknowns** (why 7 builds are `conditional`): b02 power headroom 7%; PX-2200 12V-2x6 cable power class unpublished (b04, b05); TRX50 SAGE "4-pin to 24-pin" and MZ33-AR1 "6-pin ATX 12V" connectors with no PSU-side mapping; no case or CPU cooler selected for the server builds (b06, b07, b08, b12).
 - **Server memory speeds "to be validated."** ASRock Rack manuals for GENOAD8X-2T/BCM, GENOAD8UD-2T, GENOAD8UD-2T/X550, TURIND8X-2T/500W, SIENAD8-2L2T, SPC741D8-2L2T/BCM, SPC741D8-2T/BCM, W890-WS, W890D8-2L2T and ROMED8-2T mark their memory speed tables as not yet validated by the vendor.
 - **Supermicro X13DEG-QT:** channel wiring per socket is unknown; the spec page lists both 1DPC and 2DPC maxima and the manual was not retrieved.
 - **Board dimensions from the ATX standard size** (`inferred`) for four ASRock boards; see SPOTCHECKS.md.

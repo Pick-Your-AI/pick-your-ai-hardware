@@ -5,7 +5,7 @@
   "kind": "system",
   "tier": "T2",
   "name": "HP Z2 Mini G1a Next Gen AI Desktop Workstation (BN8E3UA#ABA)",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "vendor": "HP",
     "model": "Z2 Mini G1a Next Gen AI Desktop Workstation (BN8E3UA#ABA)",
@@ -53,17 +53,18 @@
     },
     "price": {
       "value": {
-        "amount": 6183.0,
+        "amount": 2969.0,
         "currency": "USD",
-        "date": "2026-12-03",
+        "date": "2026-12-23",
         "promo": true,
-        "promo_detail": "page shows '67% OFF you save $4,184.00'",
-        "compare_at": null
+        "promo_detail": "page shows '51% OFF you save $3,214.00'",
+        "compare_at": 6183.0
       },
       "unit": "USD",
       "source_uri": "https://www.hp.com/us-en/shop/pdp/hp-z2-mini-g1a-workstation-desktop-pc-wolf-pro-security-edition-p-bn8e3ua-aba-1",
-      "checked_at": "2026-12-03",
-      "basis": "published"
+      "checked_at": "2026-12-23",
+      "basis": "published",
+      "note": "$6,183.00 is the MSRP HP shows next to the sale price"
     },
     "included": {
       "value": "3-yr warranty; Wolf Pro Security; 4 years predictive AI-powered insights and proactive onsite support; Windows 11 (Copilot+ PC)",
@@ -71,15 +72,15 @@
       "checked_at": "2026-12-03",
       "basis": "published"
     },
-    "notes": "HP's displayed discount figures are as shown; list price not stated separately in fetched text"
+    "notes": "HP's displayed discount figures are as shown"
   },
   "provenance": [
     {
       "source_uri": "https://www.hp.com/us-en/shop/pdp/hp-z2-mini-g1a-workstation-desktop-pc-wolf-pro-security-edition-p-bn8e3ua-aba-1",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; cited by 8 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; price re-read on 2026-12-23; cited by 8 fact(s)."
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

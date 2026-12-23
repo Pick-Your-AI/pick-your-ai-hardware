@@ -189,7 +189,7 @@
       "status": "partial",
       "currency": "USD",
       "total": null,
-      "known_subtotal": 97968.71,
+      "known_subtotal": 98108.71,
       "missing": [
         "board: Gigabyte MZ33-AR1 (No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task).)",
         "CPU cooler: not selected (part not selected)"
@@ -229,10 +229,10 @@
           "item": "GPU",
           "ref": "nvidia-rtx-pro-6000-blackwell-workstation",
           "qty": 1,
-          "unit_usd": 17135.99,
+          "unit_usd": 17645.99,
           "price_type": "offer",
           "source_uri": "https://www.cdw.com/product/p/8326705",
-          "checked_at": "2026-12-03",
+          "checked_at": "2026-12-23",
           "availability": null
         },
         {
@@ -269,10 +269,10 @@
           "item": "storage",
           "ref": "samsung-990-pro-2tb",
           "qty": 1,
-          "unit_usd": 839.99,
+          "unit_usd": 469.99,
           "price_type": "offer",
           "source_uri": "https://www.cdw.com/product/p/7194161",
-          "checked_at": "2026-12-03",
+          "checked_at": "2026-12-23",
           "availability": null
         }
       ]
@@ -293,7 +293,7 @@
     },
     {
       "source_uri": "https://www.cdw.com/product/p/8326705",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
       "notes": "price observation for a GPU line"
     },
@@ -311,7 +311,7 @@
     },
     {
       "source_uri": "https://www.cdw.com/product/p/7194161",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
       "notes": "price observation for a storage line"
     }

@@ -5,7 +5,7 @@
   "kind": "motherboard",
   "tier": "T2",
   "name": "ASUS K14PA-U12",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "vendor": "ASUS",
     "model": "K14PA-U12",
@@ -345,11 +345,15 @@
       "basis": "published"
     },
     "power_connectors": {
-      "value": null,
+      "value": [
+        "1x 24-pin ATX (EATXPWR1)",
+        "2x 8-pin ATX 12V (EATX12V1, EATX12V2)"
+      ],
       "source_uri": "https://dlcdnets.asus.com/pub/ASUS/server/K14PA-U12/Manual/E28198_K14PA-U12_UM_V3_WEB.pdf",
-      "checked_at": "2026-12-03",
-      "basis": "unknown",
-      "note": "Not transcribed."
+      "locator": "PDF p.38, item 6, ATX power connectors",
+      "checked_at": "2026-12-23",
+      "basis": "published",
+      "note": "the manual says the system will not boot unless the 24-pin and 8-pin plugs are connected"
     },
     "price": {
       "value": null,
@@ -365,9 +369,9 @@
   "provenance": [
     {
       "source_uri": "https://dlcdnets.asus.com/pub/ASUS/server/K14PA-U12/Manual/E28198_K14PA-U12_UM_V3_WEB.pdf",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; cited by 30 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; power_connectors re-read on 2026-12-23; cited by 30 fact(s)."
     },
     {
       "source_uri": "https://servers.asus.com/products/Servers/Server-Motherboards/K14PA-U12",
@@ -376,5 +380,5 @@
       "notes": "Hand-entered from this source on 2026-12-03; cited by 1 fact(s)."
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

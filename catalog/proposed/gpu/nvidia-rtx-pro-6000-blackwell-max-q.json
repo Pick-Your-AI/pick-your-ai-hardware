@@ -5,7 +5,7 @@
   "kind": "gpu",
   "tier": "T2",
   "name": "NVIDIA (PNY channel SKU VCNRTXPRO6000BQ-PB) RTX PRO 6000 Blackwell Max-Q Workstation Edition",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "vendor": "NVIDIA (PNY channel SKU VCNRTXPRO6000BQ-PB)",
     "model": "RTX PRO 6000 Blackwell Max-Q Workstation Edition",
@@ -109,14 +109,14 @@
     },
     "price": {
       "value": {
-        "amount": 17135.99,
+        "amount": 17354.99,
         "currency": "USD",
         "price_type": "offer",
         "availability": null
       },
       "source_uri": "https://www.cdw.com/product/p/8326706",
       "locator": "Mfg # VCNRTXPRO6000BQ-PB",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "basis": "published",
       "note": "CDW advertised price; 'Sign in for your price'"
     }
@@ -136,10 +136,10 @@
     },
     {
       "source_uri": "https://www.cdw.com/product/p/8326706",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source; cited by 1 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; price re-read on 2026-12-23; cited by 1 fact(s)."
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

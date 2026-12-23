@@ -5,7 +5,7 @@
   "kind": "system",
   "tier": "T2",
   "name": "Dell Pro Precision with GB10 (FCM1253), default config",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "vendor": "Dell",
     "model": "Pro Precision with GB10 (FCM1253), default config",
@@ -59,17 +59,18 @@
     },
     "price": {
       "value": {
-        "amount": 7901.0,
+        "amount": 8111.0,
         "currency": "USD",
-        "date": "2026-12-03",
-        "promo": true,
-        "promo_detail": "page banner 'Cyber Week: Save Up to $1000' (no discount shown on this config)",
+        "date": "2026-12-23",
+        "promo": false,
+        "promo_detail": null,
         "compare_at": null
       },
       "unit": "USD",
       "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellpromaxwithgb10fcm1253",
-      "checked_at": "2026-12-03",
-      "basis": "published"
+      "checked_at": "2026-12-23",
+      "basis": "published",
+      "note": "Dell Price for the preselected 128 GB / 2 TB configuration; no sale banner on the page"
     },
     "included": {
       "value": "NVIDIA DGX OS 7; WiFi 7 & BT 5.4; Basic Hardware Service with Onsite Support After Remote Diagnosis",
@@ -82,10 +83,10 @@
   "provenance": [
     {
       "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellpromaxwithgb10fcm1253",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; cited by 8 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; price re-read on 2026-12-23; cited by 8 fact(s)."
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

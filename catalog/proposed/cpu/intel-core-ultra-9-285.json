@@ -5,7 +5,7 @@
   "kind": "cpu",
   "tier": "T2",
   "name": "Intel Core Ultra 9 285",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "vendor": "Intel",
     "model": "Core Ultra 9 285",
@@ -219,11 +219,11 @@
       "note": "ARK does not list AVX-VNNI separately; 'Intel DL Boost on CPU' = Yes"
     },
     "launch_price": {
-      "value": "$579.00-$609.00",
+      "value": "$609.00-$619.00",
       "unit": "USD",
       "source_uri": "https://www.intel.com/content/www/us/en/products/sku/241061/intel-core-ultra-9-processor-285-36m-cache-up-to-5-60-ghz/specifications.html",
       "locator": "ARK section 'Essentials'",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "basis": "published",
       "note": "Intel RCP (tray/box range), not street price"
     },
@@ -238,10 +238,10 @@
   "provenance": [
     {
       "source_uri": "https://www.intel.com/content/www/us/en/products/sku/241061/intel-core-ultra-9-processor-285-36m-cache-up-to-5-60-ghz/specifications.html",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; cited by 24 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; launch_price re-read on 2026-12-23; cited by 24 fact(s)."
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }
