@@ -5,7 +5,7 @@
   "kind": "cpu",
   "tier": "T2",
   "name": "Intel Core Ultra 9 285",
-  "version": "2026-12-23",
+  "version": "2026-12-26",
   "spec": {
     "vendor": "Intel",
     "model": "Core Ultra 9 285",
@@ -219,13 +219,20 @@
       "note": "ARK does not list AVX-VNNI separately; 'Intel DL Boost on CPU' = Yes"
     },
     "launch_price": {
+      "value": null,
+      "unit": "USD",
+      "checked_at": "2026-12-26",
+      "basis": "unknown",
+      "note": "No Intel launch-period price found: the October 2024 launch briefing covers only the K and KF models"
+    },
+    "vendor_price_guidance": {
       "value": "$609.00-$619.00",
       "unit": "USD",
       "source_uri": "https://www.intel.com/content/www/us/en/products/sku/241061/intel-core-ultra-9-processor-285-36m-cache-up-to-5-60-ghz/specifications.html",
       "locator": "ARK section 'Essentials'",
-      "checked_at": "2026-12-23",
+      "checked_at": "2026-12-26",
       "basis": "published",
-      "note": "Intel RCP (tray/box range), not street price"
+      "note": "Intel Recommended Customer Price on ARK, read 2026-12-26; current guidance that Intel can change without notice, not the launch price or a street price"
     },
     "socket_count": {
       "value": "1S Only",
@@ -238,10 +245,10 @@
   "provenance": [
     {
       "source_uri": "https://www.intel.com/content/www/us/en/products/sku/241061/intel-core-ultra-9-processor-285-36m-cache-up-to-5-60-ghz/specifications.html",
-      "checked_at": "2026-12-23",
+      "checked_at": "2026-12-26",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; launch_price re-read on 2026-12-23; cited by 24 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; launch_price re-read on 2026-12-23; price guidance re-read on 2026-12-26; cited by 24 fact(s)."
     }
   ],
-  "updated_at": "2026-12-23"
+  "updated_at": "2026-12-26"
 }

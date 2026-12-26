@@ -5,7 +5,7 @@
   "kind": "system",
   "tier": "T2",
   "name": "Dell Pro Precision with GB10 (FCM1253), default config",
-  "version": "2026-12-23",
+  "version": "2026-12-26",
   "spec": {
     "vendor": "Dell",
     "model": "Pro Precision with GB10 (FCM1253), default config",
@@ -78,15 +78,15 @@
       "checked_at": "2026-12-03",
       "basis": "published"
     },
-    "notes": "URL formerly labelled 'Dell Pro Max with GB10'; page title now 'Dell Pro Precision'. Option list also offers a 64GB LPDDR5x config at –$2,150.00 relative to default"
+    "notes": "URL formerly labelled 'Dell Pro Max with GB10'; page title now 'Dell Pro Precision'. Option list also offers a 64GB LPDDR5x config at –$2,150.00 relative to default (read 2026-12-26)"
   },
   "provenance": [
     {
       "source_uri": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellpromaxwithgb10fcm1253",
-      "checked_at": "2026-12-23",
+      "checked_at": "2026-12-26",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; price re-read on 2026-12-23; cited by 8 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; price re-read on 2026-12-23; memory option price read on 2026-12-26; cited by 8 fact(s)."
     }
   ],
-  "updated_at": "2026-12-23"
+  "updated_at": "2026-12-26"
 }

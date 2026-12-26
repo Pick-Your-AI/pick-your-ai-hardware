@@ -5,7 +5,7 @@
   "kind": "motherboard",
   "tier": "T2",
   "name": "Gigabyte MS34-CP0",
-  "version": "2026-12-23",
+  "version": "2026-12-26",
   "spec": {
     "vendor": "Gigabyte",
     "model": "MS34-CP0",
@@ -168,19 +168,20 @@
           }
         ],
         "unit": "MT/s",
-        "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_ms34-cp0_e_v1.0.pdf",
-        "locator": "PDF p.10, 1-2 Product Specifications",
-        "checked_at": "2026-12-23",
-        "basis": "published"
+        "source_uri": "https://www.gigabyte.com/us/Enterprise/Server-Motherboard/MS34-CP0-rev-1x",
+        "locator": "Rev. 1.x, Specifications, Memory",
+        "checked_at": "2026-12-26",
+        "basis": "published",
+        "note": "The manual (PDF p.10) gives the same rates in the file served on 2026-12-26, which GIGABYTE replaced on 2026-12-14 under the same v1.0 name. The values recorded from that manual on 2026-12-03 were lower: RDIMM 6400 at 1DPC and 5200 at 2DPC for all CPUs. An older copy of the manual may still show those limits."
       },
       "mrdimm": {
         "value": {
           "mt_s": 8000,
-          "conditions": "Xeon 6 with P-cores only, 1DPC only"
+          "conditions": "select Xeon 6 processors with P-cores only, 1DPC only"
         },
         "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_ms34-cp0_e_v1.0.pdf",
         "locator": "PDF p.10, 1-2 Product Specifications",
-        "checked_at": "2026-12-03",
+        "checked_at": "2026-12-26",
         "basis": "published"
       },
       "ecc": {
@@ -481,22 +482,29 @@
     },
     "sources": [
       "https://download.gigabyte.com/FileList/Manual/server_manual_ms34-cp0_e_v1.0.pdf",
+      "https://www.gigabyte.com/us/Enterprise/Server-Motherboard/MS34-CP0-rev-1x",
       "https://www.gigabyte.com/Enterprise/Server-Motherboard/MS34-CP0"
     ]
   },
   "provenance": [
     {
       "source_uri": "https://download.gigabyte.com/FileList/Manual/server_manual_ms34-cp0_e_v1.0.pdf",
-      "checked_at": "2026-12-23",
+      "checked_at": "2026-12-26",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; speed_by_population re-read on 2026-12-23; cited by 35 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; memory rates re-read on 2026-12-26; cited by 34 fact(s)."
     },
     {
       "source_uri": "https://www.gigabyte.com/Enterprise/Server-Motherboard/MS34-CP0",
       "checked_at": "2026-12-03",
       "verification_status": "unverified",
       "notes": "Listed as a record source on 2026-12-03; no single fact cites it."
+    },
+    {
+      "source_uri": "https://www.gigabyte.com/us/Enterprise/Server-Motherboard/MS34-CP0-rev-1x",
+      "checked_at": "2026-12-26",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-26; cited by 1 fact(s)."
     }
   ],
-  "updated_at": "2026-12-23"
+  "updated_at": "2026-12-26"
 }

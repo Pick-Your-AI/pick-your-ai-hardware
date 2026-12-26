@@ -5,7 +5,7 @@
   "kind": "system",
   "tier": "T2",
   "name": "Puget Systems Single GPU Workstation (AI development, mid-tower)",
-  "version": "2026-12-23",
+  "version": "2026-12-26",
   "spec": {
     "vendor": "Puget Systems",
     "model": "Single GPU Workstation (AI development, mid-tower)",
@@ -76,7 +76,7 @@
       "basis": "unknown",
       "note": "not stated on the vendor page"
     },
-    "notes": "Puget 'Price as Configured' from the AI Development Workstations listing; storage/PSU/chassis of the default build are in a JS configurator not readable as text; 'Starting At' $5,142.88"
+    "notes": "Puget 'Price as Configured' from the AI Development Workstations listing; storage/PSU/chassis of the default build are in a JS configurator not readable as text; 'Starting At' $5,396.98 in the comparison table, read 2026-12-26 (was $5,142.88 on 2026-12-03)"
   },
   "provenance": [
     {
@@ -87,10 +87,10 @@
     },
     {
       "source_uri": "https://www.pugetsystems.com/solutions/ai/develop/",
-      "checked_at": "2026-12-23",
+      "checked_at": "2026-12-26",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-23; cited by 1 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-23; starting price read on 2026-12-26; cited by 1 fact(s)."
     }
   ],
-  "updated_at": "2026-12-23"
+  "updated_at": "2026-12-26"
 }
