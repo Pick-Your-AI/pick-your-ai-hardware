@@ -5,7 +5,7 @@
   "kind": "build",
   "tier": "T2",
   "name": "AM5 desktop, two RTX 3090 FE with M.2_2 populated (second slot drops to x4); four DIMMs",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "title": "AM5 desktop, two RTX 3090 FE with M.2_2 populated (second slot drops to x4); four DIMMs",
     "covers": "board where M.2 use halves the second slot (fixture) + 2DPC on AM5",
@@ -251,7 +251,7 @@
       "status": "partial",
       "currency": "USD",
       "total": null,
-      "known_subtotal": 8118.89,
+      "known_subtotal": 7378.89,
       "missing": [
         "GPU: NVIDIA GeForce RTX 3090 Founders Edition (discontinued; no current first-party or retailer offer collected (used-market prices are out of scope))"
       ],
@@ -330,10 +330,10 @@
           "item": "storage",
           "ref": "samsung-990-pro-2tb",
           "qty": 2,
-          "unit_usd": 839.99,
+          "unit_usd": 469.99,
           "price_type": "offer",
           "source_uri": "https://www.cdw.com/product/p/7194161",
-          "checked_at": "2026-12-03",
+          "checked_at": "2026-12-23",
           "availability": null
         }
       ]
@@ -384,10 +384,10 @@
     },
     {
       "source_uri": "https://www.cdw.com/product/p/7194161",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
       "notes": "price observation for a storage line"
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

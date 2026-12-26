@@ -5,7 +5,7 @@
   "kind": "build",
   "tier": "T2",
   "name": "Xeon 6 6767P (AMX) on X14SBI-TF, 8 x 64 GB DDR5-6400, CPU only",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "title": "Xeon 6 6767P (AMX) on X14SBI-TF, 8 x 64 GB DDR5-6400, CPU only",
     "covers": "Xeon 6 / AMX CPU-only build",
@@ -134,7 +134,9 @@
         "headroom_w": 500,
         "headroom_pct": 50,
         "gpu_vendor_min_system_psu_w": null,
-        "connectors": [],
+        "connectors": [
+          "board: 1x 24-pin, 2x EPS 8-pin, 0x PCIe plug"
+        ],
         "derivation": "0 W GPU + 1 x 350 W CPU TDP + 150 W platform (estimate) = 500 W vs 1000 W continuous at 115 V"
       }
     },
@@ -149,10 +151,6 @@
         {
           "name": "CPU cooler for FCLGA4710 not selected",
           "blocks": true
-        },
-        {
-          "name": "Supermicro X14SBI-TF power connectors not in catalog",
-          "blocks": true
         }
       ],
       "warnings": [],
@@ -164,7 +162,7 @@
       "status": "partial",
       "currency": "USD",
       "total": null,
-      "known_subtotal": 33771.89,
+      "known_subtotal": 33343.89,
       "missing": [
         "board: Supermicro X14SBI-TF (No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task).)",
         "case: not selected (part not selected)",
@@ -205,10 +203,10 @@
           "item": "PSU",
           "ref": "corsair-hx1000i-2025",
           "qty": 1,
-          "unit_usd": 289.99,
+          "unit_usd": 231.99,
           "price_type": "offer",
           "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020259-na/hx1000i-fully-modular-ultra-low-noise-platinum-atx-1000-watt-pc-power-supply-cp-9020259-na",
-          "checked_at": "2026-12-03",
+          "checked_at": "2026-12-23",
           "availability": "InStock"
         },
         {
@@ -235,10 +233,10 @@
           "item": "storage",
           "ref": "samsung-990-pro-2tb",
           "qty": 1,
-          "unit_usd": 839.99,
+          "unit_usd": 469.99,
           "price_type": "offer",
           "source_uri": "https://www.cdw.com/product/p/7194161",
-          "checked_at": "2026-12-03",
+          "checked_at": "2026-12-23",
           "availability": null
         }
       ]
@@ -259,16 +257,16 @@
     },
     {
       "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020259-na/hx1000i-fully-modular-ultra-low-noise-platinum-atx-1000-watt-pc-power-supply-cp-9020259-na",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
       "notes": "price observation for a PSU line"
     },
     {
       "source_uri": "https://www.cdw.com/product/p/7194161",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
       "notes": "price observation for a storage line"
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

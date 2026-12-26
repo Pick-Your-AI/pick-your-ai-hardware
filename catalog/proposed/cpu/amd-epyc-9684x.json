@@ -5,7 +5,7 @@
   "kind": "cpu",
   "tier": "T2",
   "name": "AMD EPYC 9684X",
-  "version": "2026-12-03",
+  "version": "2026-12-26",
   "spec": {
     "vendor": "AMD",
     "model": "EPYC 9684X",
@@ -141,12 +141,13 @@
       "basis": "published"
     },
     "memory_max_capacity": {
-      "value": null,
+      "value": 6144,
       "unit": "GB",
-      "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4th-generation-9004-and-8004-series/amd-epyc-9684x.html",
-      "checked_at": "2026-12-03",
-      "basis": "unknown",
-      "note": "max memory not listed on this AMD product page (EPYC/Threadripper pages omit it)"
+      "source_uri": "https://www.amd.com/en/partner/articles/epyc-processor-overview.html",
+      "locator": "AMD EPYC 9004 Series, key specifications",
+      "checked_at": "2026-12-23",
+      "basis": "published",
+      "note": "'12 DDR5-4800 memory channels, up to 6TB'; series maximum, not listed on the model's own page"
     },
     "ecc": {
       "value": null,
@@ -173,13 +174,20 @@
       "note": "AMD page's Supported Extensions list does not break out AVX-512 VNNI / AVX-VNNI"
     },
     "launch_price": {
+      "value": null,
+      "unit": "USD",
+      "checked_at": "2026-12-26",
+      "basis": "unknown",
+      "note": "AMD's 2023-06-13 launch press release lists this model without a price; no AMD launch-period price found"
+    },
+    "vendor_price_guidance": {
       "value": 14756.0,
       "unit": "USD",
       "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4th-generation-9004-and-8004-series/amd-epyc-9684x.html",
       "locator": "spec section 'General Specifications'",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-26",
       "basis": "published",
-      "note": "AMD 1kU (tray, 1,000-unit) price, not retail"
+      "note": "AMD 1kU (tray, 1,000-unit) price on the product page, read 2026-12-26; current guidance, not the launch price or a retail price"
     },
     "pcie_lanes_cpu_total": {
       "value": 128,
@@ -239,10 +247,16 @@
   "provenance": [
     {
       "source_uri": "https://www.amd.com/en/products/processors/server/epyc/4th-generation-9004-and-8004-series/amd-epyc-9684x.html",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-26",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; cited by 21 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; price guidance re-read on 2026-12-26; cited by 20 fact(s)."
+    },
+    {
+      "source_uri": "https://www.amd.com/en/partner/articles/epyc-processor-overview.html",
+      "checked_at": "2026-12-23",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-23; cited by 1 fact(s)."
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-26"
 }

@@ -5,7 +5,7 @@
   "kind": "build",
   "tier": "T2",
   "name": "AM5 desktop, two RTX 5090 FE at CPU x8/x8",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "title": "AM5 desktop, two RTX 5090 FE at CPU x8/x8",
     "covers": "dual GPU x8/x8 consumer on a board confirmed x8/x8",
@@ -241,8 +241,8 @@
     "price": {
       "status": "complete_reference",
       "currency": "USD",
-      "total": 9078.92,
-      "known_subtotal": 9078.92,
+      "total": 8708.92,
+      "known_subtotal": 8708.92,
       "missing": [],
       "lines": [
         {
@@ -319,10 +319,10 @@
           "item": "storage",
           "ref": "samsung-990-pro-2tb",
           "qty": 1,
-          "unit_usd": 839.99,
+          "unit_usd": 469.99,
           "price_type": "offer",
           "source_uri": "https://www.cdw.com/product/p/7194161",
-          "checked_at": "2026-12-03",
+          "checked_at": "2026-12-23",
           "availability": null
         }
       ]
@@ -373,10 +373,10 @@
     },
     {
       "source_uri": "https://www.cdw.com/product/p/7194161",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
       "notes": "price observation for a storage line"
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

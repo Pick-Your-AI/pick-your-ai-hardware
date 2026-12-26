@@ -5,7 +5,7 @@
   "kind": "motherboard",
   "tier": "T2",
   "name": "ASRock Rack ROMED8-2T",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "vendor": "ASRock Rack",
     "model": "ROMED8-2T",
@@ -453,12 +453,17 @@
       "basis": "published"
     },
     "power_connectors": {
-      "value": null,
+      "value": [
+        "1x 24-pin ATX",
+        "1x 8-pin ATX 12V",
+        "1x 4-pin ATX 12V",
+        "1x 6-pin 12V GFX power"
+      ],
       "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
-      "locator": "PDF p.10",
-      "checked_at": "2026-12-03",
-      "basis": "unknown",
-      "note": "Not transcribed from spec table."
+      "locator": "PDF p.11, 1.2 Specifications; p.37-38, connectors",
+      "checked_at": "2026-12-23",
+      "basis": "published",
+      "note": "the 6-pin feeds the PCIe slots; connect it when 4 graphics cards are installed (p.38)"
     },
     "price": {
       "value": null,
@@ -474,9 +479,9 @@
   "provenance": [
     {
       "source_uri": "https://download.asrock.com/Manual/ROMED8-2T.pdf",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; cited by 36 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; power_connectors re-read on 2026-12-23; cited by 36 fact(s)."
     },
     {
       "source_uri": "https://www.asrockrack.com/general/productdetail.asp?Model=ROMED8-2T",
@@ -485,5 +490,5 @@
       "notes": "Listed as a record source on 2026-12-03; no single fact cites it."
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

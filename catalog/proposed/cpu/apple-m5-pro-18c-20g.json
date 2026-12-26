@@ -5,7 +5,7 @@
   "kind": "cpu",
   "tier": "T2",
   "name": "Apple M5 Pro (18-core CPU, 20-core GPU)",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "vendor": "Apple",
     "model": "M5 Pro (18-core CPU, 20-core GPU)",
@@ -145,12 +145,13 @@
       "note": "Apple tech-specs page does not publish memory channels"
     },
     "memory_bandwidth": {
-      "value": null,
+      "value": 307,
       "unit": "GB/s",
-      "source_uri": "https://www.apple.com/mac-mini/specs/",
-      "checked_at": "2026-12-03",
-      "basis": "unknown",
-      "note": "bandwidth for this bin not stated on specs page"
+      "source_uri": "https://www.apple.com/mac/compare/",
+      "locator": "M5 Pro, 18-core CPU and 20-core GPU",
+      "checked_at": "2026-12-23",
+      "basis": "published",
+      "note": "'307GB/s memory bandwidth'"
     },
     "memory_capacity_options": {
       "value": [
@@ -221,8 +222,14 @@
       "source_uri": "https://www.apple.com/mac-mini/specs/",
       "checked_at": "2026-12-03",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; cited by 11 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 10 fact(s)."
+    },
+    {
+      "source_uri": "https://www.apple.com/mac/compare/",
+      "checked_at": "2026-12-23",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-23; cited by 1 fact(s)."
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }
