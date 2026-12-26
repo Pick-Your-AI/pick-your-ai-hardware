@@ -149,6 +149,7 @@
     "v1_projection": {
       "eligible": false,
       "blockers": [
+        "no vendor-stated backend",
         "precision list not settled by a published source: fp32, tf32, bf16, fp16, fp8 (frozen evaluator treats omission as unsupported)"
       ],
       "spec": null
