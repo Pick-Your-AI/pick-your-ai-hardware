@@ -369,7 +369,8 @@ def evaluate_diy(build):
             unknown(f"{label(board)} slot {g['slot']} physical position not in catalog", len(gpus) > 1)
             mech.append({"gpu": g["ref"], "slot": g["slot"], "position": None, "clearance_slots": c, "span": None, "conflicts": []})
             continue
-        span = [p, p + c - 1]
+        # Fractional clearance (for example 2.5 slots) still intrudes into the last partial slot.
+        span = [p, p + math.ceil(c) - 1]
         conflicts = [o["slot"] for j, o in enumerate(occupied) if j != i and o["position"] is not None and p < o["position"] <= span[1]]
         if conflicts:
             reasons.append(f"GPU {i + 1} in {g['slot']} needs {s(c)} slots of clearance (positions {span[0]}-{s(span[1])}) but {', '.join(conflicts)} is occupied inside that span")
