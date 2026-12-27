@@ -87,6 +87,9 @@ class NormalPath(unittest.TestCase):
             out_dir = s.tmp / "v1"
             code, out = s.run(emit_dir=out_dir)
             self.assertEqual(code, 0, out)
+            records = [json.loads(p.read_text()) for p in v.RECORDS.glob("*.json")]
+            eligible = {r["id"] for r in records if r["spec"]["v1_projection"]["eligible"]}
+            self.assertEqual({p.stem for p in out_dir.glob("*.json")}, eligible)
             items = [json.loads(p.read_text()) for p in out_dir.glob("*.json")]
         for item in items:
             self.assertEqual(item["schema_version"], "1.0.0")
