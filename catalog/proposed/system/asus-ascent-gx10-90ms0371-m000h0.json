@@ -5,7 +5,7 @@
   "kind": "system",
   "tier": "T2",
   "name": "ASUS Ascent GX10 (90MS0371-M000H0)",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "vendor": "ASUS",
     "model": "Ascent GX10 (90MS0371-M000H0)",
@@ -33,11 +33,11 @@
         "basis": "published"
       },
       "memory": {
-        "value": null,
+        "value": "128 GB LPDDR5x, unified system memory",
         "source_uri": "https://eshop.asus.com/us/90ms0371-m000h0-asus-ascent-gx10.html",
-        "checked_at": "2026-12-03",
-        "basis": "unknown",
-        "note": "not stated on the vendor page"
+        "locator": "specification table, 'Memory'",
+        "checked_at": "2026-12-23",
+        "basis": "published"
       },
       "storage": {
         "value": "4TB M.2 NVMe PCIe 5.0 SSD (single slot)",
@@ -74,15 +74,15 @@
       "checked_at": "2026-12-03",
       "basis": "published"
     },
-    "notes": "memory size not in fetched page text"
+    "notes": null
   },
   "provenance": [
     {
       "source_uri": "https://eshop.asus.com/us/90ms0371-m000h0-asus-ascent-gx10.html",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; cited by 8 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; memory re-read on 2026-12-23; cited by 8 fact(s)."
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

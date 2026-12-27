@@ -5,7 +5,7 @@
   "kind": "motherboard",
   "tier": "T2",
   "name": "Supermicro H14SSL-NT",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "vendor": "Supermicro",
     "model": "H14SSL-NT",
@@ -363,12 +363,13 @@
     },
     "power_connectors": {
       "value": [
+        "24-pin ATX (JPWR3)",
         "2x 8-pin 12V auxiliary (JPWR1, JPWR2)"
       ],
-      "source_uri": "https://www.supermicro.com/en/support/manuals/product/motherboard/h14ssl-n-nt/Content/connections/power-connections/8-pin-atx-power-connector-h14ssl-n-nt.htm",
-      "checked_at": "2026-12-03",
-      "basis": "published",
-      "note": "Main ATX connector not retrieved."
+      "source_uri": "https://www.supermicro.com/manuals/motherboard/H14/MNL-2821.pdf",
+      "locator": "PDF p.46, Power Supply and Power Connections",
+      "checked_at": "2026-12-23",
+      "basis": "published"
     },
     "price": {
       "value": null,
@@ -379,7 +380,7 @@
     "sources": [
       "https://www.supermicro.com/en/products/motherboard/h14ssl-nt",
       "https://www.supermicro.com/en/support/manuals/product/motherboard/h14ssl-n-nt/Content/introduction/quick-reference/motherboard-features-h14ssl-n-nt.htm",
-      "https://www.supermicro.com/en/support/manuals/product/motherboard/h14ssl-n-nt/Content/connections/power-connections/8-pin-atx-power-connector-h14ssl-n-nt.htm"
+      "https://www.supermicro.com/manuals/motherboard/H14/MNL-2821.pdf"
     ]
   },
   "provenance": [
@@ -397,16 +398,10 @@
     },
     {
       "source_uri": "https://www.supermicro.com/manuals/motherboard/H14/MNL-2821.pdf",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; cited by 1 fact(s)."
-    },
-    {
-      "source_uri": "https://www.supermicro.com/en/support/manuals/product/motherboard/h14ssl-n-nt/Content/connections/power-connections/8-pin-atx-power-connector-h14ssl-n-nt.htm",
-      "checked_at": "2026-12-03",
-      "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; cited by 1 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; power_connectors re-read on 2026-12-23; cited by 2 fact(s)."
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

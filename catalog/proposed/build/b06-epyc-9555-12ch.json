@@ -5,7 +5,7 @@
   "kind": "build",
   "tier": "T2",
   "name": "EPYC 9555 on a 12-channel SP5 board, 12 x 64 GB, CPU only",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "title": "EPYC 9555 on a 12-channel SP5 board, 12 x 64 GB, CPU only",
     "covers": "EPYC SP5 single socket, 12 wired channels (pair with b07)",
@@ -127,7 +127,7 @@
         "headroom_pct": 49,
         "gpu_vendor_min_system_psu_w": null,
         "connectors": [
-          "board: 0x 24-pin, 2x EPS 8-pin, 0x PCIe plug"
+          "board: 1x 24-pin, 2x EPS 8-pin, 0x PCIe plug"
         ],
         "derivation": "0 W GPU + 1 x 360 W CPU TDP + 150 W platform (estimate) = 510 W vs 1000 W continuous at 115 V"
       }
@@ -143,10 +143,6 @@
         {
           "name": "CPU cooler for SP5 not selected",
           "blocks": true
-        },
-        {
-          "name": "Supermicro H14SSL-N main power connector not in catalog",
-          "blocks": true
         }
       ],
       "warnings": [],
@@ -156,7 +152,7 @@
       "status": "partial",
       "currency": "USD",
       "total": null,
-      "known_subtotal": 43633.85,
+      "known_subtotal": 43205.85,
       "missing": [
         "board: Supermicro H14SSL-N (No vendor list price published on the vendor page; retail/reseller prices not collected in this pass (see complete-system price task).)",
         "case: not selected (part not selected)",
@@ -197,10 +193,10 @@
           "item": "PSU",
           "ref": "corsair-hx1000i-2025",
           "qty": 1,
-          "unit_usd": 289.99,
+          "unit_usd": 231.99,
           "price_type": "offer",
           "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020259-na/hx1000i-fully-modular-ultra-low-noise-platinum-atx-1000-watt-pc-power-supply-cp-9020259-na",
-          "checked_at": "2026-12-03",
+          "checked_at": "2026-12-23",
           "availability": "InStock"
         },
         {
@@ -227,10 +223,10 @@
           "item": "storage",
           "ref": "samsung-990-pro-2tb",
           "qty": 1,
-          "unit_usd": 839.99,
+          "unit_usd": 469.99,
           "price_type": "offer",
           "source_uri": "https://www.cdw.com/product/p/7194161",
-          "checked_at": "2026-12-03",
+          "checked_at": "2026-12-23",
           "availability": null
         }
       ]
@@ -251,16 +247,16 @@
     },
     {
       "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020259-na/hx1000i-fully-modular-ultra-low-noise-platinum-atx-1000-watt-pc-power-supply-cp-9020259-na",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
       "notes": "price observation for a PSU line"
     },
     {
       "source_uri": "https://www.cdw.com/product/p/7194161",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
       "notes": "price observation for a storage line"
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

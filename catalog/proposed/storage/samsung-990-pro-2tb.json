@@ -5,7 +5,7 @@
   "kind": "storage",
   "tier": "T2",
   "name": "Samsung 990 PRO 2TB (MZ-V9P2T0B/AM)",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "vendor": "Samsung",
     "model": "990 PRO 2TB (MZ-V9P2T0B/AM)",
@@ -29,25 +29,25 @@
     },
     "price": {
       "value": {
-        "amount": 839.99,
+        "amount": 469.99,
         "currency": "USD",
         "price_type": "offer",
         "availability": null
       },
       "source_uri": "https://www.cdw.com/product/p/7194161",
       "locator": "Mfg # MZ-V9P2T0B/AM",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "basis": "published",
-      "note": "CDW advertised price; 'Sign in for your price'"
+      "note": "CDW advertised price (list $639.99); 'Sign in for your price'"
     }
   },
   "provenance": [
     {
       "source_uri": "https://www.cdw.com/product/p/7194161",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source; cited by 3 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; price re-read on 2026-12-23; cited by 3 fact(s)."
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

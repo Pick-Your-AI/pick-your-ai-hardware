@@ -5,7 +5,7 @@
   "kind": "build",
   "tier": "T2",
   "name": "Threadripper PRO 9985WX on WRX90, four RTX PRO 6000 Blackwell Max-Q, 8 channels",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "title": "Threadripper PRO 9985WX on WRX90, four RTX PRO 6000 Blackwell Max-Q, 8 channels",
     "covers": "WRX90 4x RTX PRO 6000",
@@ -270,8 +270,8 @@
     "price": {
       "status": "complete",
       "currency": "USD",
-      "total": 104792.82,
-      "known_subtotal": 104792.82,
+      "total": 105298.82,
+      "known_subtotal": 105298.82,
       "missing": [],
       "lines": [
         {
@@ -308,10 +308,10 @@
           "item": "GPU",
           "ref": "nvidia-rtx-pro-6000-blackwell-max-q",
           "qty": 4,
-          "unit_usd": 17135.99,
+          "unit_usd": 17354.99,
           "price_type": "offer",
           "source_uri": "https://www.cdw.com/product/p/8326706",
-          "checked_at": "2026-12-03",
+          "checked_at": "2026-12-23",
           "availability": null
         },
         {
@@ -348,10 +348,10 @@
           "item": "storage",
           "ref": "samsung-990-pro-2tb",
           "qty": 1,
-          "unit_usd": 839.99,
+          "unit_usd": 469.99,
           "price_type": "offer",
           "source_uri": "https://www.cdw.com/product/p/7194161",
-          "checked_at": "2026-12-03",
+          "checked_at": "2026-12-23",
           "availability": null
         }
       ]
@@ -378,7 +378,7 @@
     },
     {
       "source_uri": "https://www.cdw.com/product/p/8326706",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
       "notes": "price observation for a GPU line"
     },
@@ -402,10 +402,10 @@
     },
     {
       "source_uri": "https://www.cdw.com/product/p/7194161",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
       "notes": "price observation for a storage line"
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

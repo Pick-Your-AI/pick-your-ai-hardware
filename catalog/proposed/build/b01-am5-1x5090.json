@@ -5,7 +5,7 @@
   "kind": "build",
   "tier": "T2",
   "name": "AM5 desktop, one RTX 5090 Founders Edition",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "title": "AM5 desktop, one RTX 5090 Founders Edition",
     "covers": "single GPU consumer (AM5 + RTX 5090)",
@@ -232,8 +232,8 @@
     "price": {
       "status": "complete_reference",
       "currency": "USD",
-      "total": 6894.92,
-      "known_subtotal": 6894.92,
+      "total": 6466.92,
+      "known_subtotal": 6466.92,
       "missing": [],
       "lines": [
         {
@@ -280,10 +280,10 @@
           "item": "PSU",
           "ref": "corsair-hx1000i-2025",
           "qty": 1,
-          "unit_usd": 289.99,
+          "unit_usd": 231.99,
           "price_type": "offer",
           "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020259-na/hx1000i-fully-modular-ultra-low-noise-platinum-atx-1000-watt-pc-power-supply-cp-9020259-na",
-          "checked_at": "2026-12-03",
+          "checked_at": "2026-12-23",
           "availability": "InStock"
         },
         {
@@ -310,10 +310,10 @@
           "item": "storage",
           "ref": "samsung-990-pro-2tb",
           "qty": 1,
-          "unit_usd": 839.99,
+          "unit_usd": 469.99,
           "price_type": "offer",
           "source_uri": "https://www.cdw.com/product/p/7194161",
-          "checked_at": "2026-12-03",
+          "checked_at": "2026-12-23",
           "availability": null
         }
       ]
@@ -346,7 +346,7 @@
     },
     {
       "source_uri": "https://www.corsair.com/us/en/p/psu/cp-9020259-na/hx1000i-fully-modular-ultra-low-noise-platinum-atx-1000-watt-pc-power-supply-cp-9020259-na",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
       "notes": "price observation for a PSU line"
     },
@@ -364,10 +364,10 @@
     },
     {
       "source_uri": "https://www.cdw.com/product/p/7194161",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-23",
       "verification_status": "unverified",
       "notes": "price observation for a storage line"
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }

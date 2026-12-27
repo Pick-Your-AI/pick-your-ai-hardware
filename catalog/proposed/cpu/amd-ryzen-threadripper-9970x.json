@@ -5,7 +5,7 @@
   "kind": "cpu",
   "tier": "T2",
   "name": "AMD Ryzen Threadripper 9970X",
-  "version": "2026-12-03",
+  "version": "2026-12-23",
   "spec": {
     "vendor": "AMD",
     "model": "Ryzen Threadripper 9970X",
@@ -138,12 +138,13 @@
       "basis": "published"
     },
     "memory_max_capacity": {
-      "value": null,
+      "value": 1024,
       "unit": "GB",
-      "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9970x.html",
-      "checked_at": "2026-12-03",
-      "basis": "unknown",
-      "note": "max memory not listed on this AMD product page (EPYC/Threadripper pages omit it)"
+      "source_uri": "https://www.amd.com/en/products/processors/workstations/ryzen-threadripper.html",
+      "locator": "comparison table, 'Memory Configuration', non-PRO column",
+      "checked_at": "2026-12-23",
+      "basis": "published",
+      "note": "'4-Channel, up to 1TB (overclockable RDIMM)'; platform maximum, not listed on the model's own page"
     },
     "ecc": {
       "value": "Yes (Default Enabled)",
@@ -230,8 +231,14 @@
       "source_uri": "https://www.amd.com/en/products/processors/ryzen-threadripper/9000-series/amd-ryzen-threadripper-9970x.html",
       "checked_at": "2026-12-03",
       "verification_status": "unverified",
-      "notes": "Hand-entered from this source on 2026-12-03; cited by 22 fact(s)."
+      "notes": "Hand-entered from this source on 2026-12-03; cited by 21 fact(s)."
+    },
+    {
+      "source_uri": "https://www.amd.com/en/products/processors/workstations/ryzen-threadripper.html",
+      "checked_at": "2026-12-23",
+      "verification_status": "unverified",
+      "notes": "Hand-entered from this source on 2026-12-23; cited by 1 fact(s)."
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-23"
 }
