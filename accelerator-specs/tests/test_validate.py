@@ -14,6 +14,7 @@ import shutil
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -288,6 +289,321 @@ class ResearchCrossCheck(unittest.TestCase):
     def test_pinned_research_records_match(self):
         errors, _, _ = V.validate(ROOT, research_root=os.environ["PYA_RESEARCH_ROOT"])
         self.assertEqual(errors, [])
+
+
+class NonFiniteNumberRules(unittest.TestCase):
+    SOURCE_ID = "test-source"
+    CATALOG_ID = "test-accel"
+
+    def _coverage(self):
+        return {
+            "schema_version": V.COVERAGE_SCHEMA_VERSION,
+            "repository": "Pick-Your-AI/pick-your-ai-research",
+            "commit": "a" * 40,
+            "directory": "catalog/proposals",
+            "catalog_ids": [self.CATALOG_ID],
+        }
+
+    def _sources(self):
+        return {
+            "schema_version": V.SOURCES_SCHEMA_VERSION,
+            "sources": [
+                {
+                    "id": self.SOURCE_ID,
+                    "publisher": "Test Vendor",
+                    "title": "Test Datasheet",
+                    "kind": "pdf",
+                    "url": "https://example.invalid/test.pdf",
+                    "document_ref": "table 1",
+                    "retrieved_at": "2026-12-04",
+                    "sha256": "0" * 64,
+                    "notes": "Synthetic source for unit tests.",
+                }
+            ],
+        }
+
+    def _record(self, memory_kind="unified", v1_spec=None):
+        sid = self.SOURCE_ID
+        facts = {
+            "architecture": {"value": "test-arch", "basis": "published", "source_id": sid, "locator": "p1"},
+            "compute_capability": {"value": None, "basis": "unknown", "source_id": sid, "note": "Not applicable."},
+            "memory_kind": {"value": memory_kind, "basis": "published", "source_id": sid, "locator": "p1"},
+            "memory_installed_gb": {"value": 128, "unit": "GB", "basis": "published", "source_id": sid, "locator": "p1"},
+            "memory_technology": {"value": "LPDDR5X", "basis": "published", "source_id": sid, "locator": "p1"},
+            "memory_bus_width_bits": {"value": 256, "unit": "bit", "basis": "published", "source_id": sid, "locator": "p1"},
+            "memory_data_rate_gbps": {"value": 8, "unit": "Gbps", "basis": "published", "source_id": sid, "locator": "p1"},
+            "memory_bandwidth_gb_s": {
+                "value": 256,
+                "unit": "GB/s",
+                "rate_basis": "vendor_peak",
+                "basis": "published",
+                "source_id": sid,
+                "locator": "p1",
+            },
+            "pcie_generation": {"value": 5, "basis": "published", "source_id": sid, "locator": "p1"},
+            "pcie_link_lanes": {"value": 16, "basis": "published", "source_id": sid, "locator": "p1"},
+            "physical_form": {"value": "pcie_card", "basis": "published", "source_id": sid, "locator": "p1"},
+            "slot_width": {"value": 2, "unit": "slot", "basis": "published", "source_id": sid, "locator": "p1"},
+            "height_class": {"value": "full_height", "basis": "published", "source_id": sid, "locator": "p1"},
+            "card_length": {"value": 267, "unit": "mm", "basis": "published", "source_id": sid, "locator": "p1"},
+            "card_height": {"value": 111, "unit": "mm", "basis": "published", "source_id": sid, "locator": "p1"},
+            "thermal_solution": {"value": "active", "basis": "published", "source_id": sid, "locator": "p1"},
+            "rated_power": {
+                "value": 120,
+                "unit": "W",
+                "power_scope": "board",
+                "basis": "published",
+                "source_id": sid,
+                "locator": "p1",
+            },
+        }
+        if memory_kind == "unified":
+            facts["memory_addressable_gb"] = {
+                "value": 96,
+                "unit": "GB",
+                "addressable_basis": "configured",
+                "basis": "published",
+                "source_id": sid,
+                "locator": "p1",
+            }
+        return {
+            "schema_version": V.RECORD_SCHEMA_VERSION,
+            "contract_status": "proposed",
+            "catalog_id": self.CATALOG_ID,
+            "target": {
+                "repository": "Pick-Your-AI/pick-your-ai-research",
+                "commit": "a" * 40,
+                "path": f"catalog/proposals/{self.CATALOG_ID}.json",
+                "blob": "b" * 40,
+                "catalog_version": "1.0.0",
+                "v1_spec": {} if v1_spec is None else v1_spec,
+            },
+            "checked_at": "2026-12-04",
+            "facts": facts,
+            "throughput": [
+                {
+                    "precision": "fp16",
+                    "pipeline": "tensor",
+                    "accumulate": "fp32",
+                    "sparsity": "dense",
+                    "value": 100,
+                    "unit": "TFLOPS",
+                    "rate_basis": "vendor_peak",
+                    "clock_basis": "boost",
+                    "basis": "published",
+                    "source_id": sid,
+                    "locator": "p2",
+                },
+                {
+                    "precision": "fp16",
+                    "pipeline": "tensor",
+                    "accumulate": "fp32",
+                    "sparsity": "sparse",
+                    "value": 200,
+                    "unit": "TFLOPS",
+                    "rate_basis": "vendor_peak",
+                    "clock_basis": "boost",
+                    "basis": "published",
+                    "source_id": sid,
+                    "locator": "p2",
+                },
+            ],
+        }
+
+    def _check(self, rec):
+        errs = []
+        V.check_record(rec, f"{self.CATALOG_ID}.json", {self.SOURCE_ID}, self._coverage(), errs)
+        return errs
+
+    def assertError(self, errs, needle):
+        self.assertTrue(any(needle in e for e in errs), f"{needle!r} not in {errs}")
+
+    def test_inline_baseline_passes(self):
+        self.assertEqual(self._check(self._record()), [])
+
+    def test_canonical_rejects_nonfinite_floats(self):
+        for bad in (float("nan"), float("inf"), float("-inf")):
+            with self.subTest(value=bad):
+                with self.assertRaises(ValueError):
+                    V.canonical({"value": bad})
+
+    def test_load_json_rejects_nonstandard_constants_and_overflowing_floats(self):
+        cases = [
+            ("NaN", "non-standard JSON constant"),
+            ("Infinity", "non-standard JSON constant"),
+            ("-Infinity", "non-standard JSON constant"),
+            ("1e309", "non-finite JSON number"),
+            ("-1e309", "non-finite JSON number"),
+        ]
+        with tempfile.TemporaryDirectory(prefix="accel-nan-") as tmp:
+            for literal, expected in cases:
+                for canonical_check in (True, False):
+                    with self.subTest(literal=literal, canonical_check=canonical_check):
+                        path = os.path.join(tmp, f"{literal}.json")
+                        with open(path, "w", encoding="utf-8") as fh:
+                            fh.write(f'{{\n  "value": {literal}\n}}\n')
+                        errs = []
+                        obj = V.load_json(path, errs, canonical_check=canonical_check)
+                        self.assertIsNone(obj)
+                        self.assertError(errs, "cannot read JSON")
+                        self.assertError(errs, expected)
+
+    def test_validate_tree_rejects_nonfinite_record_literals(self):
+        with tempfile.TemporaryDirectory(prefix="accel-tree-nan-") as tmp:
+            rec_dir = os.path.join(tmp, "records")
+            os.mkdir(rec_dir)
+            with open(os.path.join(tmp, "sources.json"), "w", encoding="utf-8") as fh:
+                fh.write(V.canonical(self._sources()))
+            with open(os.path.join(tmp, "coverage.json"), "w", encoding="utf-8") as fh:
+                fh.write(V.canonical(self._coverage()))
+            rec_path = os.path.join(rec_dir, f"{self.CATALOG_ID}.json")
+            valid_text = V.canonical(self._record())
+            with open(rec_path, "w", encoding="utf-8") as fh:
+                fh.write(valid_text)
+            errors, warnings, _ = V.validate(tmp)
+            self.assertEqual(errors, [])
+            self.assertEqual(warnings, [])
+
+            for literal in ("NaN", "Infinity", "-Infinity", "1e309", "-1e309"):
+                with self.subTest(literal=literal):
+                    bad_text = valid_text.replace('"value": 120,', f'"value": {literal},', 1)
+                    self.assertNotEqual(bad_text, valid_text)
+                    with open(rec_path, "w", encoding="utf-8") as fh:
+                        fh.write(bad_text)
+                    errors, _, _ = V.validate(tmp)
+                    self.assertError(errors, f"{self.CATALOG_ID}.json: cannot read JSON")
+
+    def test_check_research_rejects_nonfinite_json(self):
+        cov = self._coverage()
+        for literal in ("NaN", "Infinity", "1e309"):
+            with self.subTest(literal=literal):
+                def fake_git(_root, *args):
+                    if args[0] == "ls-tree":
+                        return f"{self.CATALOG_ID}.json\n"
+                    return f'{{"kind": "accelerator", "id": "{self.CATALOG_ID}", "spec": {{"vram_gb": {literal}}}}}'
+
+                errs = []
+                with mock.patch.object(V, "_git", side_effect=fake_git):
+                    V.check_research("/unused", cov, {}, errs)
+                self.assertError(errs, f"research: cannot parse {cov['directory']}/{self.CATALOG_ID}.json")
+
+    def test_direct_check_record_rejects_nonfinite_facts_and_cross_field_bypasses(self):
+        for bad in (float("nan"), float("inf"), float("-inf"), 10**400):
+            with self.subTest(field="rated_power", value=bad):
+                rec = self._record()
+                rec["facts"]["rated_power"]["value"] = bad
+                self.assertError(self._check(rec), "facts.rated_power: value must be a finite number > 0")
+
+        # Defeating addressable <= installed via NaN or paired Infinity
+        rec = self._record()
+        rec["facts"]["memory_addressable_gb"]["value"] = float("nan")
+        self.assertError(self._check(rec), "facts.memory_addressable_gb: value must be a finite number > 0")
+
+        rec = self._record()
+        rec["facts"]["memory_installed_gb"]["value"] = float("inf")
+        rec["facts"]["memory_addressable_gb"]["value"] = float("inf")
+        errs = self._check(rec)
+        self.assertError(errs, "facts.memory_installed_gb: value must be a finite number > 0")
+        self.assertError(errs, "facts.memory_addressable_gb: value must be a finite number > 0")
+
+        # Defeating bus / 8 * rate bandwidth consistency via NaN or paired Infinity
+        rec = self._record()
+        rec["facts"]["memory_bandwidth_gb_s"]["value"] = float("nan")
+        self.assertError(self._check(rec), "facts.memory_bandwidth_gb_s: value must be a finite number > 0")
+
+        rec = self._record()
+        rec["facts"]["memory_data_rate_gbps"]["value"] = float("inf")
+        rec["facts"]["memory_bandwidth_gb_s"]["value"] = float("inf")
+        errs = self._check(rec)
+        self.assertError(errs, "facts.memory_data_rate_gbps: value must be a finite number > 0")
+        self.assertError(errs, "facts.memory_bandwidth_gb_s: value must be a finite number > 0")
+
+        # Non-finite values in variant_values on an unknown numeric fact
+        for bad in (float("nan"), float("inf")):
+            with self.subTest(field="variant_values", value=bad):
+                rec = self._record()
+                rec["facts"]["slot_width"] = {
+                    "value": None,
+                    "unit": "slot",
+                    "basis": "unknown",
+                    "source_id": self.SOURCE_ID,
+                    "note": "Varies by card.",
+                    "variant_values": [{"variant": "a", "value": 2}, {"variant": "b", "value": bad}],
+                }
+                self.assertError(self._check(rec), "facts.slot_width.variant_values[1]: value must be a finite number > 0")
+
+    def test_bandwidth_overflow_from_finite_operands_is_rejected(self):
+        rec = self._record()
+        rec["facts"]["memory_bus_width_bits"]["value"] = 256
+        rec["facts"]["memory_data_rate_gbps"]["value"] = 1e308
+        rec["facts"]["memory_bandwidth_gb_s"]["value"] = 1e308
+        self.assertError(self._check(rec), "!= bus 256 bit / 8 x")
+
+    def test_direct_check_record_rejects_nonfinite_throughput_values(self):
+        # NaN sparse bypassing sparse >= dense
+        rec = self._record()
+        rec["throughput"][1]["value"] = float("nan")
+        self.assertError(self._check(rec), "throughput[1]: value must be a finite number > 0")
+
+        # Inf dense and Inf sparse bypassing both > 0 and sparse >= dense
+        rec = self._record()
+        rec["throughput"][0]["value"] = float("inf")
+        rec["throughput"][1]["value"] = float("inf")
+        errs = self._check(rec)
+        self.assertError(errs, "throughput[0]: value must be a finite number > 0")
+        self.assertError(errs, "throughput[1]: value must be a finite number > 0")
+
+        # -Inf and overflowing integer
+        for bad in (float("-inf"), 10**400):
+            with self.subTest(value=bad):
+                rec = self._record()
+                rec["throughput"][0]["value"] = bad
+                self.assertError(self._check(rec), "throughput[0]: value must be a finite number > 0")
+
+    def test_direct_check_record_rejects_nonfinite_and_bool_v1_spec(self):
+        for bad in (float("nan"), float("inf"), float("-inf"), True):
+            with self.subTest(v1_key="vram_gb", value=bad):
+                rec = self._record(memory_kind="dedicated", v1_spec={"vram_gb": bad})
+                rec["facts"]["memory_installed_gb"]["value"] = 1
+                self.assertError(self._check(rec), "target.v1_spec.vram_gb must be a finite number")
+
+            with self.subTest(v1_key="vram_gb_unified", value=bad):
+                rec = self._record(memory_kind="unified", v1_spec={"vram_gb": bad})
+                self.assertError(self._check(rec), "target.v1_spec.vram_gb must be a finite number")
+
+            with self.subTest(v1_key="rated_power_w", value=bad):
+                rec = self._record(v1_spec={"rated_power_w": bad})
+                rec["facts"]["rated_power"]["value"] = 1
+                self.assertError(self._check(rec), "target.v1_spec.rated_power_w must be a finite number")
+
+    def test_direct_check_record_rejects_booleans_and_wrong_types_safely(self):
+        rec = self._record()
+        rec["facts"]["rated_power"]["value"] = True
+        self.assertError(self._check(rec), "facts.rated_power: value must be a finite number > 0")
+
+        rec = self._record()
+        rec["facts"]["memory_addressable_gb"]["value"] = True
+        self.assertError(self._check(rec), "facts.memory_addressable_gb: value must be a finite number > 0")
+
+        rec = self._record()
+        rec["facts"]["memory_bus_width_bits"]["value"] = True
+        self.assertError(self._check(rec), "facts.memory_bus_width_bits: value must be an integer")
+
+        rec = self._record()
+        rec["facts"]["pcie_link_lanes"]["value"] = True
+        self.assertError(self._check(rec), "facts.pcie_link_lanes: value must be an integer")
+
+        rec = self._record()
+        rec["throughput"][0]["value"] = True
+        self.assertError(self._check(rec), "throughput[0]: value must be a finite number > 0")
+
+        # Non-numeric string values must record validation errors without raising TypeError in cross-field checks.
+        rec = self._record()
+        rec["facts"]["memory_addressable_gb"]["value"] = "not-a-number"
+        rec["facts"]["memory_data_rate_gbps"]["value"] = "not-a-number"
+        errs = self._check(rec)
+        self.assertError(errs, "facts.memory_addressable_gb: value must be a finite number > 0")
+        self.assertError(errs, "facts.memory_data_rate_gbps: value must be a finite number > 0")
 
 
 if __name__ == "__main__":

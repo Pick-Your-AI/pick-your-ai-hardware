@@ -21,6 +21,7 @@ import argparse
 import datetime
 import hashlib
 import json
+import math
 import os
 import re
 import subprocess
@@ -89,8 +90,27 @@ THROUGHPUT_KEYS = {"precision", "pipeline", "accumulate", "sparsity", "value", "
 V1_SPEC_KEYS = ("vram_gb", "rated_power_w", "interconnect")
 
 
+def _reject_json_constant(token: str):
+    raise ValueError(f"non-standard JSON constant {token!r} is not allowed")
+
+
+def _parse_finite_float(token: str) -> float:
+    value = float(token)
+    if not math.isfinite(value):
+        raise ValueError(f"non-finite JSON number {token!r} is not allowed")
+    return value
+
+
+def _loads_json(text: str):
+    return json.loads(
+        text,
+        parse_constant=_reject_json_constant,
+        parse_float=_parse_finite_float,
+    )
+
+
 def canonical(obj) -> str:
-    return json.dumps(obj, indent=2, ensure_ascii=False) + "\n"
+    return json.dumps(obj, indent=2, ensure_ascii=False, allow_nan=False) + "\n"
 
 
 def is_date(s) -> bool:
@@ -105,7 +125,12 @@ def is_date(s) -> bool:
 
 
 def _is_number(v) -> bool:
-    return isinstance(v, (int, float)) and not isinstance(v, bool)
+    if isinstance(v, bool) or not isinstance(v, (int, float)):
+        return False
+    try:
+        return math.isfinite(v)
+    except OverflowError:
+        return False
 
 
 def _check_value(field: str, spec: dict, value, where: str, errors: list) -> None:
@@ -128,7 +153,7 @@ def _check_value(field: str, spec: dict, value, where: str, errors: list) -> Non
             errors.append(f"{where}: value {value} out of range")
     elif kind == "number":
         if not _is_number(value) or value <= 0:
-            errors.append(f"{where}: value must be a number > 0")
+            errors.append(f"{where}: value must be a finite number > 0")
 
 
 def check_fact(field: str, fact, where: str, source_ids: set, errors: list) -> None:
@@ -251,7 +276,7 @@ def check_throughput(entries, where: str, source_ids: set, errors: list) -> None
         elif p not in INT_PRECISIONS and p != "unspecified" and e["unit"] != "TFLOPS" and not label:
             errors.append(f"{w}: floating-point rates are in TFLOPS unless the vendor label is kept")
         if not _is_number(e["value"]) or e["value"] <= 0:
-            errors.append(f"{w}: value must be a number > 0")
+            errors.append(f"{w}: value must be a finite number > 0")
         if e["rate_basis"] not in RATE_BASES:
             errors.append(f"{w}: rate_basis {e['rate_basis']!r} not in {RATE_BASES}")
         if e["clock_basis"] not in CLOCK_BASES:
@@ -332,6 +357,9 @@ def check_record(rec, filename: str, source_ids: set, coverage: dict, errors: li
         v1 = target.get("v1_spec") if isinstance(target.get("v1_spec"), dict) else {}
         if set(v1) - set(V1_SPEC_KEYS):
             errors.append(f"{where}: target.v1_spec may only hold {V1_SPEC_KEYS}")
+        for key in ("vram_gb", "rated_power_w"):
+            if key in v1 and not _is_number(v1[key]):
+                errors.append(f"{where}: target.v1_spec.{key} must be a finite number")
 
     facts = rec.get("facts")
     if not isinstance(facts, dict):
@@ -366,16 +394,16 @@ def check_record(rec, filename: str, source_ids: set, coverage: dict, errors: li
             errors.append(f"{where}: unified memory needs memory_addressable_gb (unknown is allowed) so one pool is not counted twice")
     elif "memory_addressable_gb" in facts and kind == "dedicated":
         errors.append(f"{where}: memory_addressable_gb is for unified/system memory; dedicated devices use memory_installed_gb")
-    if kind == "dedicated" and installed is not None and "vram_gb" in v1 and installed != v1["vram_gb"]:
+    if kind == "dedicated" and _is_number(installed) and "vram_gb" in v1 and _is_number(v1["vram_gb"]) and installed != v1["vram_gb"]:
         errors.append(f"{where}: memory_installed_gb {installed} disagrees with v1 vram_gb {v1['vram_gb']}")
     addressable = _known(facts, "memory_addressable_gb")
-    if addressable is not None and installed is not None and addressable > installed:
+    if _is_number(addressable) and _is_number(installed) and addressable > installed:
         errors.append(f"{where}: memory_addressable_gb {addressable} exceeds memory_installed_gb {installed}")
 
     bus, rate, bw = (_known(facts, k) for k in ("memory_bus_width_bits", "memory_data_rate_gbps", "memory_bandwidth_gb_s"))
-    if None not in (bus, rate, bw):
+    if isinstance(bus, int) and _is_number(bus) and _is_number(rate) and _is_number(bw) and bus > 0 and rate > 0 and bw > 0:
         derived = bus / 8 * rate
-        if abs(derived - bw) > 0.005 * bw:
+        if not math.isfinite(derived) or abs(derived - bw) > 0.005 * bw:
             errors.append(f"{where}: memory_bandwidth_gb_s {bw} != bus {bus} bit / 8 x {rate} Gbps = {derived:g}")
 
     power = facts.get("rated_power", {})
@@ -383,7 +411,7 @@ def check_record(rec, filename: str, source_ids: set, coverage: dict, errors: li
         pv = _known(facts, "rated_power")
         if pv is None:
             errors.append(f"{where}: v1 has rated_power_w {v1['rated_power_w']} but rated_power is unknown here")
-        elif pv != v1["rated_power_w"]:
+        elif _is_number(pv) and _is_number(v1["rated_power_w"]) and pv != v1["rated_power_w"]:
             errors.append(f"{where}: rated_power {pv} disagrees with v1 rated_power_w {v1['rated_power_w']}")
     elif isinstance(power, dict) and power.get("basis") != "unknown" and v1:
         pass  # v1 left power out; a sourced value here is new information.
@@ -400,7 +428,7 @@ def load_json(path: str, errors: list, canonical_check: bool = True):
     try:
         with open(path, encoding="utf-8") as fh:
             text = fh.read()
-        obj = json.loads(text)
+        obj = _loads_json(text)
     except (OSError, ValueError) as exc:
         errors.append(f"{os.path.basename(path)}: cannot read JSON ({exc})")
         return None
@@ -459,7 +487,7 @@ def check_research(root: str, coverage: dict, records: dict, errors: list) -> No
         if not name.endswith(".json"):
             continue
         try:
-            item = json.loads(_git(root, "show", f"{commit}:{directory}/{name}"))
+            item = _loads_json(_git(root, "show", f"{commit}:{directory}/{name}"))
         except (subprocess.CalledProcessError, ValueError):
             errors.append(f"research: cannot parse {directory}/{name}")
             continue
