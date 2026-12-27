@@ -24,8 +24,8 @@ Snapshot: every fact was read on **2026-12-03** from the manufacturer's own page
 | `nvidia-jetson-agx-orin-64gb` | NVIDIA | module (SoM) | unified | none (pool 64 GB) | cuda | blocked: unified, precision |
 | `nvidia-jetson-orin-nano-8gb` | NVIDIA | module (SoM) | unified | none (pool 8 GB) | cuda | blocked: unified, precision |
 | `hailo-10h-m2` | Hailo | M.2 module | dedicated | 4 or 8 GB LPDDR4/4X (no per-size part number) | hailort | blocked: memory not a single value, precision |
-| `asus-ugen300-usb-8g` | ASUS | USB device | dedicated | 8 GB LPDDR4 | hailort | blocked: precision (INT4/INT8 only) |
-| `hailo-8-m2` | Hailo | M.2 module | on-chip only | 0 (no external DRAM) | hailort | blocked: no DRAM, precision |
+| `asus-ugen300-usb-8g` | ASUS | USB device | dedicated | 8 GB LPDDR4 | hailort | blocked: inferred backend, precision (INT4/INT8 only) |
+| `hailo-8-m2` | Hailo | M.2 module | on-chip only | 0 (no external DRAM) | hailort | blocked: no DRAM, inferred backend, precision |
 | `google-coral-usb-accelerator` | Google | USB device | on-chip only | none stated | edgetpu | blocked: no DRAM, precision, lifecycle unknown |
 
 8 dedicated, 7 unified, 2 on-chip only. 2 records project to valid v1 accelerator specs. The validator's `--emit-v1` writes them as `CatalogItem`s, and both pass `contracts/v1/reference/validate_payload.py` against `catalog-item.schema.json`. The other 15 stay proposed, and each one's `v1_projection.blockers` says why.

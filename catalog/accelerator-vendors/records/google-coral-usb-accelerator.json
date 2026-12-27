@@ -144,7 +144,7 @@
       "blockers": [
         "no device DRAM: v1 vram_gb would read 0 GB as a memory capacity (#46)",
         "precision list not settled by a published source: fp32, tf32, bf16, fp16, fp8, int4 (frozen evaluator treats omission as unsupported)",
-        "no published lifecycle state for v1 status"
+        "no official vendor lifecycle state for v1 status"
       ],
       "spec": null
     }

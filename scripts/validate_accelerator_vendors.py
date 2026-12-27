@@ -203,6 +203,13 @@ def fact_basis(spec: dict, key: str):
     return node.get("basis") if is_fact(node) else None
 
 
+def fact_has_official_source(node, vendor) -> bool:
+    if not is_fact(node) or not isinstance(vendor, str):
+        return False
+    host = url_host(node.get("source_uri"))
+    return host is not None and host_is_official(host, vendor)
+
+
 def compute_projection(spec: dict) -> dict:
     """Derive the v1 accelerator spec, or the reasons it cannot be one yet. Deterministic."""
     blockers: list[str] = []
@@ -218,7 +225,8 @@ def compute_projection(spec: dict) -> dict:
     atype = spec.get("accelerator_type")
     if atype not in V1_ACCELERATOR_TYPES:
         blockers.append(f"accelerator_type {atype!r} not in v1")
-    native = fact_value(spec, "backends") or []
+    raw_backends = fact_value(spec, "backends") if fact_basis(spec, "backends") == "published" else []
+    native = raw_backends if isinstance(raw_backends, list) else []
     v1_backends: list[str] = []
     for b in native:
         mapped = BACKEND_TO_V1.get(b)
@@ -238,9 +246,22 @@ def compute_projection(spec: dict) -> dict:
     supported = [p for p in V1_PRECISIONS if settled.get(p) == "supported"]
     if not supported:
         blockers.append("no positively sourced precision")
+    lifecycle_node = spec.get("lifecycle")
     lifecycle = fact_value(spec, "lifecycle")
-    if lifecycle not in LIFECYCLE_TO_V1_STATUS:
-        blockers.append("no published lifecycle state for v1 status")
+    lifecycle_basis = fact_basis(spec, "lifecycle")
+    lifecycle_uri = lifecycle_node.get("source_uri") if is_fact(lifecycle_node) else None
+    vendor = spec.get("vendor")
+    # Vendors rarely publish a lifecycle field; an inferred state is accepted for v1 status
+    # only when cited to an official vendor domain (see catalog/accelerator-vendors/README.md).
+    lifecycle_ok = (
+        lifecycle in LIFECYCLE_TO_V1_STATUS
+        and (
+            (lifecycle_basis == "published" and (lifecycle_uri is None or fact_has_official_source(lifecycle_node, vendor)))
+            or (lifecycle_basis == "inferred" and fact_has_official_source(lifecycle_node, vendor))
+        )
+    )
+    if not lifecycle_ok:
+        blockers.append("no official vendor lifecycle state for v1 status")
     if blockers:
         return {"eligible": False, "blockers": blockers, "spec": None}
     out = {
