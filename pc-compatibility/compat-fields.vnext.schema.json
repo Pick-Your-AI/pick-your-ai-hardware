@@ -578,6 +578,7 @@
         "max_gpu_length_mm",
         "max_psu_length_mm",
         "max_cooler_height_mm",
+        "top_radiator_mm",
         "psu_form_factors"
       ],
       "properties": {
@@ -600,6 +601,18 @@
         },
         "max_cooler_height_mm": {
           "$ref": "#/$defs/mm"
+        },
+        "top_radiator_mm": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "number",
+            "minimum": 0
+          },
+          "uniqueItems": true,
+          "description": "Radiator sizes for the top mount, derived from the record's top_radiator_mm fact. That fact can be inferred, so a size is not always one the case vendor lists; `warnings` says so. Null when missing, malformed or not in mm."
         },
         "psu_form_factors": {
           "type": "array",
