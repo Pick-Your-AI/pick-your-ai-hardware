@@ -27,6 +27,7 @@ CLI::
 from __future__ import annotations
 
 import json
+import math
 import re
 import sys
 from pathlib import Path
@@ -74,6 +75,13 @@ def _num(x):
     if not isinstance(x, (int, float)) or isinstance(x, bool):
         return None
     return int(x) if isinstance(x, float) and x.is_integer() else x
+
+
+def _radiator_mm(fact, size):
+    """One radiator size of a fact in mm. None for any other unit, or for a size that is not a finite number above 0. Bare numbers are mm."""
+    size = _num(size)
+    in_mm = not isinstance(fact, dict) or fact.get("unit", "mm") == "mm"
+    return size if in_mm and size is not None and 0 < size < math.inf else None
 
 
 class _Out:
@@ -259,7 +267,10 @@ def normalize(doc: dict) -> dict:
         c["height_mm"] = _num(fv(spec.get("height_mm")))
         if c["height_mm"] is None and c["cooler_type"] == "air":
             out.miss("height_mm", fv(spec.get("height_mm")), "not stated")
-        c["radiator_mm"] = _num(fv(spec.get("radiator_mm")))
+        rad = spec.get("radiator_mm")
+        c["radiator_mm"] = _radiator_mm(rad, fv(rad))
+        if c["radiator_mm"] is None and c["cooler_type"] == "aio":
+            out.miss("radiator_mm", rad, "missing, malformed or not in mm")
     elif kind == "chassis":
         forms = []
         for raw in fv(spec.get("board_form_factors")) or []:
@@ -280,9 +291,11 @@ def normalize(doc: dict) -> dict:
         c["max_cooler_height_mm"] = _num(fv(spec.get("max_cooler_height_mm")))
         if c["max_cooler_height_mm"] is None:
             out.miss("max_cooler_height_mm", fv(spec.get("max_cooler_height_mm")), "not stated")
-        tr = fv(spec.get("top_radiator_mm"))
-        trs = sorted({_num(x) for x in tr if _num(x) is not None}) if isinstance(tr, list) else []
-        c["top_radiator_mm"] = trs or out.miss("top_radiator_mm", tr, "no top radiator sizes stated")
+        top = spec.get("top_radiator_mm")
+        tops = [_radiator_mm(top, x) for x in fv(top)] if isinstance(fv(top), list) else []
+        c["top_radiator_mm"] = sorted(set(tops)) if tops and None not in tops else out.miss("top_radiator_mm", top, "missing, malformed or not in mm")
+        if isinstance(top, dict) and top.get("basis") == "inferred":
+            out.doc["warnings"].append("top_radiator_mm is inferred; the case vendor may not list every size")
         pforms = [PSU_FORMS[_key(x)] for x in fv(spec.get("psu_form_factors")) or [] if _key(x) in PSU_FORMS]
         if spec.get("psu_form_factors") is None:
             out.miss("psu_form_factors", None, "no supported PSU form factor list in the record (proposed field)")
@@ -444,9 +457,11 @@ def check(parts: dict, settings: dict | None = None) -> dict:
             # Only the top mount is modelled; front and side mounts are not fields yet.
             r, tops = cooler["compat"].get("radiator_mm"), kc.get("top_radiator_mm")
             if r is None or not tops:
-                unknown("AIO radiator size or case top radiator sizes not stated")
+                unknown("AIO radiator size or case top radiator sizes not resolved")
             elif r not in tops:
                 unknown(f"radiator ({r} mm) does not fit the case top mount; front and side mounts not modelled")
+            else:
+                warnings += [w for w in case.get("warnings", []) if w.startswith("top_radiator_mm")]
         elif cooler:
             unknown("cooler type not resolved: case cooler fit not checked")
     else:

@@ -612,7 +612,7 @@
             "minimum": 0
           },
           "uniqueItems": true,
-          "description": "Radiator sizes the case vendor lists for the top mount. Null when not stated."
+          "description": "Radiator sizes for the top mount, derived from the record's top_radiator_mm fact. That fact can be inferred, so a size is not always one the case vendor lists; `warnings` says so. Null when missing, malformed or not in mm."
         },
         "psu_form_factors": {
           "type": "array",
