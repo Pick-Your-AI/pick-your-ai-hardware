@@ -114,9 +114,12 @@ def check_facts(path: pathlib.Path, node, where: str, cited: set[str], updated_a
             if key in node and (not isinstance(node[key], str) or not node[key].strip()):
                 err(path, f"{where}: {key} must be nonempty text when present")
         value = node.get("value")
-        if isinstance(value, (int, float)) and not isinstance(value, bool):
-            unit = node.get("unit")
-            unit_is_positive = isinstance(unit, str) and unit in POSITIVE_UNITS
+        unit = node.get("unit")
+        unit_is_positive = isinstance(unit, str) and unit in POSITIVE_UNITS
+        if isinstance(value, bool):
+            if isinstance(unit, str) and unit != "bool":  # a flag has unit "bool" or none
+                err(path, f"{where}: boolean value is not a quantity in {unit!r}")
+        elif isinstance(value, (int, float)):
             if not math.isfinite(value):
                 err(path, f"{where}: value {value} must be a finite number")
             elif value < 0 or (value == 0 and unit_is_positive):
