@@ -141,61 +141,76 @@ class IllustrativeFixtureTest(unittest.TestCase):
                     result["unknowns"],
                 )
 
+    @staticmethod
+    def check_cooler_fit(cooler: dict, case: dict) -> tuple[dict, dict]:
+        """Check inline parts whose only open question is how this cooler fits this case."""
+        def part(kind, **spec):
+            return pc.normalize({"id": "synthetic-" + kind, "kind": kind, "spec": spec})
+
+        parts = {
+            "cpu": part("cpu", socket="AM5", tdp=100, ppt=100),
+            "board": part("motherboard", socket="AM5", form_factor="ATX"),
+            "cooler": part("cooler", sockets=["AM5"], **cooler),
+            "case": part("chassis", board_form_factors=["ATX"], max_psu_length_mm=180, **case),
+            "psu": {"item": part("psu", length_mm=160,
+                                 continuous_w=[{"input_v_min": 100, "input_v_max": 240, "watts": 800}])},
+        }
+        return parts, pc.check(parts)
+
     def test_aio_cooler_is_a_blocking_unknown(self):
-        # Missing radiator_mm or case top_radiator_mm must yield a blocking unknown, never valid.
-        base = next(b for b in FIXTURES["builds"] if b["id"] == "am5-baseline")
-        items = {d["id"]: d for d in FIXTURES["items"]}
-        ref = base["parts"]["cooler"]
-        ref = ref["ref"] if isinstance(ref, dict) else ref
-        case_ref = base["parts"]["case"]
-        case_ref = case_ref["ref"] if isinstance(case_ref, dict) else case_ref
-        self.assertIn("top_radiator_mm", {u["field"] for u in pc.normalize(items[case_ref])["unresolved"]})
-
-        aio = {**items[ref], "spec": {**items[ref]["spec"], "cooler_type": "aio", "height_mm": None, "radiator_mm": 360}}
-        result = pc.check(*pc.resolve_build(base, {**items, ref: aio}))
-        self.assertEqual(result["status"], "conditional", result)
-        self.assertTrue(any(u["blocks"] and "AIO radiator size or case top radiator sizes" in u["name"] for u in result["unknowns"]), result["unknowns"])
-
-        case = {**items[case_ref], "spec": {**items[case_ref]["spec"], "top_radiator_mm": [240, 280, 360]}}
-        aio_missing_rad = {**items[ref], "spec": {**items[ref]["spec"], "cooler_type": "aio", "height_mm": None, "radiator_mm": None}}
-        result_missing = pc.check(*pc.resolve_build(base, {**items, ref: aio_missing_rad, case_ref: case}))
-        self.assertEqual(result_missing["status"], "conditional", result_missing)
-        self.assertTrue(any(u["blocks"] and "AIO radiator size or case top radiator sizes" in u["name"] for u in result_missing["unknowns"]), result_missing["unknowns"])
+        # A radiator size that is missing, malformed or not in mm must yield a blocking unknown, never valid.
+        for label, radiator, case, field in (
+            ("case sizes omitted", 360, {}, "top_radiator_mm"),
+            ("cooler size missing", None, {"top_radiator_mm": [240, 280, 360]}, "radiator_mm"),
+            ("case sizes in cm", 360, {"top_radiator_mm": {"value": [360], "unit": "cm"}}, "top_radiator_mm"),
+            ("cooler size in cm", {"value": 36, "unit": "cm"}, {"top_radiator_mm": [36]}, "radiator_mm"),
+            ("negative case size", 360, {"top_radiator_mm": [-240, 360]}, "top_radiator_mm"),
+            ("infinite case size", 360, {"top_radiator_mm": [360, float("inf")]}, "top_radiator_mm"),
+            ("text case size", 360, {"top_radiator_mm": ["240", 360]}, "top_radiator_mm"),
+        ):
+            with self.subTest(label):
+                parts, result = self.check_cooler_fit({"cooler_type": "aio", "radiator_mm": radiator}, case)
+                self.assertEqual(result["status"], "conditional", result)
+                self.assertEqual([u["name"] for u in result["unknowns"] if u["blocks"]],
+                                 ["AIO radiator size or case top radiator sizes not resolved"])
+                self.assertIsNone({**parts["cooler"]["compat"], **parts["case"]["compat"]}[field])
+                unresolved = parts["cooler"]["unresolved"] + parts["case"]["unresolved"]
+                self.assertEqual([u["field"] for u in unresolved if "radiator" in u["field"]], [field])
 
     def test_aio_radiator_is_checked_against_case_top_mounts(self):
-        base = next(b for b in FIXTURES["builds"] if b["id"] == "am5-baseline")
-        items = {d["id"]: d for d in FIXTURES["items"]}
-        ref = base["parts"]["cooler"]
-        ref = ref["ref"] if isinstance(ref, dict) else ref
-        case_ref = base["parts"]["case"]
-        case_ref = case_ref["ref"] if isinstance(case_ref, dict) else case_ref
-        case = {**items[case_ref], "spec": {**items[case_ref]["spec"], "top_radiator_mm": [240, 280]}}
+        def fit(radiator, top):
+            return self.check_cooler_fit({"cooler_type": "aio", "radiator_mm": radiator}, {"top_radiator_mm": top})[1]
 
-        aio_fit = {**items[ref], "spec": {**items[ref]["spec"], "cooler_type": "aio", "height_mm": None, "radiator_mm": 280}}
-        fit_result = pc.check(*pc.resolve_build(base, {**items, ref: aio_fit, case_ref: case}))
-        self.assertEqual(fit_result["status"], "valid", fit_result)
-        self.assertFalse(any("AIO radiator" in u["name"] or "top mount" in u["name"] for u in fit_result["unknowns"]), fit_result["unknowns"])
+        published = {"value": [360, 240], "unit": "mm", "basis": "published"}
+        for radiator, top in ((280, [240, 280]), ({"value": 360, "unit": "mm"}, published)):
+            with self.subTest(radiator=radiator, top=top):
+                result = fit(radiator, top)
+                self.assertEqual((result["status"], result["warnings"]), ("valid", []), result)
 
-        aio_miss = {**items[ref], "spec": {**items[ref]["spec"], "cooler_type": "aio", "height_mm": None, "radiator_mm": 360}}
-        miss_result = pc.check(*pc.resolve_build(base, {**items, ref: aio_miss, case_ref: case}))
-        self.assertEqual(miss_result["status"], "conditional", miss_result)
-        self.assertEqual(miss_result["reasons"], [], miss_result)
-        self.assertTrue(
-            any(u["blocks"] and "does not fit the case top mount; front and side mounts not modelled" in u["name"]
-                for u in miss_result["unknowns"]),
-            miss_result["unknowns"],
-        )
+        # Inferred sizes still count as a fit, but the result says that they are inferred.
+        inferred = fit(360, {**published, "basis": "inferred"})
+        self.assertEqual(inferred["status"], "valid", inferred)
+        self.assertEqual(inferred["warnings"], ["top_radiator_mm is inferred; the case vendor may not list every size"])
+
+        miss = fit(360, [240, 280])
+        self.assertEqual((miss["status"], miss["reasons"]), ("conditional", []), miss)
+        self.assertEqual([u["name"] for u in miss["unknowns"] if u["blocks"]],
+                         ["radiator (360 mm) does not fit the case top mount; front and side mounts not modelled"])
+
+    def test_coverage_counts_an_aio_without_a_radiator_size(self):
+        for cooler_type, unresolved in (("aio", {"radiator_mm": 1}), ("air", {})):
+            with self.subTest(cooler_type=cooler_type):
+                cooler = {"id": "synthetic-cooler", "kind": "cooler", "spec": {
+                    "sockets": ["AM5"], "cooler_type": cooler_type, "height_mm": 150, "radiator_mm": None}}
+                cov = pc.coverage({cooler["id"]: cooler})["cooler"]
+                self.assertEqual((cov["unresolved"], cov["fully_resolved"]), (unresolved, int(not unresolved)))
 
     def test_unresolved_cooler_type_is_a_blocking_unknown(self):
         # A cooler that states neither air nor aio gets no fit check, so it must not return valid.
-        base = next(b for b in FIXTURES["builds"] if b["id"] == "am5-baseline")
-        items = {d["id"]: d for d in FIXTURES["items"]}
-        ref = base["parts"]["cooler"]
-        ref = ref["ref"] if isinstance(ref, dict) else ref
-        odd = {**items[ref], "spec": {**items[ref]["spec"], "cooler_type": "passive"}}
-        result = pc.check(*pc.resolve_build(base, {**items, ref: odd}))
+        _, result = self.check_cooler_fit({"cooler_type": "passive"}, {})
         self.assertEqual(result["status"], "conditional", result)
-        self.assertTrue(any(u["blocks"] and "cooler type not resolved" in u["name"] for u in result["unknowns"]), result["unknowns"])
+        self.assertEqual([u["name"] for u in result["unknowns"] if u["blocks"]],
+                         ["cooler type not resolved: case cooler fit not checked"])
 
     def test_builds(self):
         items = {d["id"]: d for d in FIXTURES["items"]}
